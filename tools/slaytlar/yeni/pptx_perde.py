@@ -55,6 +55,21 @@ def answer_text(q):
         return "Uzman cevabı: %s" % q["scale"][q["a"]]
     return None
 
+def match_answer(sl, q):
+    """Eşleştirme cevabı: soru kartlarının üstüne satır satır doğru eşler + kısa açıklama."""
+    W_ = RGBColor(255, 255, 255)
+    box(sl, X(.04), Y(.27), X(.92), Y(.65), BG, [""], 10, INK, shape=MSO_SHAPE.RECTANGLE)
+    box(sl, X(.05), Y(.28), X(.6), Y(.07), BG, ["Doğru eşleşme"], 26, PUR, bold_first=True, shape=MSO_SHAPE.RECTANGLE)
+    k = len(q["left"]); rh = min(.095, .38 / k); y = .36
+    for a, b in zip(q["left"], q["key"]):
+        box(sl, X(.05), Y(y), X(.30), Y(rh - .012), LIL, [a], 22 if len(a) <= 22 else 16, INK, bold_first=True)
+        box(sl, X(.355), Y(y), X(.04), Y(rh - .012), BG, ["→"], 26, PUR, shape=MSO_SHAPE.RECTANGLE)
+        box(sl, X(.40), Y(y), X(.55), Y(rh - .012), PUR, [b], 22, W_)
+        y += rh
+    if q.get("exp"):
+        e = q["exp"]
+        box(sl, X(.05), Y(y + .01), X(.90), Y(.88 - y), BG, [e], 18 if len(e) <= 260 else 16, INK, shape=MSO_SHAPE.RECTANGLE)
+
 def build(lid, out):
     L = json.load(open(os.path.join(P.CANLI, "dersler", lid + ".json"), encoding="utf-8"))
     qmap = {q["id"]: q for q in L["questions"]}
@@ -86,7 +101,14 @@ def build(lid, out):
         sl2 = prs.slides.add_slide(prs.slide_layouts[6])
         sl2.shapes.add_picture(os.path.join(P.CANLI, s["img"].split("?")[0]), 0, 0, W, H)
         lines = [a] + ([q["exp"]] if q.get("exp") else [])
-        box(sl2, X(.53), Y(.50), X(.43), Y(.38), PUR, lines, 18, RGBColor(255, 255, 255), bold_first=True)
+        if q["type"] == "MATCH":
+            match_answer(sl2, q)
+        else:
+            n = sum(len(x) for x in lines)
+            if n <= 230:
+                box(sl2, X(.53), Y(.50), X(.43), Y(.38), PUR, lines, 18, RGBColor(255, 255, 255), bold_first=True)
+            else:                                      # uzun açıklama: kutu büyür, yazı küçülür
+                box(sl2, X(.50), Y(.42), X(.46), Y(.47), PUR, lines, 16 if n <= 320 else 14, RGBColor(255, 255, 255), bold_first=True)
         sl2.notes_slide.notes_text_frame.text = s["title"] + " · cevap\n\n" + "\n\n".join(lines)
     if k1 is not None:
         b1 = box(k1, X(.05), Y(.66), X(.36), Y(.12), PINK, ["Tamam → çıkış biletine git"], 24, RGBColor(255, 255, 255), bold_first=True)
