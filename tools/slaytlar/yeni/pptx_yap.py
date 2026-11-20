@@ -46,23 +46,30 @@ def build(lid):
     prs.slide_width, prs.slide_height = W, H
     blank = prs.slide_layouts[6]
     n = 0
+    onceki = []           # adım adım slaytın önceki adımlarının konuşma notları
     for s in L["slides"]:
         if not s.get("img"):
             continue
-        if s.get("step") and s["step"][0] != s["step"][1]:
-            continue          # adım adım slaytın yalnız son (tam) hâli
-        n += 1
-        sl = prs.slides.add_slide(blank)
-        sl.shapes.add_picture(os.path.join(CANLI, s["img"].split("?")[0]), 0, 0, W, H)
         notes = re.sub(r"\n\nCANLI \(.*$", "", s.get("notes", ""), flags=re.S).strip()
         notes = re.sub(r"^\[[^\]]*\]\s*", "", notes)            # time stamp
         notes = notes.replace("ZAMAN KALIRSA; yoksa → ile atla.", "Zaman kalırsa.").strip()
+        if s.get("step") and s["step"][0] != s["step"][1]:
+            onceki.append(notes)
+            continue          # adım adım slaytın yalnız son (tam) hâli; notlar birleştirilir
+        if s.get("step") and onceki:
+            ilk = onceki[0].startswith("Zaman kalırsa.")
+            notes = "\n\n".join([x.replace("Zaman kalırsa.", "").strip() for x in onceki] + [notes.replace("Zaman kalırsa.", "").strip()])
+            if ilk: notes = "Zaman kalırsa.\n\n" + notes
+        onceki = []
+        n += 1
+        sl = prs.slides.add_slide(blank)
+        sl.shapes.add_picture(os.path.join(CANLI, s["img"].split("?")[0]), 0, 0, W, H)
         qid = s.get("q") or s.get("qopen")
         if qid and qid in qmap and not (s.get("qopen") and not s.get("q")):
             a = answer(qmap[qid])
             if a:
                 notes += "\n\n" + a
-        sl.notes_slide.notes_text_frame.text = s["title"] + "\n\n" + notes
+        sl.notes_slide.notes_text_frame.text = re.sub(r" · \d+/\d+$", "", s["title"]) + "\n\n" + notes
     prs.core_properties.title = L["title"]
     prs.core_properties.author = "Uzm. Dr. M. Olgun Ak"
     prs.core_properties.subject = "4. Sınıf Patoloji · " + L["date"]
@@ -104,7 +111,7 @@ if __name__ == "__main__":
     hepsi = [e["id"] for e in json.load(open(os.path.join(CANLI, "dersler", "index.json"), encoding="utf-8"))]
     ids = sys.argv[1:] or hepsi
     from pptx_perde import build_perde
-    PERDE = {"M3", "M4"}           # perdedeki akışla: her adım, cevap slaytları, Tamam/Devam düğmeleri
+    PERDE = {"M3", "M4", "M5", "M6"}           # perdedeki akışla: her adım, cevap slaytları, Tamam/Devam düğmeleri
     yeni = {i: (build_perde(i) if i in PERDE else build(i)) for i in ids}
     # Yalnız bazı dersler üretildiyse ötekilerin bilgisi eski listeden korunur.
     eski = {}

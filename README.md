@@ -15,7 +15,7 @@ Tüm sayfalar GitHub Pages üzerinden yayınlanır. Aşağıdaki bağlantılar �
 | Quiz (evde tekrar) | https://olgunak.github.io/lam-basinda/quiz/ | Öğrenciler (isteğe bağlı) |
 | Dersler (PowerPoint, internetsiz) | https://olgunak.github.io/lam-basinda/indir/ | Öğrenciler, hoca |
 | Düzenleyici | https://olgunak.github.io/lam-basinda/duzenle/ | Hoca: slaytların yazısı, görseli, sorusu ve notu tarayıcıdan düzenlenir, tek tuşla yayınlanır |
-| Ders günü flaş paketi | https://olgunak.github.io/lam-basinda/indir/flas.zip | Hoca: kısayollar (perde, kumanda, öğrenci), BASLAT.html (kumanda karekodu, kontrol listesi) ve dört dersin PowerPoint'i; `tools/slaytlar/yeni/flas_yap.py` ile üretilir (pptx_yap.py'den sonra) |
+| Ders günü flaş paketi | https://olgunak.github.io/lam-basinda/indir/flas.zip | Hoca: kısayollar (perde, kumanda, öğrenci), BASLAT.html (kumanda karekodu, kontrol listesi) ve son ders gününün PowerPoint'leri (GitHub'ın 100 MB sınırı yüzünden; hepsi indir/ sayfasında); `tools/slaytlar/yeni/flas_yap.py` ile üretilir (pptx_yap.py'den sonra) |
 
 ### Nasıl kullanılır
 
@@ -120,6 +120,8 @@ Slaytlar `tools/slaytlar/build.py` + `build2.py` ile orijinal görsellerden yeni
 
 **Ders akışı (M3, M4):** kapak → "Bugünün ana fikri" (tek cümle) → "Günün vakası" (tahmin anketi W1) → "Bugün akılda kalacak 8 madde" → (M3: iki kavram slaytı, hamartom-koristom-tümör ve normal skar-hipertrofik skar-keloid, her birine soru C1–C2) → 8 ana madde; her madde klinik, tanı (histoloji), tedavi ve uygun olanlarda "Tarihten" adımıyla, ardından telefondan iki soru (A: klinik tanı, B: tanı ya da tedavi) → vakaya dönüş ve tanı → sentez (`ozet`) → "Ana fikre dönüş" → "Tamam mı, devam mı?" anketi (K1; Tamam çıkarsa kumandadan Çıkış biletine atlanır) → kısaltılmış ayrıntı (ana maddeleri tekrar eden slaytlar çıkarıldı; nadir konular "Zaman kalırsa") → çıkış bileti, liderlik, kaynaklar. Ana bölüm ~10 dk, ayrıntı "zaman kalırsa" hariç 12–14 dk. Bütün slaytlar açık zeminde (aydınlık amfi). Ürün bilgisi `PRODUCT.md`, görsel ve dil kuralları `DESIGN.md` içinde.
 
+**M5 ve M6 (1 Aralık 2026, blok ders):** Enfeksiyonlar ve çevresel yaralanmalar; hematolojik ve lenfoid hastalıklar. Akış M3/M4 ile aynı (ana fikir, günün vakası, 8 ana madde + iki soru A/B, vakaya dönüş ve tanı, sentez, ana fikre dönüş, K1, dört gruplu ayrıntı, DUS molası, patolog gibi düşün eşleştirmesi, çıkış bileti). M5 açılış vakası dilde tüberküloz ülseri, patoloğun notu granülomlu biyopsiyi ikiye bölmek (taze parça kültüre). M6 geçen dersin kelime bulutuyla açılır; açılış vakası diş etinde akut miyeloid lösemi, patoloğun notu lenfoma şüphesinde taze doku. Langerhans hücreli histiyositoz ders notunda yok, Neville'den eklendi. Rakamlar Neville 5'ten; görseller Neville 5, Laskaris 4 ve fakülte ders notundan (`r_*.jpg`). Kaynak: `canli/dersler/kaynak/M5.json`, `M6.json`; ilk sürümü üreten betikler `tools/slaytlar/yeni/m5m6/` (yalnız ilk kaynak; çalıştırılırsa düzenleyicide yapılan değişikliklerin üstüne yazar). Quiz setleri `#ey` (Neville bölüm 5–8, 30 soru) ve `#hl` (bölüm 13, 15 soru). M5 ve M6 PowerPoint'leri de `pptx_perde.py` ile perdedeki akışla üretilir.
+
 Slayt türleri: `kapak` (katılım ekranı), `ozet` (iki sütunlu numaralı sentez), `adim` (maddeler sırayla açılır, her maddenin solda görseli olabilir: fotoğraf, büyük rakam, kutu, patoloğun notu, çubuk grafik), `soru`, `kutular` (plan), `tablo`, `kaynaklar`, `liderlik`, `bulut`. Metinlerde `**kalın**`, `*italik*` ve `->` (ok) yazılabilir.
 
 
@@ -129,6 +131,8 @@ Slayt türleri: `kapak` (katılım ekranı), `ozet` (iki sütunlu numaralı sent
 | M2 | Mukozal Hastalıklar 2 ve Dil Hastalıkları | 27 Ekim 2026 |
 | M3 | Yumuşak Doku Hastalıkları | 17 Kasım 2026 |
 | M4 | Tükürük Bezi Hastalıkları ve Tümörleri | 17 Kasım 2026 |
+| M5 | Ağız ve Çevre Dokularını Etkileyen Enfeksiyonlar ve Çevresel Yaralanmalar | 24 Kasım 2026 |
+| M6 | Hematolojik ve Lenfoid Hastalıkların Ağız ve Çevre Dokularına Etkileri | 24 Kasım 2026 |
 
 ## Klasör yapısı
 

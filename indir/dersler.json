@@ -34,5 +34,23 @@
   "mb": 32.3,
   "file": "M4.pptx",
   "quiz": "../quiz/#tb"
+ },
+ {
+  "id": "M5",
+  "title": "Ağız ve Çevre Dokularını Etkileyen Enfeksiyonlar ve Çevresel Yaralanmalar",
+  "date": "24 Kasım 2026",
+  "slides": 135,
+  "mb": 21.0,
+  "file": "M5.pptx",
+  "quiz": "../quiz/#ey"
+ },
+ {
+  "id": "M6",
+  "title": "Hematolojik ve Lenfoid Hastalıkların Ağız ve Çevre Dokularına Etkileri",
+  "date": "24 Kasım 2026",
+  "slides": 134,
+  "mb": 21.3,
+  "file": "M6.pptx",
+  "quiz": "../quiz/#hl"
  }
 ]

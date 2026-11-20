@@ -1,0 +1,1758 @@
+{
+ "id": "M6",
+ "baslik": "Hematolojik ve Lenfoid Hastalıkların Ağız ve Çevre Dokularına Etkileri",
+ "kisa": "Hematolojik ve Lenfoid Hastalıklar",
+ "tarih": "24 Kasım 2026",
+ "surum": "1",
+ "cerceve": "Dört grup: kırmızı seri, kanama, beyaz seri ve lenfoid doku, sistemik hastalıklar",
+ "serit": {
+  "ad": "Dört grup",
+  "gruplar": [
+   "1 Kırmızı seri",
+   "2 Kanama",
+   "3 Beyaz seri ve lenfoid",
+   "4 Sistemik"
+  ]
+ },
+ "cta": "Sınava kadar isteyen Neville'in örnek sorularını Türkçe quiz olarak çözsün: olgunak.github.io/lam-basinda/quiz.",
+ "quiz": "../quiz/#hl",
+ "sorular": [
+  {
+   "id": "A1",
+   "type": "MCQ",
+   "label": "Ana madde 1: demir ve B12 eksikliği",
+   "q": "Ağzında yanma yakınması olan 55 yaşında kadın. Dil sırtı kırmızı, parlak, papillaları silinmiş; ayaklarında karıncalanma var. İlk istenecek tetkik?",
+   "scored": true,
+   "opts": [
+    "Dil sırtından biyopsi",
+    "Tam kan sayımı ve B12 düzeyi",
+    "Mantar kültürü",
+    "Yama testi",
+    "Panoramik grafi"
+   ],
+   "a": 1,
+   "exp": "Kırmızı, atrofik, yanan dil ve uyuşma B12 eksikliğini düşündürür; önce tam kan sayımı ve B12 bakılır. Biyopsi ilk adım değildir; alınırsa atrofik epitel displazi sanılabilir.",
+   "t": 30
+  },
+  {
+   "id": "A2",
+   "type": "MCQ",
+   "label": "Ana madde 2: talasemi",
+   "q": "Hangisi çenelerde genişleme ve 'sincap yüzü' görünümüne yol açar?",
+   "scored": true,
+   "opts": [
+    "Siklik nötropeni",
+    "Hemofili A",
+    "Hemofili B",
+    "Polisitemi vera",
+    "Talasemi majör"
+   ],
+   "a": 4,
+   "exp": "Talasemi majörde aşırı çalışan kemik iliği çeneleri genişletir; yanaklar dolgunlaşır, üst çene öne çıkar. Kafatası grafisinde diken diken saç görünümü olur.",
+   "t": 30
+  },
+  {
+   "id": "A3",
+   "type": "MCQ",
+   "label": "Ana madde 3: lösemi",
+   "q": "Lösemili hastada sık görülen bulgu hangisidir?",
+   "scored": true,
+   "opts": [
+    "Hematokrit yüksekliği",
+    "Hemoglobin yüksekliği",
+    "Polisitemi",
+    "Trombositopeni",
+    "Hepsi"
+   ],
+   "a": 3,
+   "exp": "Lösemik hücreler kemik iliğini doldurur; megakaryositler azalır, trombositopeni gelişir. Anemi de sıktır; hematokrit ve hemoglobin düşer.",
+   "t": 30
+  },
+  {
+   "id": "A4",
+   "type": "MCQ",
+   "label": "Ana madde 4: trombositopeni",
+   "q": "Deri ya da mukozada toplu iğne başı büyüklüğündeki kanama odaklarına ne ad verilir?",
+   "scored": true,
+   "opts": [
+    "Ekimoz",
+    "Hematom",
+    "Peteşi",
+    "Purpura",
+    "Vezikül"
+   ],
+   "a": 2,
+   "exp": "Toplu iğne başı kanamalar peteşi, daha büyükleri ekimoz, kitle yapan kan birikimi hematomdur. Nedensiz peteşide trombosit sayısına bakılır.",
+   "t": 30
+  },
+  {
+   "id": "A5",
+   "type": "MCQ",
+   "label": "Ana madde 5: hemofili ve von Willebrand",
+   "q": "Hangisi en sık kalıtsal kanama bozukluğudur?",
+   "scored": true,
+   "opts": [
+    "von Willebrand hastalığı",
+    "Hemofili A",
+    "Hemofili B",
+    "İmmün trombositopeni",
+    "Faktör XIII eksikliği"
+   ],
+   "a": 0,
+   "exp": "von Willebrand hastalığı en sık kalıtsal kanama bozukluğudur; çoğu hafiftir. Hemofili A ise faktör eksikliğine bağlı ağır kanamaların en sık nedenidir. İTP kalıtsal değildir.",
+   "t": 30
+  },
+  {
+   "id": "A6",
+   "type": "MCQ",
+   "label": "Ana madde 6: lenfoma",
+   "q": "Ağız lenfomalarının en sık yeri neresidir?",
+   "scored": true,
+   "opts": [
+    "Yanak mukozası",
+    "Damak",
+    "Ağız tabanı",
+    "Alt dudak",
+    "Üst dudak"
+   ],
+   "a": 1,
+   "exp": "Ağız lenfomaları en sık sert damağın arka kısmında, vestibülde ve diş etinde görülür: ağrısız, süngerimsi, mor şişlik. Damakta kitle tükürük bezi tümörü de olabilir; ikisinde de biyopsi gerekir.",
+   "t": 30
+  },
+  {
+   "id": "A7",
+   "type": "MCQ",
+   "label": "Ana madde 7: Burkitt lenfoma",
+   "q": "Endemik Burkitt lenfoma hangisiyle ilişkilidir?",
+   "scored": true,
+   "opts": [
+    "İleri yaş",
+    "Kimyasal maruziyet",
+    "Epstein-Barr virüsü",
+    "HPV 16 ve 18",
+    "PUVA tedavisi"
+   ],
+   "a": 2,
+   "exp": "Endemik (Afrika) Burkitt lenfoma EBV ile ilişkilidir; çocuklarda çenede başlar. Mikroskopta yıldızlı gökyüzü görünümü, Ki-67 ile neredeyse yüzde yüz bölünme.",
+   "t": 30
+  },
+  {
+   "id": "A8",
+   "type": "MCQ",
+   "label": "Ana madde 8: multipl miyelom",
+   "q": "68 yaşında erkek; bel ağrısı ve alt dudakta uyuşma. Panoramikte çenede çok sayıda keskin sınırlı, zımba deliği gibi radyolüsens. Tanıya en çok hangi tetkik yardım eder?",
+   "scored": true,
+   "opts": [
+    "Ziehl-Neelsen boyası",
+    "Tükürük akış hızı",
+    "Diş eti biyopsisi",
+    "PT ve aPTT",
+    "Serum ve idrar protein elektroforezi"
+   ],
+   "a": 4,
+   "exp": "Yaşlıda kemik ağrısı ve zımba deliği radyolüsensler multipl miyelomu düşündürür. Serum ve idrar protein elektroforezi monoklonal proteini ve Bence Jones proteinini gösterir; tanı kemik iliği ya da lezyon biyopsisiyle konur.",
+   "t": 30
+  },
+  {
+   "id": "K1",
+   "type": "POLL",
+   "label": "Tamam mı, devam mı?",
+   "q": "8 ana maddeyi bitirdik. Ne yapalım?",
+   "scored": false,
+   "opts": [
+    "Tamam: bugünlük bu kadar",
+    "Devam: ayrıntılara geçelim"
+   ],
+   "t": 30
+  },
+  {
+   "id": "W1",
+   "type": "POLL",
+   "label": "Açılış vakası: tahminin ne?",
+   "q": "Bu hastada en olası tanı ne?",
+   "scored": false,
+   "img": "img/M6/n13-17.jpg",
+   "opts": [
+    "Plağa bağlı gingivit",
+    "İlaca bağlı diş eti büyümesi",
+    "Akut lösemi",
+    "İmmün trombositopeni",
+    "Primer herpetik gingivostomatit"
+   ],
+   "hide": true,
+   "t": 45
+  },
+  {
+   "id": "W2",
+   "type": "MCQ",
+   "label": "DUS Molası 1/2",
+   "q": "Birçok dişin kökleri çevresinde, agresif periodontiti andıran açıklanamayan ağır kemik kaybı olan çocukta hangisi düşünülmelidir?",
+   "scored": true,
+   "opts": [
+    "El-ayak-ağız hastalığı",
+    "İmpetigo",
+    "Primer herpetik gingivostomatit",
+    "Langerhans hücreli histiyositoz",
+    "Miyosferüloz"
+   ],
+   "a": 3,
+   "exp": "Langerhans hücreli histiyositoz alveol kemiğini oyar, dişler havada asılı kalır; ağır periodontiti taklit eder. Biyopside Langerhans hücreleri ve eozinofiller; CD1a ve langerin pozitif.",
+   "t": 30
+  },
+  {
+   "id": "W3",
+   "type": "MCQ",
+   "label": "DUS Molası 2/2",
+   "q": "Hangi hastada hematokrit yükselir?",
+   "scored": true,
+   "opts": [
+    "Kronik lenfositik lösemi",
+    "Polisitemi vera",
+    "Siklik nötropeni",
+    "Pernisiyöz anemi",
+    "Miyeloid lösemi"
+   ],
+   "a": 1,
+   "exp": "Polisitemi verada eritrosit kütlesi artar, hematokrit yükselir; JAK2 mutasyonu sıktır. Lösemide ve anemilerde hematokrit düşer.",
+   "t": 30
+  },
+  {
+   "id": "W4",
+   "type": "MATCH",
+   "label": "Patolog gibi düşün",
+   "scored": true,
+   "q": "Her hastalığı mikroskopta göreceğin bulguyla eşleştir.",
+   "left": [
+    "Burkitt lenfoma",
+    "Hodgkin lenfoma",
+    "Langerhans hücreli histiyositoz",
+    "Multipl miyelom"
+   ],
+   "right": [
+    "Tek tip hafif zincir taşıyan plazma hücreleri",
+    "Yıldızlı gökyüzü",
+    "CD1a pozitif hücreler ve eozinofiller",
+    "Reed-Sternberg hücresi"
+   ],
+   "key": [
+    "Yıldızlı gökyüzü",
+    "Reed-Sternberg hücresi",
+    "CD1a pozitif hücreler ve eozinofiller",
+    "Tek tip hafif zincir taşıyan plazma hücreleri"
+   ],
+   "exp": "Burkitt: makrofajların yıldız gibi durduğu yıldızlı gökyüzü. Hodgkin: baykuş gözü Reed-Sternberg hücresi (CD15, CD30). Langerhans hücreli histiyositoz: CD1a ve langerin pozitif hücreler, eozinofiller. Miyelom: hepsi kappa ya da hepsi lambda taşıyan plazma hücreleri.",
+   "t": 60
+  },
+  {
+   "id": "W5",
+   "type": "POLL",
+   "label": "Vakaya dönüş: şimdi ne diyorsun?",
+   "q": "Kan sayımı sonucundan sonra en olası tanı?",
+   "scored": false,
+   "img": "img/M6/n13-17.jpg",
+   "opts": [
+    "Plağa bağlı gingivit",
+    "İlaca bağlı diş eti büyümesi",
+    "Akut lösemi",
+    "İmmün trombositopeni",
+    "Primer herpetik gingivostomatit"
+   ],
+   "a": 2,
+   "compare": "W1",
+   "t": 45
+  },
+  {
+   "id": "W6",
+   "type": "WORDCLOUD",
+   "label": "Çıkış bileti",
+   "q": "Bugün en çok kafanı karıştıran konu hangisiydi? (Tek kelime ya da kısa ifade)",
+   "scored": false,
+   "t": 45
+  }
+ ],
+ "slaytlar": [
+  {
+   "tip": "kapak",
+   "baslik": "Hematolojik ve Lenfoid Hastalıkların Ağız ve Çevre Dokularına Etkileri",
+   "alt": "Anemiler, kanama bozuklukları, lösemi ve lenfomalar; sistemik ve nöromüsküler hastalıklar",
+   "tarih": "24 Kasım 2026  ·  Uzm. Dr. M. Olgun Ak",
+   "ust": "4. Sınıf Patoloji · Diş Hekimliği",
+   "vaka": "17 yaşında erkek, üç haftadır diş etleri şiş ve kanıyor.",
+   "gorsel": {
+    "foto": "img/M6/n13-39.jpg"
+   },
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024)",
+   "sure": 60,
+   "katilim": true,
+   "numarasiz": true,
+   "not": "Sağdaki görüntü bugünün tümörlerinden birinin mikroskobu; adını dersin ortasında söyleyeceğim. İlk dersten gelenler telefondaki 'Sıradaki derse geç' düğmesine dokunur; tekrar kod okutmak gerekmez. Herkes girince L ile kapatıp başlıyoruz."
+  },
+  {
+   "tip": "bulut",
+   "baslik": "Geçen dersin çıkış bileti",
+   "bulut": {
+    "q": "W6",
+    "from": "prev"
+   },
+   "sure": 20,
+   "not": "Az önceki dersin sonunda en çok kafa karıştıran konuyu sormuştum; en büyük kelime bu. (Bir cümleyle cevapla.) Şimdi kan."
+  },
+  {
+   "tip": "kutular",
+   "baslik": "Bugün akılda kalacak 8 madde",
+   "yazi": 46,
+   "kutular": [
+    {
+     "ton": "koyu",
+     "numara": 1,
+     "maddeler": [
+      "Demir ve B12 eksikliği: kırmızı, düz, yanan dil",
+      "Talasemi: kemik iliği büyür, çene genişler",
+      "Lösemi: şiş, kanayan diş eti",
+      "Trombositopeni: peteşi ve kan bülü"
+     ]
+    },
+    {
+     "ton": "mor",
+     "numara": 5,
+     "maddeler": [
+      "Hemofili: çekimden sonra durmayan kanama",
+      "Lenfoma: damakta ağrısız, yumuşak şişlik",
+      "Burkitt: çocukta hızla büyüyen çene",
+      "Miyelom: zımba deliği ve bisfosfonat"
+     ]
+    }
+   ],
+   "adimlar": [
+    {
+     "sure": 12,
+     "not": "Bugün aklınızda kalması gereken sekiz madde. İlk dördü kırmızı kan hücreleri, beyaz kan hücreleri ve trombosit: ağız kanın aynası."
+    },
+    {
+     "sure": 12,
+     "not": "Son dördü kanama bozukluğu ve üç tümör: lenfoma, Burkitt ve multipl miyelom. Her maddeden sonra telefondan bir soru."
+    }
+   ]
+  },
+  {
+   "tip": "adim",
+   "baslik": "Demir ve B12 eksikliği: kırmızı, düz, yanan dil",
+   "maddeler": [
+    {
+     "metin": "ağız köşesinde çatlak, dil papillalarında atrofi, yanma",
+     "sure": 10,
+     "not": "Beslenmeye bağlı en sık anemi demir eksikliği. Ağızda: ağız köşesinde çatlak, yani angular keilit, dil sırtında papilla kaybı ve yanma. Kandida da kolay yerleşir.",
+     "ust": "Demir",
+     "gorsel": [
+      {
+       "foto": "img/M6/l27-2.jpg",
+       "yazi": "Ağız köşesinde çatlak"
+      }
+     ]
+    },
+    {
+     "metin": "Plummer-Vinson: demir eksikliği + yutma güçlüğü + kaşık tırnak; ağız ve yemek borusu kanseri riski",
+     "sure": 10,
+     "not": "Demir eksikliğine yutma güçlüğü ve kaşık tırnak eşlik ederse Plummer-Vinson sendromu; ağız, farenks ve yemek borusunda skuamöz hücreli karsinom riski artar.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n17-16.jpg",
+       "yazi": "Dil sırtında yaygın papilla atrofisi"
+      }
+     ]
+    },
+    {
+     "metin": "kırmızı, parlak, yanan dil; elde ayakta uyuşma",
+     "sure": 10,
+     "not": "B12 eksikliğinde, en sık pernisiyöz anemide, dil kırmızı, parlak ve yanar; hastaların yarısından fazlasında dil tutulur. Elde ayakta uyuşma, karıncalanma eşlik edebilir.",
+     "ust": "B12",
+     "gorsel": [
+      {
+       "foto": "img/M6/n17-18.jpg",
+       "yazi": "Pernisiyöz anemide kırmızı, atrofik dil"
+      }
+     ]
+    },
+    {
+     "metin": "Mikroskopta atrofik epitel ve iri çekirdek: displazi sanılabilir",
+     "sure": 7,
+     "not": "Biyopside epitel incelir, çekirdekler büyür ve çekirdekçik belirginleşir; patolog bunu displazi sanabilir. İstek formuna aneminizi yazın.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n17-19.jpg",
+       "yazi": "Atrofik epitel, iri çekirdekler"
+      }
+     ]
+    },
+    {
+     "metin": "Yanan, kırmızı, düz dil ve ağız köşesi çatlağında önce hemogram, ferritin, B12",
+     "sure": 11,
+     "not": "Akılda kalsın: yanan, kırmızı, düzleşmiş dil ve ağız köşesi çatlağı gördüğünüzde önce tam kan sayımı, ferritin ve B12 isteyin; kandidayı da düşünün. Biyopsi ilk adım değil.",
+     "ust": "Akılda kalsın"
+    }
+   ],
+   "yazi": 40,
+   "ilerleme": [
+    1,
+    8
+   ],
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024) · Laskaris, *Color Atlas of Oral Diseases*, 4. baskı (Thieme, 2017)"
+  },
+  {
+   "tip": "soru",
+   "baslik": "Soru · Demir ve B12 eksikliği",
+   "soru": "A1",
+   "sure": 30,
+   "not": "(Sonuç.) Doğru B: tam kan sayımı ve B12 düzeyi.",
+   "ilerleme": [
+    1,
+    8
+   ]
+  },
+  {
+   "tip": "adim",
+   "baslik": "Talasemi: kemik iliği büyür, çene genişler",
+   "maddeler": [
+    {
+     "metin": "ilk yılda ağır anemi; kemik iliği 30 kata kadar hızlanır",
+     "sure": 14,
+     "not": "Talasemide hemoglobin zinciri az yapılır; eritrositler birkaç günde parçalanır. Talasemi majörde ağır anemi ilk yılda ortaya çıkar ve kemik iliği normalin otuz katına kadar hızlı çalışır. Akdeniz anemisi bizde iyi bilinen bir hastalık.",
+     "ust": "Talasemi",
+     "gorsel": [
+      {
+       "foto": "img/M6/l27-6.jpg",
+       "yazi": "Solukluk, diş dizisinde bozukluk"
+      }
+     ]
+    },
+    {
+     "metin": "Büyüyen ilik çeneleri genişletir: 'sincap yüzü', malokluzyon; grafide seyrek, ince trabekül",
+     "sure": 11,
+     "not": "Genişleyen kemik iliği çeneleri ağrısız büyütür: yanaklar dolgun, üst çene öne çıkar; buna sincap yüzü deniyor. Grafide çenede seyrek, ince trabeküller; dişler gecikmeli çıkar, malokluzyon olur.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-9.jpg",
+       "yazi": "Panoramik ve tomografide genişlemiş çene",
+       "sigdir": true
+      }
+     ]
+    },
+    {
+     "metin": "Kafatası grafisinde 'diken diken saç' görünümü",
+     "sure": 6,
+     "not": "Kafatası grafisinde kemik iliği dışa doğru büyür ve diken diken saç görünümü oluşur.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-10.jpg",
+       "yazi": "Kafatasında diken diken saç",
+       "sigdir": true
+      }
+     ]
+    },
+    {
+     "metin": "çenede trabekül azalır; osteomiyelit, kemik infarktı, nedensiz pulpa nekrozu",
+     "sure": 13,
+     "not": "Orak hücre anemisinde ağız bulguları özgül değil: çenede trabekül azalır, kafatasında daha hafif bir diken diken görünüm olur; alt çenede osteomiyelit, kemik infarktı, uzun süren uyuşma ve nedensiz pulpa nekrozu görülebilir.",
+     "ust": "Orak hücre",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-8.jpg",
+       "yazi": "Orak hücre: kafatasında trabekül değişikliği",
+       "sigdir": true
+      }
+     ]
+    },
+    {
+     "metin": "Genişlemiş çene ve malokluzyonda talasemiyi sor; demir şelatörü alan hasta mukormikoz riski taşır",
+     "sure": 12,
+     "not": "Akılda kalsın: genişlemiş çene ve malokluzyonu olan çocukta talasemiyi sorun. Bu hastalar sık kan alır ve demir şelatörü kullanır; ilk dersten hatırlayın, demir şelatörü mukormikoz riskini artırır.",
+     "ust": "Akılda kalsın"
+    }
+   ],
+   "yazi": 40,
+   "ilerleme": [
+    2,
+    8
+   ],
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024) · Laskaris, *Color Atlas of Oral Diseases*, 4. baskı (Thieme, 2017)"
+  },
+  {
+   "tip": "soru",
+   "baslik": "Soru · Talasemi ve orak hücre",
+   "soru": "A2",
+   "sure": 30,
+   "not": "(Sonuç.) Doğru E: talasemi majör.",
+   "ilerleme": [
+    2,
+    8
+   ]
+  },
+  {
+   "tip": "adim",
+   "baslik": "Lösemi: şiş, kanayan diş eti",
+   "maddeler": [
+    {
+     "metin": "Lösemik hücre diş etini doldurur: yaygın, süngerimsi, kanayan büyüme; en sık miyelomonositik tipte",
+     "sure": 9,
+     "not": "Lösemik hücreler diş etini doldurabilir: yaygın, süngerimsi, ağrısız, kolay kanayan bir büyüme. En sık akut miyeloid lösemilerin miyelomonositik ve monositik tiplerinde.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-17.jpg",
+       "yazi": "Yaygın diş eti büyümesi"
+      }
+     ]
+    },
+    {
+     "metin": "Normal hücreler azalır: halsizlik, peteşi ve kendiliğinden diş eti kanaması, derin ülser ve enfeksiyon",
+     "sure": 15,
+     "not": "Kemik iliğini lösemik hücreler doldurunca normal hücreler azalır. Eritrosit azalır: halsizlik, solukluk. Trombosit azalır: damakta peteşi, kendiliğinden diş eti kanaması; özellikle 10 ila 20 binin altında. Nötrofil azalır: derin, gri tabanlı ülserler; kandida ve herpes.",
+     "gorsel": [
+      {
+       "foto": "img/M6/l40-4.jpg",
+       "yazi": "Monositik lösemide diş eti büyümesi"
+      }
+     ]
+    },
+    {
+     "metin": "Çocukta en sık akut lenfoblastik, yaşlıda en sık kronik lenfositik lösemi",
+     "sure": 11,
+     "not": "Hangi yaşta hangisi: çocukta en sık akut lenfoblastik lösemi, yaşlıda en sık kronik lenfositik lösemi. Kronik miyeloid lösemide Philadelphia kromozomu, yani BCR-ABL füzyonu var.",
+     "gorsel": [
+      {
+       "foto": "img/M6/l40-4.jpg",
+       "yazi": "Monositik lösemide diş eti büyümesi"
+      },
+      {
+       "kutu": "**Çocukta** en sık akut lenfoblastik lösemi; **yaşlıda** en sık kronik lenfositik lösemi.",
+       "ton": "mor"
+      }
+     ]
+    },
+    {
+     "metin": "Şiş, kanayan diş eti + halsizlik ya da ateş: biyopsi değil, aynı gün tam kan sayımı",
+     "sure": 14,
+     "not": "Akılda kalsın: diş eti büyümesi ve kanamaya halsizlik, ateş ya da peteşi eşlik ediyorsa biyopsi ya da diş eti tedavisi değil, aynı gün tam kan sayımı. Lösemiyi ilk fark eden diş hekimi olabilir.",
+     "ust": "Akılda kalsın"
+    }
+   ],
+   "yazi": 40,
+   "ilerleme": [
+    3,
+    8
+   ],
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024) · Laskaris, *Color Atlas of Oral Diseases*, 4. baskı (Thieme, 2017)"
+  },
+  {
+   "tip": "soru",
+   "baslik": "Soru · Lösemi",
+   "soru": "A3",
+   "sure": 30,
+   "not": "(Sonuç.) Doğru D: trombositopeni.",
+   "ilerleme": [
+    3,
+    8
+   ]
+  },
+  {
+   "tip": "adim",
+   "baslik": "Trombositopeni: peteşi ve kan bülü",
+   "maddeler": [
+    {
+     "metin": "Normal trombosit 200.000–400.000/mm³; bulgular genellikle 100.000'in altında başlar",
+     "sure": 10,
+     "not": "Normal trombosit sayısı milimetreküpte 200 ila 400 bin. Bulgular genellikle 100 binin altında başlar. Neden üç: az yapım, çok yıkım ya da dalakta tutulma.",
+     "gorsel": [
+      {
+       "rakam": "100.000",
+       "aciklama": "trombosit/mm³ altında bulgular başlar"
+      }
+     ]
+    },
+    {
+     "metin": "Çiğneme travması kanatır: peteşi, ekimoz, hematom, kan bülü; kendiliğinden diş eti kanaması",
+     "sure": 11,
+     "not": "Çiğnerken mukozada oluşan küçük hasarlar normalde mikroskobik pıhtılarla kapanır. Trombosit azsa kan sızar: toplu iğne başı peteşiler, ekimoz, hematom ve kan bülü; kendiliğinden diş eti kanaması.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-16.jpg",
+       "yazi": "Damakta hematom"
+      }
+     ]
+    },
+    {
+     "metin": "çocukta virüs enfeksiyonundan sonra, çoğu kendiliğinden geçer; erişkin kadında kronik",
+     "sure": 13,
+     "not": "İmmün trombositopenide trombositlere karşı antikor gelişir. Çocukta virüs enfeksiyonundan sonra ani başlar, çoğu 4 ila 6 haftada kendiliğinden geçer. Erişkinde, en çok 20 ila 40 yaş kadında kronikleşir; dalak çıkarılabilir.",
+     "ust": "İTP",
+     "gorsel": [
+      {
+       "foto": "img/M6/l27-22.jpg",
+       "yazi": "Diş etinde peteşiler"
+      }
+     ]
+    },
+    {
+     "metin": "Nedensiz peteşi ya da kan bülünde trombosit say; 10.000 altında iç kanama öldürücü olabilir",
+     "sure": 12,
+     "not": "Akılda kalsın: açıklanamayan peteşi ya da kan bülü görürseniz trombosit sayısına bakın. On binin altında beyin ve iç organ kanaması öldürücü olabilir. Lösemi de ilk bu bulguyla gelebilir.",
+     "ust": "Akılda kalsın"
+    }
+   ],
+   "yazi": 40,
+   "ilerleme": [
+    4,
+    8
+   ],
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024) · Laskaris, *Color Atlas of Oral Diseases*, 4. baskı (Thieme, 2017)"
+  },
+  {
+   "tip": "soru",
+   "baslik": "Soru · Trombositopeni",
+   "soru": "A4",
+   "sure": 30,
+   "not": "(Sonuç.) Doğru C: peteşi.",
+   "ilerleme": [
+    4,
+    8
+   ]
+  },
+  {
+   "tip": "adim",
+   "baslik": "Hemofili: çekimden sonra durmayan kanama",
+   "maddeler": [
+    {
+     "metin": "faktör VIII eksik, X'e bağlı çekinik; hasta erkek, taşıyıcı kadın",
+     "sure": 11,
+     "not": "Hemofili A'da faktör VIII eksik. X kromozomuyla geçer: hastalar erkek, kadınlar taşıyıcı. Faktör eksikliğine bağlı kanama bozukluklarının yüzde 80 ila 85'i hemofili A.",
+     "ust": "Hemofili A",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-5.jpg",
+       "yazi": "Periodontal küretajdan sonra kanama"
+      }
+     ]
+    },
+    {
+     "metin": "faktör IX; tablo aynı, daha nadir",
+     "sure": 10,
+     "not": "Hemofili B'de faktör IX eksik; tablo aynı, daha nadir. Ağırlık kalan faktör düzeyine bağlı: yüzde beşin altında küçük travmayla bile morarma.",
+     "ust": "Hemofili B"
+    },
+    {
+     "metin": "Eklemlere ve kaslara kanama; ağızda dudak ve dil yaralanmalarında uzun kanama",
+     "sure": 12,
+     "not": "Kanama derin dokulara olur: diz eklemi, kaslar. Ağızda bebeklikte düşmelerle dudak ve dil yaralanmaları uzun kanar; çekim, küretaj ve kesi sonrası kanama durmaz ya da saatler sonra başlar.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-4.jpg",
+       "yazi": "Eklem içi kanama: dizde şişlik"
+      }
+     ]
+    },
+    {
+     "metin": "en sık kalıtsal kanama bozukluğu; trombosit sayısı normal, işlevi bozuk",
+     "sure": 10,
+     "not": "von Willebrand hastalığı en sık kalıtsal kanama bozukluğu; yaklaşık 800 ila 1000 kişide bir. Trombosit sayısı normal ama yapışma bozuk; çoğu hafif seyirli.",
+     "ust": "von Willebrand"
+    },
+    {
+     "metin": "Kanama öyküsünde işlemden önce hematoloğa danış; dikiş, lokal hemostaz, antifibrinolitik; aspirin verme",
+     "sure": 11,
+     "not": "Akılda kalsın: uzamış kanama öyküsü olan hastada cerrahiden önce hematoloğa danışın; gerekirse faktör verilir. İşlem atravmatik yapılır, yara dikilir, fibrin yapıştırıcı ve antifibrinolitik kullanılır. Aspirin verilmez.",
+     "ust": "Akılda kalsın"
+    }
+   ],
+   "yazi": 40,
+   "ilerleme": [
+    5,
+    8
+   ],
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024)"
+  },
+  {
+   "tip": "soru",
+   "baslik": "Soru · Hemofili ve von Willebrand",
+   "soru": "A5",
+   "sure": 30,
+   "not": "(Sonuç.) Doğru A: von Willebrand hastalığı.",
+   "ilerleme": [
+    5,
+    8
+   ]
+  },
+  {
+   "tip": "adim",
+   "baslik": "Lenfoma: damakta ağrısız, yumuşak şişlik",
+   "maddeler": [
+    {
+     "metin": "Ağızda lenfoma çoğu non-Hodgkin ve lenf nodu dışında çıkar; Hodgkin ağızda nadir",
+     "sure": 10,
+     "not": "Ağızda gördüğümüz lenfomaların çoğu non-Hodgkin lenfoma ve lenf nodu dışında, yani ekstranodal çıkar. Hodgkin lenfoma neredeyse her zaman lenf nodunda başlar; ağızda nadir.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-29.jpg",
+       "yazi": "Sert damağın arkasında ağrısız şişlik"
+      }
+     ]
+    },
+    {
+     "metin": "En sık sert damağın arkası, vestibül, diş eti: ağrısız, süngerimsi, mor; 'protez sıkmaya başladı'",
+     "sure": 11,
+     "not": "Ağızda en sık sert damağın arka kısmında, vestibülde ve diş etinde: ağrısız, süngerimsi, kırmızı-mor bir şişlik; ülserli olabilir. Protez kullanan hasta 'protezim sıkmaya başladı' der.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-30.jpg",
+       "yazi": "Üst çenede ülserli kitle"
+      }
+     ]
+    },
+    {
+     "metin": "Kemikte: diş ağrısı gibi ağrı, çenede uyuşma; grafide sınırları belirsiz radyolüsens",
+     "sure": 10,
+     "not": "Çene kemiğinde lenfoma diş ağrısı gibi belirsiz bir ağrı yapar; alt çenede uyuşma, yani uyuşuk çene. Grafide sınırları belirsiz, düzensiz bir radyolüsens.",
+     "gorsel": [
+      {
+       "foto": "img/M6/r_dbbhl_grafi.jpg",
+       "yazi": "Alt çenede diffüz büyük B hücreli lenfoma",
+       "sigdir": true
+      }
+     ]
+    },
+    {
+     "metin": "Sjögren'de MALT lenfoma, HIV'de plazmablastik lenfoma; damakta ağrısız kitle: biyopsi",
+     "sure": 11,
+     "not": "Akılda kalsın: damakta ağrısız, yumuşak kitleyi izlemeyin, biyopsi alın. Sjögren zemininde tükürük bezinde MALT lenfoma, HIV'li hastada ağızda plazmablastik lenfoma beklenir. Tanıyı immünohistokimya koyar.",
+     "ust": "Akılda kalsın",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-32.jpg",
+       "yazi": "Atipik lenfoid hücreler"
+      }
+     ]
+    }
+   ],
+   "yazi": 40,
+   "ilerleme": [
+    6,
+    8
+   ],
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024) · Fakülte ders notları"
+  },
+  {
+   "tip": "soru",
+   "baslik": "Soru · Lenfoma",
+   "soru": "A6",
+   "sure": 30,
+   "not": "(Sonuç.) Doğru B: damak.",
+   "ilerleme": [
+    6,
+    8
+   ]
+  },
+  {
+   "tip": "adim",
+   "baslik": "Burkitt lenfoma: çocukta hızla büyüyen çene",
+   "maddeler": [
+    {
+     "metin": "Yüksek dereceli B hücreli lenfoma; endemik tipte EBV, Orta Afrika, 7 yaş civarı; %50–70'i çenede",
+     "sure": 16,
+     "not": "Burkitt lenfoma çok hızlı büyüyen, yüksek dereceli bir B hücreli lenfoma. Endemik tipi Orta Afrika'da, yedi yaş civarındaki çocuklarda görülür ve EBV ile ilişkilidir; yüzde 50 ila 70'i çenede başlar. Bizde görülen sporadik tip daha çok karında.",
+     "gorsel": [
+      {
+       "foto": "img/M6/l40-14.jpg",
+       "yazi": "Çenede genişleme"
+      }
+     ]
+    },
+    {
+     "metin": "Arka çene; üst çene alttan 2 kat sık; dişler sallanır, süt dişleri erken düşer",
+     "sure": 11,
+     "not": "Çenenin arka bölgeleri tutulur, üst çene alttan iki kat sık. Yüz şişer, dişler sallanır, süt dişleri erken düşer. Erken bulgu lamina duranın yer yer kaybolması.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-38.jpg",
+       "yazi": "Dört bölgede kemik yıkımı, sallanan dişler"
+      }
+     ]
+    },
+    {
+     "metin": "Mikroskopta 'yıldızlı gökyüzü'; Ki-67 ile hücrelerin neredeyse tamamı bölünüyor",
+     "sure": 13,
+     "not": "Kapaktaki görüntü buydu: mor tümör hücreleri gökyüzü, aralarındaki açık renkli makrofajlar yıldız; yıldızlı gökyüzü görünümü. Ki-67 boyası hücrelerin neredeyse yüzde yüzünün bölündüğünü gösterir; MYC gen değişikliği tanıyı doğrular.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-39.jpg",
+       "yazi": "Yıldızlı gökyüzü"
+      }
+     ]
+    },
+    {
+     "metin": "Çocukta günler içinde büyüyen çene şişliği ve sallanan dişler: periodontit sanma, hemen biyopsi",
+     "sure": 13,
+     "not": "Akılda kalsın: çocukta günler, haftalar içinde büyüyen çene şişliği ve sallanan dişler periodontit ya da diş apsesi değildir; hemen biyopsi. Burkitt kemoterapiye iyi yanıt verir; zaman kaybı hastaya pahalıya patlar.",
+     "ust": "Akılda kalsın"
+    }
+   ],
+   "yazi": 40,
+   "ilerleme": [
+    7,
+    8
+   ],
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024) · Laskaris, *Color Atlas of Oral Diseases*, 4. baskı (Thieme, 2017)"
+  },
+  {
+   "tip": "soru",
+   "baslik": "Soru · Burkitt lenfoma",
+   "soru": "A7",
+   "sure": 30,
+   "not": "(Sonuç.) Doğru C: epstein-Barr virüsü.",
+   "ilerleme": [
+    7,
+    8
+   ]
+  },
+  {
+   "tip": "adim",
+   "baslik": "Multipl miyelom: zımba deliği ve bisfosfonat",
+   "maddeler": [
+    {
+     "metin": "Plazma hücresi tümörü; 60–70 yaş; kemik ağrısı, patolojik kırık, böbrek yetmezliği, anemi",
+     "sure": 10,
+     "not": "Multipl miyelom plazma hücresi tümörü. Tanı yaşı 60 ile 70 arası. Bel ağrısı başta olmak üzere kemik ağrısı, patolojik kırık, anemi ve böbrek yetmezliği.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-44.jpg",
+       "yazi": "Tabaka hâlinde tümöral plazma hücreleri"
+      }
+     ]
+    },
+    {
+     "metin": "Çene tutulumu %30'a kadar: zımba deliği gibi radyolüsensler; idrarda Bence Jones proteini",
+     "sure": 13,
+     "not": "Çeneler hastaların yüzde otuzuna kadarında tutulur: grafide zımba deliği gibi keskin sınırlı radyolüsensler. İdrarda hafif zincirler görülür: Bence Jones proteini. Tümör hücreleri tek tip hafif zincir taşır, ya kappa ya lambda.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-43.jpg",
+       "yazi": "Alt çenede zımba deliği radyolüsensler",
+       "sigdir": true
+      }
+     ]
+    },
+    {
+     "metin": "Hastaların %10–15'inde amiloid birikir: dil büyür, sertleşir",
+     "sure": 11,
+     "not": "Hafif zincirler dokuda amiloid olarak birikebilir; hastaların yüzde 10 ila 15'inde. Ağızda en sık dil: büyür, sertleşir, nodüler olur. Amiloidoz miyelomun ilk bulgusu olabilir.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n17-8.jpg",
+       "yazi": "Amiloidozda büyümüş dil"
+      }
+     ]
+    },
+    {
+     "metin": "Bu hastalar bisfosfonat alır: çekimden önce ilaçlarını sor, osteonekroz riski",
+     "sure": 13,
+     "not": "Akılda kalsın: miyelom hastaları kemik için damardan bisfosfonat alır; ilaca bağlı çene osteonekrozu olgularının yüzde 43'ü miyelom hastası. Çekimden önce ilaçlarını sorun; mümkünse dişleri tedaviden önce elden geçirin.",
+     "ust": "Akılda kalsın"
+    }
+   ],
+   "yazi": 40,
+   "ilerleme": [
+    8,
+    8
+   ],
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024)"
+  },
+  {
+   "tip": "soru",
+   "baslik": "Soru · Multipl miyelom",
+   "soru": "A8",
+   "sure": 30,
+   "not": "(Sonuç.) Doğru E: serum ve idrar protein elektroforezi.",
+   "ilerleme": [
+    8,
+    8
+   ]
+  },
+  {
+   "tip": "ozet",
+   "baslik": "8 maddede bugünkü ders",
+   "sure": 40,
+   "not": "Toparlayalım: sekiz madde, her birinin akılda kalacak cümlesi. Fotoğrafını çekmek isteyen çeksin. Şimdi karar sizin: devam mı, tamam mı?",
+   "maddeler": [
+    {
+     "ust": "Demir ve B12",
+     "metin": "Kırmızı, düz, yanan dil ve ağız köşesi çatlağı: önce hemogram, ferritin, B12"
+    },
+    {
+     "ust": "Talasemi",
+     "metin": "Büyüyen ilik çeneyi genişletir: sincap yüzü; demir şelatörü mukormikoz riski"
+    },
+    {
+     "ust": "Lösemi",
+     "metin": "Şiş, kanayan diş eti + halsizlik ya da ateş: aynı gün tam kan sayımı"
+    },
+    {
+     "ust": "Trombositopeni",
+     "metin": "Nedensiz peteşi ve kan bülünde trombosit say"
+    },
+    {
+     "ust": "Hemofili",
+     "metin": "Kanama öyküsünde işlemden önce hematoloğa danış; aspirin verme"
+    },
+    {
+     "ust": "Lenfoma",
+     "metin": "Damakta ağrısız, yumuşak, mor kitle: izleme, biyopsi"
+    },
+    {
+     "ust": "Burkitt",
+     "metin": "Çocukta hızla büyüyen çene ve sallanan dişler: yıldızlı gökyüzü, hemen biyopsi"
+    },
+    {
+     "ust": "Multipl miyelom",
+     "metin": "Zımba deliği radyolüsensler; bisfosfonat alır, çekimden önce sor"
+    }
+   ]
+  },
+  {
+   "tip": "soru",
+   "baslik": "Tamam mı, devam mı?",
+   "soru": "K1",
+   "sure": 40,
+   "alan": true,
+   "yazi": 84,
+   "aciklama": "Tamam çıkarsa çıkış biletine geçiyoruz; devam çıkarsa açılış vakasıyla ayrıntılara giriyoruz.",
+   "not": "Ana maddeler bitti. Sonucu gösteriyorum. TAMAM çıkarsa kumandada Slaytlar menüsünden 'Çıkış bileti'ne atla. DEVAM çıkarsa → ile açılış vakasından sürdür."
+  },
+  {
+   "tip": "adim",
+   "baslik": "Açılış vakası: şiş, kanayan diş eti",
+   "maddeler": [
+    {
+     "metin": "17 yaşında erkek; düzenli ilaç kullanmıyor",
+     "sure": 6,
+     "not": "Hastamız 17 yaşında bir erkek; düzenli kullandığı ilaç yok.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-17.jpg",
+       "yazi": "Diş etleri"
+      },
+      {
+       "soruIsareti": "Devamı dersin sonunda"
+      },
+      {
+       "kutu": "Tahminini telefondan gir. Cevap dersin sonunda.",
+       "ton": "vurgu"
+      }
+     ]
+    },
+    {
+     "metin": "Üç haftadır diş etleri şişiyor; fırçalarken kanıyor",
+     "sure": 6,
+     "not": "Üç haftadır diş etleri şişiyor ve fırçalarken kanıyor."
+    },
+    {
+     "metin": "Diş eti yaygın büyümüş, mor-kırmızı, süngerimsi; plak az",
+     "sure": 6,
+     "not": "Diş eti yaygın büyümüş, mor-kırmızı ve süngerimsi; ama plak az, büyümeyi açıklamıyor."
+    },
+    {
+     "metin": "Yumuşak damakta peteşiler",
+     "sure": 6,
+     "not": "Yumuşak damakta peteşiler var."
+    },
+    {
+     "metin": "Son bir haftadır halsiz; iki kez ateşlenmiş",
+     "sure": 6,
+     "not": "Son bir haftadır halsiz, iki kez ateşlenmiş. Tahmininizi telefondan girin; cevabı dersin sonunda açacağım."
+    }
+   ],
+   "soruAc": "W1",
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024)"
+  },
+  {
+   "tip": "soru",
+   "baslik": "Açılış vakası: tahminin ne?",
+   "soru": "W1",
+   "sure": 35,
+   "not": "Dağılımı gösteriyorum, yorum yok. Dersin sonunda tetkik sonucu gelecek.",
+   "devam": true,
+   "gorsel": [
+    {
+     "foto": "img/M6/n13-17.jpg"
+    }
+   ],
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024)"
+  },
+  {
+   "tip": "kutular",
+   "baslik": "Dersin planı: dört grup",
+   "kutular": [
+    {
+     "baslik": "1 · Kırmızı seri",
+     "ton": "koyu",
+     "maddeler": [
+      "Kan yapımı ve kemik iliği",
+      "Hemolitik anemiler: talasemi, orak hücre",
+      "Aplastik anemi",
+      "Demir, B12 ve folat eksikliği"
+     ]
+    },
+    {
+     "baslik": "2 · Trombosit ve pıhtılaşma",
+     "ton": "mor",
+     "maddeler": [
+      "Miyeloproliferatif hastalıklar",
+      "Trombositopeni, İTP, TTP",
+      "Hemofili, von Willebrand"
+     ]
+    },
+    {
+     "baslik": "3 · Beyaz seri ve lenfoid doku",
+     "ton": "pembe",
+     "maddeler": [
+      "Nötropeni",
+      "Lenfoid hiperplazi",
+      "Hodgkin ve non-Hodgkin lenfoma",
+      "Lösemi, Langerhans hücreli histiyositoz",
+      "Plazmasitom, multipl miyelom"
+     ]
+    },
+    {
+     "baslik": "4 · Sistemik ve nöromüsküler",
+     "ton": "mor",
+     "maddeler": [
+      "Diyabet, hipotiroidi, vitaminler",
+      "Piyostomatit vejetans, üremik stomatit",
+      "Bell paralizisi, trigeminal nevralji"
+     ]
+    },
+    {
+     "baslik": null,
+     "ton": "vurgu",
+     "maddeler": [
+      "Her hastalıkta aynı üç soru: **ağızda ne görürsün**, **hangi tetkik**, **işlemden önce ne yaparsın**."
+     ]
+    }
+   ],
+   "adimlar": [
+    {
+     "sure": 9,
+     "not": "Birinci grup kırmızı seri: anemiler."
+    },
+    {
+     "sure": 8,
+     "not": "İkinci grup trombosit ve pıhtılaşma: kanayan hasta."
+    },
+    {
+     "sure": 9,
+     "not": "Üçüncü grup beyaz seri ve lenfoid doku: nötropeni, lenfoma, lösemi, miyelom."
+    },
+    {
+     "sure": 8,
+     "not": "Dördüncü grup ders notunun son kısmı: sistemik ve nöromüsküler hastalıklar."
+    },
+    {
+     "sure": 8,
+     "not": "Her hastalıkta üç soru: ağızda ne görürüz, hangi tetkiki isteriz, işlemden önce ne yaparız."
+    }
+   ]
+  },
+  {
+   "tip": "adim",
+   "baslik": "Kan yapımı ve kemik iliği",
+   "maddeler": [
+    {
+     "metin": "Embriyoda karaciğerde, 4. aydan sonra kemik iliğinde; erişkinde omurga, sternum, kafatası, pelvis",
+     "sure": 10,
+     "not": "Kısa hatırlatma. Kan embriyoda önce karaciğerde, dördüncü aydan sonra kemik iliğinde yapılır. Erişkinde kan yapımı omurga, sternum, kafatası, kaburga ve pelviste sürer.",
+     "gorsel": [
+      {
+       "foto": "img/M6/r_kemik_iligi.jpg",
+       "yazi": "Kemik iliği: yağ hücreleri arasında kan yapıcı hücreler"
+      }
+     ]
+    },
+    {
+     "metin": "İlikte dört öğe: kan hücreleri ve öncülleri, kök hücre, sinüzoidler, destek dokusu",
+     "sure": 11,
+     "not": "Kemik iliğinde kan hücreleri ve öncülleri, kendini yenileyen kök hücre, olgun hücrelerin kana geçtiği sinüzoidler ve destek dokusu bulunur; granülositler iliğin yaklaşık yüzde 60'ı."
+    },
+    {
+     "metin": "Kan ihtiyacı artınca ilik genişler, gerekirse karaciğer ve dalakta kan yapılır",
+     "sure": 9,
+     "not": "Kan ihtiyacı artınca, örneğin talasemide, ilik genişler; yetmezse karaciğer ve dalakta da kan yapılır: ekstramedüller hematopoez. Çenedeki genişlemenin nedeni bu."
+    }
+   ],
+   "serit": [
+    1
+   ],
+   "opsiyonel": true,
+   "kaynak": "Fakülte ders notları"
+  },
+  {
+   "tip": "adim",
+   "baslik": "Aplastik anemi ve nötropeni: enfeksiyon ve ülser",
+   "maddeler": [
+    {
+     "metin": "ilik boşalır; kanama, peteşi, ülser, kandida ve herpes",
+     "sure": 13,
+     "not": "Aplastik anemide kemik iliği boşalır; üç seri birden azalır. Ağızda kendiliğinden diş eti kanaması, peteşi, purpura, ülserler; kandida ve herpes kolay yerleşir. Çekimde kanama ve enfeksiyon riski var; profilaktik antibiyotik gerekir.",
+     "ust": "Aplastik anemi",
+     "gorsel": [
+      {
+       "foto": "img/M6/l27-20.jpg",
+       "yazi": "Üst dudakta kanamalı ülser"
+      }
+     ]
+    },
+    {
+     "metin": "derin, zımbalanmış, gri tabanlı ülser; en çok diş eti",
+     "sure": 10,
+     "not": "Nötrofil azalınca ağız florasına karşı savunma kalmaz: derin, zımbalanmış gibi, gri-beyaz nekrotik tabanlı ülserler; en çok diş etinde. Ülserin çevresinde kızarıklık az olabilir.",
+     "ust": "Nötropeni",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-12.jpg",
+       "yazi": "Damakta nötropenik ülser"
+      }
+     ]
+    },
+    {
+     "metin": "yaklaşık 21 günde bir ateş ve ülser; çocukta erken periodontal yıkım",
+     "sure": 10,
+     "not": "Siklik nötropenide nötrofiller yaklaşık 21 günde bir düşer: her seferinde ateş, ülser ve diş eti iltihabı. Çocukta erken ve ağır periodontal kemik kaybı yapar.",
+     "ust": "Siklik nötropeni",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-14.jpg",
+       "yazi": "Süt azıları arasında kemik kaybı",
+       "sigdir": true
+      }
+     ]
+    }
+   ],
+   "serit": [
+    1,
+    3
+   ],
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024) · Laskaris, *Color Atlas of Oral Diseases*, 4. baskı (Thieme, 2017)"
+  },
+  {
+   "tip": "adim",
+   "baslik": "Miyeloproliferatif hastalıklar",
+   "maddeler": [
+    {
+     "metin": "Kronik miyeloid lösemi: Philadelphia kromozomu (BCR-ABL); akut lösemiye dönüşebilir",
+     "sure": 14,
+     "not": "Kronik miyeloproliferatif hastalıklar iliğin bir hücre serisinin kontrolsüz çoğalması. Kronik miyeloid lösemide Philadelphia kromozomu, yani 9 ve 22. kromozomlar arasında yer değiştirme ve BCR-ABL füzyonu var; sinsi seyreder, akut lösemiye dönüşebilir.",
+     "ust": "KML"
+    },
+    {
+     "metin": "eritrosit artar (hematokrit yüksek); JAK2; dil kırmızı-mor, diş eti kanar",
+     "sure": 16,
+     "not": "Polisitemi verada eritrosit kütlesi artar; hematokrit yükselir. Hastaların yüzde 95'inden fazlasında JAK2 mutasyonu var. Yüz kırmızı, banyodan sonra kaşıntı; ağızda kırmızı-mor dil ve diş eti kanaması. Yüzde 2 ila 10'unda akut lösemi gelişir.",
+     "ust": "Polisitemi vera"
+    },
+    {
+     "metin": "trombosit çok ama işlevsiz; hem kanama hem tromboz",
+     "sure": 6,
+     "not": "Esansiyel trombositemide trombosit sayısı artar ama işlevleri bozuk; hasta hem kanar hem pıhtı atar.",
+     "ust": "Esansiyel trombositemi"
+    },
+    {
+     "metin": "ilik fibrozlaşır; dalakta ve nadiren çenede kitle yapan kan yapımı",
+     "sure": 10,
+     "not": "Primer miyelofibrozda ilik fibrozlaşır, kan yapımı ilik dışına taşar: dalak büyür; nadiren alt ve üst çenenin yumuşak dokusunda kitle yapan kan yapım odakları görülür.",
+     "ust": "Miyelofibroz"
+    }
+   ],
+   "serit": [
+    2
+   ],
+   "dus": true
+  },
+  {
+   "tip": "adim",
+   "baslik": "Kanayan hasta koltukta",
+   "maddeler": [
+    {
+     "metin": "Öyküyü sor: çekimden ya da kesiden sonra uzun kanama, morarma, ailede kanama",
+     "sure": 10,
+     "not": "Her cerrahi işlemden önce öykü: daha önceki çekimde ya da kesilerde kanama uzun sürdü mü, kolay morarma var mı, ailede kanama hastalığı var mı?",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-5.jpg",
+       "yazi": "Küretajdan sonra durmayan kanama"
+      }
+     ]
+    },
+    {
+     "metin": "İlaçları sor: antikoagülan, antiagregan, kemoterapi, bisfosfonat",
+     "sure": 6,
+     "not": "İlaçları sorun: varfarin ve yeni antikoagülanlar, aspirin ve diğer antiagreganlar, kemoterapi, bisfosfonat."
+    },
+    {
+     "metin": "Tetkik: tam kan sayımı, PT/INR, aPTT; hemofilide aPTT uzar, trombosit normal",
+     "sure": 13,
+     "not": "Tetkik: tam kan sayımı, PT ve INR, aPTT. Hemofili A ve B'de aPTT uzar, trombosit sayısı normaldir; von Willebrand'da trombosit işlev testi de bozuktur. Trombositopenide sayı düşük.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-5.jpg",
+       "yazi": "Küretajdan sonra durmayan kanama"
+      },
+      {
+       "kutu": "**Hemofili:** aPTT uzun, trombosit normal. **Trombositopeni:** sayı düşük. **von Willebrand:** trombosit işlevi bozuk.",
+       "ton": "mor"
+      }
+     ]
+    },
+    {
+     "metin": "Hematolojiyle birlikte planla; atravmatik cerrahi, dikiş, lokal hemostatik, antifibrinolitik",
+     "sure": 11,
+     "not": "Akılda kalsın: kanama bozukluğu olan hastada işlemi hematologla birlikte planlayın. Atravmatik çalışın, yarayı dikin, lokal hemostatik ajan ve antifibrinolitik ağız gargarası kullanın; ağrı için aspirin vermeyin.",
+     "ust": "Akılda kalsın"
+    }
+   ],
+   "serit": [
+    2
+   ],
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024)"
+  },
+  {
+   "tip": "adim",
+   "baslik": "Her şişlik lenfoma değil: lenfoid hiperplazi",
+   "maddeler": [
+    {
+     "metin": "Ağızda lenfoid doku bol: tonsil, dil kökü, yumuşak damak, ağız tabanı",
+     "sure": 13,
+     "not": "Ağızda ve orofarenkste lenfoid doku boldur: tonsiller, dil kökü, dil kenarının arkası, yumuşak damak ve ağız tabanı. Buralarda iltihaba yanıt olarak lenfoid hiperplazi görülür; çocuk ve gençlerde daha belirgin.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-2.jpg",
+       "yazi": "Dil kenarının arkasında düz yüzeyli papül"
+      }
+     ]
+    },
+    {
+     "metin": "Akut enfeksiyonda lenf nodu ağrılı, hareketli; kronik enfeksiyonda büyük, sert olabilir",
+     "sure": 7,
+     "not": "Akut enfeksiyonda lenf nodları büyük, gergin, ağrılı ve hareketli. Kronik enfeksiyonda büyük ve sert olabilir; lenfomayla karışır."
+    },
+    {
+     "metin": "Kuşku: ağrısız, giderek büyüyen, yapışık, iki taraf arasında belirgin farklı",
+     "sure": 8,
+     "not": "Kuşkulanın: ağrısız, haftalardır büyüyen, çevreye yapışık nod; ya da iki tonsil arasında belirgin fark. Bu durumda lenfoma dışlanmalı.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-1.jpg",
+       "yazi": "Büyük tonsil: iki taraf farklıysa araştır"
+      }
+     ]
+    },
+    {
+     "metin": "Mikroskopta belirgin germinal merkezli foliküller, artık yutmuş makrofajlar",
+     "sure": 8,
+     "not": "Reaktif hiperplazide mikroskopta belirgin germinal merkezli foliküller ve hücre artıklarını yutmuş makrofajlar görülür; düzen korunmuştur. Lenfomada düzen bozulur."
+    }
+   ],
+   "serit": [
+    3
+   ],
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024)"
+  },
+  {
+   "tip": "adim",
+   "baslik": "Hodgkin lenfoma: Reed-Sternberg hücresi",
+   "maddeler": [
+    {
+     "metin": "Neredeyse her zaman lenf nodunda başlar; %70–75 boyun ve köprücük üstü",
+     "sure": 12,
+     "not": "Hodgkin lenfoma neredeyse her zaman lenf nodunda başlar; yüzde 70 ila 75'i boyunda ve köprücük kemiğinin üstünde ağrısız, giderek büyüyen nodlarla. Ağızda primer Hodgkin çok nadir.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-25.jpg",
+       "yazi": "Boyun ve köprücük üstünde kitleler"
+      }
+     ]
+    },
+    {
+     "metin": "İki yaş tepesi: 15–35 ve 50 üstü; ateş, gece terlemesi, kilo kaybı (B belirtileri)",
+     "sure": 13,
+     "not": "İki yaş tepesi var: 15 ila 35 yaş ve 50 yaş üstü. Hastaların üçte birinde ateş, gece terlemesi, kilo kaybı ve kaşıntı olur; bunlar B belirtileri ve evrelemede kullanılır."
+    },
+    {
+     "metin": "Tümör hücresi az: Reed-Sternberg hücresi (baykuş gözü), CD15 ve CD30 pozitif",
+     "sure": 15,
+     "not": "Tümör hücresi dokunun yalnız yüzde 0,1 ila 2'si; geri kalanı iltihap hücresi. Tanıyı Reed-Sternberg hücresi koyar: iki çekirdekli, baykuş gözü gibi, iri çekirdekçikli. CD15 ve CD30 ile boyanır; EBV ile ilişkili olabilir.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-26.jpg",
+       "yazi": "Reed-Sternberg hücresi"
+      }
+     ]
+    },
+    {
+     "metin": "Klasik tipler: nodüler sklerozan en sık (genç kadın), mikst selüler ikinci; lenfositten fakir en kötü",
+     "sure": 16,
+     "not": "Klasik Hodgkin'in tipleri: nodüler sklerozan en sık, genç kadında; mikst selüler ikinci sıklıkta, erkekte; lenfositten zengin tipin seyri en iyi, lenfositten fakir tipin en kötü. Nodüler lenfosit predominant Hodgkin lenfoma ayrı bir hastalık; 2022'de yayımlanan Uluslararası Uzlaşı Sınıflaması (ICC) ona nodüler lenfosit predominant B hücreli lenfoma adını verdi, WHO 2022 eski adı korudu.",
+     "gorsel": [
+      {
+       "foto": "img/M6/r_hodgkin_ihk.jpg",
+       "yazi": "Hodgkin: immünohistokimya paneli",
+       "sigdir": true
+      }
+     ]
+    }
+   ],
+   "serit": [
+    3
+   ],
+   "dus": true,
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024) · Fakülte ders notları"
+  },
+  {
+   "tip": "adim",
+   "baslik": "Non-Hodgkin lenfomanın ağızdaki tipleri",
+   "maddeler": [
+    {
+     "metin": "%85'i B hücreli; düşük ve yüksek dereceli; bağışıklık bozukluğu ve otoimmün hastalıkta sık",
+     "sure": 14,
+     "not": "Non-Hodgkin lenfomaların yaklaşık yüzde 85'i B hücreli. Düşük dereceli olanlar yavaş, yüksek dereceli olanlar hızlı büyür. Doğuştan bağışıklık yetmezliği, AIDS, organ nakli ve Sjögren, lupus gibi otoimmün hastalıklarda sıklığı artar."
+    },
+    {
+     "metin": "Sjögren zemininde tükürük bezinde; düşük dereceli",
+     "sure": 12,
+     "not": "MALT lenfoma, yani mukoza ilişkili lenfoid doku lenfoması, düşük dereceli: Sjögren hastasının parotisinde en sık; damakta küçük tükürük bezlerinde de görülür. Küçük hücreler bez kanallarını işgal eder.",
+     "ust": "MALT",
+     "gorsel": [
+      {
+       "foto": "img/M6/r_malt.jpg",
+       "yazi": "MALT lenfoma: bez epitelini işgal eden hücreler"
+      }
+     ]
+    },
+    {
+     "metin": "En sık yüksek dereceli tip; normal lenfositin 5 katı büyük hücreler",
+     "sure": 11,
+     "not": "Diffüz büyük B hücreli lenfoma en sık yüksek dereceli tip; normal lenfositin yaklaşık beş katı büyüklükte, belirgin çekirdekçikli hücrelerden oluşur. Damakta, diş etinde, çenede kitle.",
+     "ust": "Diffüz büyük B hücreli",
+     "gorsel": [
+      {
+       "foto": "img/M6/r_dbbhl.jpg",
+       "yazi": "Büyük atipik lenfoid hücreler"
+      }
+     ]
+    },
+    {
+     "metin": "Plazmablastik lenfoma: HIV ve EBV, ağız içinde; NK/T hücreli lenfoma: burun ve damakta orta hat yıkımı",
+     "sure": 14,
+     "not": "HIV'li ve EBV pozitif hastada ağızda plazmablastik lenfoma sık. Ekstranodal NK/T hücreli lenfoma, burun tipi, EBV ile ilişkili ve kötü seyirli; burunda ve damakta orta hatta yıkıcı ülser yapar, damak delinebilir.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-41.jpg",
+       "yazi": "NK/T hücreli lenfoma: damakta yıkım",
+       "sigdir": true
+      }
+     ]
+    },
+    {
+     "metin": "Mikozis fungoides: deride T hücreli lenfoma; ağız tutulumu nadir",
+     "sure": 7,
+     "not": "Mikozis fungoides deride başlayan T hücreli bir lenfoma; ağız tutulumu nadir ama DUS T hücreli olanı sorar."
+    }
+   ],
+   "serit": [
+    3
+   ],
+   "dus": true,
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024) · Fakülte ders notları"
+  },
+  {
+   "tip": "adim",
+   "baslik": "Patoloğun notu: lenfoma şüphesinde biyopsi",
+   "maddeler": [
+    {
+     "metin": "Yeterli doku al: küçük, ezilmiş biyopside lenfoma tanısı konamaz",
+     "sure": 8,
+     "not": "Lenfoma şüphesinde biyopsinin kalitesi tanıyı belirler. Küçük ve ezilmiş parçada lenfoid hücreler ezilme artefaktıyla bozulur; patolog tip veremez.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-31.jpg",
+       "yazi": "Epitel altında yaygın lenfoid infiltrasyon"
+      },
+      {
+       "not": {
+        "baslik": "lenfomada taze doku",
+        "metin": "Bir parça **taze** (serum fizyolojikle ıslatılmış gazlı bezde, hemen) akım sitometri ve moleküler test için; kalanı **formaline**. Pensle ezme, koterle yakma."
+       }
+      }
+     ]
+    },
+    {
+     "metin": "Pensle sıkma, koterle yakma; insizyonel biyopsi yeterince derin ve büyük olsun",
+     "sure": 6,
+     "not": "Dokuyu pensle sıkmayın, koterle yakmayın. İnsizyonel biyopsi yeterince büyük ve derin olsun."
+    },
+    {
+     "metin": "Bir parça taze kalsın: akım sitometri ve moleküler test için; kalanı formalin",
+     "sure": 10,
+     "not": "Bir parça taze kalmalı: serum fizyolojikle ıslatılmış gazlı bezde hemen laboratuvara; akım sitometri ve moleküler testler için. Kalanı formaline. Laboratuvarı önceden arayın."
+    },
+    {
+     "metin": "İstek formuna: ne zamandır, ne hızla büyüyor, B belirtileri, HIV, Sjögren, nakil",
+     "sure": 13,
+     "not": "Akılda kalsın: istek formuna kitlenin ne zamandır olduğunu, ne hızla büyüdüğünü, ateş, gece terlemesi, kilo kaybı olup olmadığını ve HIV, Sjögren, organ nakli gibi zeminleri yazın. Patolog bu bilgilerle panel seçer.",
+     "ust": "Akılda kalsın"
+    }
+   ],
+   "serit": [
+    3
+   ],
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024)"
+  },
+  {
+   "tip": "adim",
+   "baslik": "Langerhans hücreli histiyositoz: havada asılı dişler",
+   "maddeler": [
+    {
+     "metin": "Çoğu 15 yaş altında; çeneler %10–20'sinde tutulur; en sık alt çenenin arkası",
+     "sure": 14,
+     "not": "Bu hastalık ders notunda yok, Neville'den ekledim; çünkü çocukta periodontitis sanılan bir tümör. Hastaların yarısından fazlası 15 yaşından küçük; çeneler yüzde 10 ila 20'sinde tutulur, en sık alt çenenin arka bölgesi.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-20.jpg",
+       "yazi": "Azı bölgelerinde ağır kemik kaybı",
+       "sigdir": true
+      }
+     ]
+    },
+    {
+     "metin": "Alveol kemiği kepçeyle oyulmuş gibi: dişler kemiksiz kalır, sallanır; ağır periodontit sanılır",
+     "sure": 11,
+     "not": "Alveol kemiği kepçeyle oyulmuş gibi yıkılır; dişler kemikte asılı kalır ve sallanır. Klinik olarak ağır periodontiti taklit eder; çocukta açıklanamayan periodontal kemik kaybında bu hastalığı düşünün.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-21.jpg",
+       "yazi": "Kökleri çevreleyen kemik kaybı",
+       "sigdir": true
+      }
+     ]
+    },
+    {
+     "metin": "Mikroskopta soluk Langerhans hücreleri ve eozinofiller; CD1a, S100, langerin; elektron mikroskobunda Birbeck granülü",
+     "sure": 14,
+     "not": "Mikroskopta çekirdeği kahve çekirdeği gibi çentikli, soluk Langerhans hücreleri ve bol eozinofil; bu yüzden eski adı eozinofilik granülom. CD1a, S100 ve langerin ile boyanır; elektron mikroskobunda raket biçimli Birbeck granülleri. BRAF mutasyonu sık.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-23.jpg",
+       "yazi": "Soluk Langerhans hücreleri, eozinofiller"
+      }
+     ]
+    }
+   ],
+   "serit": [
+    3
+   ],
+   "dus": true,
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024)"
+  },
+  {
+   "tip": "soru",
+   "baslik": "DUS Molası 1/2",
+   "soru": "W2",
+   "sure": 30,
+   "not": "Neville'in kitap sonundaki örnek sınav sorularından. 30 saniye. (Sonuç.) Langerhans hücreli histiyositoz."
+  },
+  {
+   "tip": "soru",
+   "baslik": "DUS Molası 2/2",
+   "soru": "W3",
+   "sure": 30,
+   "not": "(Sonuç.) Polisitemi vera."
+  },
+  {
+   "tip": "liderlik",
+   "baslik": "Ara liderlik: ilk 5",
+   "sure": 15,
+   "not": "On saniye: ilk beş. (→ ile devam.)",
+   "ilk": 5
+  },
+  {
+   "tip": "adim",
+   "baslik": "Plazmasitom: tek odaklı plazma hücresi tümörü",
+   "maddeler": [
+    {
+     "metin": "Tek kemikte ya da yumuşak dokuda tek odak; erişkin erkek, ortalama 55 yaş",
+     "sure": 10,
+     "not": "Plazmasitom tek odaklı, monoklonal bir plazma hücresi tümörü; çoğu tek bir kemikte, en sık omurgada. Ortalama 55 yaşında, erkekte iki kat sık.",
+     "gorsel": [
+      {
+       "foto": "img/M6/r_plazmasitom.jpg",
+       "yazi": "Diş etinde plazmasitom"
+      }
+     ]
+    },
+    {
+     "metin": "Yumuşak doku plazmasitomunun %25'i baş-boyunda: tonsil, nazofarenks, sinüs, burun, parotis",
+     "sure": 10,
+     "not": "Kemik dışı, yani ekstramedüller plazmasitomların yaklaşık dörtte biri baş-boyunda: tonsil, nazofarenks, paranazal sinüsler, burun ve parotis. Ağızda iyi sınırlı, ağrısız bir kitle."
+    },
+    {
+     "metin": "Mikroskopta tek tip hafif zincir (kappa ya da lambda): tümör; karışıksa reaktif",
+     "sure": 9,
+     "not": "Patolog tümörü reaktif plazma hücresi iltihabından hafif zincirle ayırır: tümörde hücrelerin hepsi ya kappa ya lambda taşır; reaktif iltihapta ikisi karışıktır.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-44.jpg",
+       "yazi": "Plazma hücreleri"
+      }
+     ]
+    },
+    {
+     "metin": "Multipl miyeloma dönüşebilir: hasta yıllarca izlenir",
+     "sure": 6,
+     "not": "Akılda kalsın: plazmasitom zamanla multipl miyeloma dönüşebilir; ışın tedavisinden sonra hasta yıllarca izlenir.",
+     "ust": "Akılda kalsın"
+    }
+   ],
+   "serit": [
+    3
+   ],
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024) · Fakülte ders notları"
+  },
+  {
+   "tip": "adim",
+   "baslik": "Diyabet, hipotiroidi ve vitaminler",
+   "maddeler": [
+    {
+     "metin": "periodontit, ağız kuruluğu, kandida, geç iyileşme; kontrolsüzse mukormikoz",
+     "sure": 11,
+     "not": "Diyabette ağız bulguları özellikle kontrolsüz hastada: periodontit ve diş eti büyümesi, ağız kuruluğu, eritematöz kandida, cerrahiden sonra geç iyileşme. Ketoasidozdaki hastada ilk dersin mukormikozunu unutmayın.",
+     "ust": "Diyabet",
+     "gorsel": [
+      {
+       "foto": "img/M6/n17-36.jpg",
+       "yazi": "Kontrolsüz diyabette diş eti büyümesi"
+      }
+     ]
+    },
+    {
+     "metin": "kalın dudak, büyük dil, ay yüzü; çocukta diş çıkışı gecikir",
+     "sure": 6,
+     "not": "Hipotiroidide dokularda ödem birikir: kalın dudaklar, büyük dil, yuvarlak yüz; çocukta diş çıkışı gecikir.",
+     "ust": "Hipotiroidi",
+     "gorsel": [
+      {
+       "foto": "img/M6/n17-24.jpg",
+       "yazi": "Ödeme bağlı büyük dil"
+      }
+     ]
+    },
+    {
+     "metin": "ağız köşesinde keilit, glossit, yanma, sık aft",
+     "sure": 7,
+     "not": "B grubu vitamin eksikliğinde ağız köşesinde çatlak, glossit, mukozada kızarıklık ve yanma, sık tekrarlayan aftlar.",
+     "ust": "B vitaminleri"
+    }
+   ],
+   "serit": [
+    4
+   ],
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024)"
+  },
+  {
+   "tip": "adim",
+   "baslik": "Barsak ve böbrek ağızda iz bırakır",
+   "maddeler": [
+    {
+     "metin": "ülseratif kolit ya da Crohn'da sarı püstüller, 'salyangoz izi'",
+     "sure": 12,
+     "not": "Piyostomatit vejetans iltihabi barsak hastalığında, en çok ülseratif kolitte görülür: kırmızı zemin üzerinde sarı, kıvrımlı, hafif kabarık püstüller; salyangoz izine benzer. Barsak alevlenince artar, barsak tedavisiyle geriler.",
+     "ust": "Piyostomatit vejetans",
+     "gorsel": [
+      {
+       "foto": "img/M6/n17-46.jpg",
+       "yazi": "Yumuşak damakta salyangoz izi lezyonlar"
+      }
+     ]
+    },
+    {
+     "metin": "Mikroskopta epitel içinde ve altında eozinofilden zengin apseler",
+     "sure": 8,
+     "not": "Biyopside epitel içinde ve altında eozinofilden zengin mikroapseler; pemfigusa benzeyen ayrışma olabilir. Crohn hastalığında ise nekrozsuz granülomlar görülür."
+    },
+    {
+     "metin": "böbrek yetmezliğinde beyaz plaklar, amonyak kokusu; diyalizle düzelir",
+     "sure": 16,
+     "not": "Üremik stomatit böbrek yetmezliğinde, tükürükteki üreden açığa çıkan amonyağın mukozayı yakmasıyla olur: yanak, dil ve ağız tabanında ağrılı beyaz plaklar, nefeste amonyak ya da idrar kokusu. Kıllı lökoplakiyi ve kandidayı taklit eder; diyalizle günler içinde düzelir.",
+     "ust": "Üremik stomatit",
+     "gorsel": [
+      {
+       "foto": "img/M6/n17-48.jpg",
+       "yazi": "Dil altı ve ağız tabanında beyaz plaklar"
+      }
+     ]
+    }
+   ],
+   "serit": [
+    4
+   ],
+   "opsiyonel": true,
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024)"
+  },
+  {
+   "tip": "adim",
+   "baslik": "Yüz felci ve yüz ağrıları",
+   "maddeler": [
+    {
+     "metin": "ani, tek taraflı yüz felci; 72 saatte tam; göz kapanmaz, ağız köşesi düşer",
+     "sure": 13,
+     "not": "Bell paralizisi ani, tek taraflı yüz felci: hasta sabah uyanınca gülemiyor, gözünü kapatamıyor, ağız köşesi düşmüş, ağzından su kaçırıyor. 72 saatte en ağır hâline ulaşır. Tedavide steroid; göz korunur.",
+     "ust": "Bell paralizisi",
+     "gorsel": [
+      {
+       "foto": "img/M6/n18-1.jpg",
+       "yazi": "Sol yüz yarısında felç"
+      }
+     ]
+    },
+    {
+     "metin": "İki taraflıysa ya da başka sinirler de tutulduysa Bell değil: Guillain-Barré, sarkoidoz, tümör",
+     "sure": 12,
+     "not": "İki taraflı yüz felci ya da başka kafa çiftlerinin tutulması Bell değildir: Guillain-Barré, sarkoidoz, kafa tabanı tümörü düşünülür. Kulakta vezikül varsa zona, yani Ramsay Hunt sendromu."
+    },
+    {
+     "metin": "50 yaş üstü kadın, V2–V3; tetik bölgeden çakan saniyelik ağrı",
+     "sure": 14,
+     "not": "Trigeminal nevralji 50 yaş üstünde, kadında üç kat sık: çoğunlukla üst ya da alt çene dalında, bir tetik bölgeye dokununca elektrik çarpar gibi saniyelik, şiddetli ağrı. 40 yaşından genç hastada multipl skleroz araştırılır.",
+     "ust": "Trigeminal nevralji"
+    },
+    {
+     "metin": "Diş ağrısı sanılır: sağlam dişe kanal ya da çekim yapma",
+     "sure": 13,
+     "not": "Akılda kalsın: trigeminal nevralji ve zona öncesi ağrı diş ağrısı sanılır; sağlam dişlere kanal tedavisi ve çekim yapılabilir. Dişte neden bulamıyorsanız durun ve nörolojiye yönlendirin. Zonadan sonra süren ağrı postherpetik nevralji.",
+     "ust": "Akılda kalsın"
+    }
+   ],
+   "serit": [
+    4
+   ],
+   "dus": true,
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024)"
+  },
+  {
+   "tip": "soru",
+   "baslik": "Patolog gibi düşün",
+   "soru": "W4",
+   "sure": 55,
+   "not": "Bugünkü dört tümörün mikroskobu. Eşleştirin. (Sonuç.) Burkitt yıldızlı gökyüzü, Hodgkin Reed-Sternberg, Langerhans CD1a ve eozinofil, miyelom tek tip hafif zincir."
+  },
+  {
+   "tip": "adim",
+   "baslik": "Açılış vakası: tetkik geldi",
+   "maddeler": [
+    {
+     "metin": "Tam kan sayımı: lökosit 86.000/mm³, yaymada blastların çoğu monositik görünümde",
+     "sure": 11,
+     "not": "Dersin başındaki 17 yaşındaki hastaya döndük. Diş eti tedavisi yerine aynı gün tam kan sayımı istendi. Lökosit milimetreküpte 86 bin; yaymada hücrelerin çoğu blast, monosit benzeri.",
+     "gorsel": [
+      {
+       "foto": "img/M6/n13-17.jpg",
+       "yazi": "Yaygın diş eti büyümesi"
+      }
+     ]
+    },
+    {
+     "metin": "Hemoglobin 8 g/dL; trombosit 18.000/mm³",
+     "sure": 6,
+     "not": "Hemoglobin 8, trombosit 18 bin: anemi ve trombositopeni de var."
+    },
+    {
+     "metin": "Hasta aynı gün hematolojiye gönderildi",
+     "sure": 6,
+     "not": "Hasta aynı gün hematolojiye gönderildi."
+    }
+   ],
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024)"
+  },
+  {
+   "tip": "soru",
+   "baslik": "Vakaya dönüş: şimdi ne diyorsun?",
+   "soru": "W5",
+   "sure": 35,
+   "not": "Aynı soru, aynı şıklar. Ders başındaki tahminle şimdiki dağılımı karşılaştırıyorum.",
+   "gorsel": [
+    {
+     "foto": "img/M6/l40-3.jpg"
+    }
+   ],
+   "kaynak": "Laskaris, *Color Atlas of Oral Diseases*, 4. baskı (Thieme, 2017)"
+  },
+  {
+   "tip": "adim",
+   "baslik": "Tanı: akut miyeloid lösemi (miyelomonositik)",
+   "maddeler": [
+    {
+     "metin": "plakla açıklanmayan, yaygın, süngerimsi, mor büyüme: lösemik infiltrasyon",
+     "sure": 10,
+     "not": "Kanıtları sırayla koyalım. Diş eti büyümesi plakla açıklanmıyor; yaygın, süngerimsi, mor: lösemik hücrelerin diş etini doldurması. En sık miyelomonositik ve monositik tiplerde.",
+     "ust": "Diş eti",
+     "gorsel": [
+      {
+       "foto": "img/M6/l40-3.jpg",
+       "yazi": "Miyelomonositik lösemide kanamalı diş eti"
+      }
+     ]
+    },
+    {
+     "metin": "Peteşi ve kanama: trombositopeni; halsizlik: anemi; ateş: nötropeni",
+     "sure": 6,
+     "not": "Peteşi ve kanama trombositopeni, halsizlik anemi, ateş nötropeni demek: kemik iliği lösemik hücrelerle dolmuş.",
+     "ust": "Kan"
+    },
+    {
+     "metin": "Tanıyı kemik iliği koyar; diş eti biyopsisi gerekmez, kanama riskli",
+     "sure": 8,
+     "not": "Tanıyı kan yayması ve kemik iliği biyopsisi koyar; diş etinden biyopsi gerekmez ve trombosit 18 binken kanama riskli.",
+     "ust": "Tanı"
+    },
+    {
+     "metin": "Diş hekimi: işlem yok; yumuşak fırça, klorheksidin, kandida ve herpesi izle; kemoterapiden önce ağız taraması",
+     "sure": 13,
+     "not": "Diş hekiminin işi: kan değerleri düzelene kadar cerrahi işlem yok. Yumuşak fırça, ağız hijyeni, kandida ve herpesi erken yakalamak. Kemoterapi başlamadan önce ağız taranır; enfeksiyon odakları hematologla birlikte planlanarak giderilir.",
+     "ust": "Yönetim"
+    }
+   ],
+   "kaynak": "Laskaris, *Color Atlas of Oral Diseases*, 4. baskı (Thieme, 2017)"
+  },
+  {
+   "tip": "soru",
+   "baslik": "Çıkış bileti",
+   "soru": "W6",
+   "sure": 30,
+   "not": "Son kelime bulutu. Hangi konu kafanızı karıştırdı? Cevabını quizde ve indirme sayfasındaki notlarda bulacaksınız.",
+   "aciklama": "Tek kelime ya da kısa ifade."
+  },
+  {
+   "tip": "liderlik",
+   "baslik": "Liderlik tablosu",
+   "sure": 20,
+   "not": "Liderlik tablosu. İlk üçü alkışlayalım. Eşit puanda hızlı olan önde."
+  },
+  {
+   "tip": "kaynaklar",
+   "baslik": "Kaynaklar ve evde tekrar",
+   "sure": 10,
+   "maddeler": [
+    "Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology.* 5. baskı. Elsevier; 2024. Bölüm 13 (hematolojik hastalıklar), 17 ve 18.",
+    "Laskaris G. *Color Atlas of Oral Diseases.* 4. baskı. Thieme; 2017. (Klinik fotoğraflar)",
+    "Kahyaoğlu Akkaya Z. Hematolojik ve lenfoid hastalıkların ağız ve çevre dokularına etkileri; sistemik ve nöromüsküler hastalıklar. Fakülte ders notu (sıra ve bazı görseller)."
+   ],
+   "quizMetni": "Neville'in bölüm 13 örnek sınav soruları, Türkçe, cevap açıklamalı.",
+   "quizAdres": "olgunak.github.io/lam-basinda/quiz",
+   "cagri": "Sınava kadar isteyen quizi çözsün; altı dersin slaytları indirme sayfasında.",
+   "not": "Kaynaklar burada. Evde tekrar için quiz; altı dersin PowerPoint'leri indirme sayfasında. Teşekkürler."
+  }
+ ]
+}
