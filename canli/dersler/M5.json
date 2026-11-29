@@ -1,7 +1,7 @@
 {
  "id": "M5",
  "title": "Ağız ve Çevre Dokularını Etkileyen Enfeksiyonlar ve Çevresel Yaralanmalar",
- "date": "24 Kasım 2026",
+ "date": "1 Aralık 2026",
  "questions": [
   {
    "id": "A1",
@@ -154,7 +154,7 @@
   {
    "id": "W1",
    "type": "POLL",
-   "label": "Açılış vakası: tahminin ne?",
+   "label": "Günün vakası: tahminin ne?",
    "q": "Bu hastada en olası tanı ne?",
    "scored": false,
    "img": "img/M5/n5-21.jpg",
@@ -254,1065 +254,1285 @@
    "q": "Bu derste en çok kafanı karıştıran konu hangisiydi? (Tek kelime ya da kısa ifade)",
    "scored": false,
    "t": 45
+  },
+  {
+   "id": "B1",
+   "type": "MCQ",
+   "label": "Ana madde 1: herpeste tedavi",
+   "q": "Ateşli, diş etleri şiş ve ağızda yaygın ülserleri olan 3 yaşında çocuk; belirtiler 2 gün önce başlamış. En uygun yaklaşım?",
+   "scored": true,
+   "opts": [
+    "Geniş spektrumlu antibiyotik",
+    "Topikal steroid",
+    "İlk 3 günde başlandığı için asiklovir; sıvı ve ağrı kontrolü",
+    "Diş eti biyopsisi",
+    "Ülserleri gümüş nitratla dağlamak"
+   ],
+   "a": 2,
+   "exp": "Primer herpetik gingivostomatitte asiklovir ilk 3 günde başlanırsa süreyi ve virüs saçılımını kısaltır; asıl tedavi sıvı ve ağrı kontrolüdür. Steroid virüsü yayar, antibiyotik etkisizdir.",
+   "t": 30
+  },
+  {
+   "id": "B2",
+   "type": "MCQ",
+   "label": "Ana madde 2: kandidada sonraki adım",
+   "q": "Yanakta silinmeyen beyaz plak, 2 haftalık antifungal tedaviden sonra tamamen geçmedi. Sonraki adım?",
+   "scored": true,
+   "opts": [
+    "Antifungali 6 ay sürdürmek",
+    "Klorheksidinle izlem",
+    "Biyopsi",
+    "Lazerle biyopsisiz buharlaştırmak",
+    "Bir yıl sonra kontrol"
+   ],
+   "a": 2,
+   "exp": "Antifungalle geçmeyen silinmeyen beyaz plak lökoplaki ya da displazi olabilir; biyopsi alınır. Mikroskopta hifalar PAS ile görülür.",
+   "t": 30
+  },
+  {
+   "id": "B3",
+   "type": "MCQ",
+   "label": "Ana madde 3: mukormikozda tedavi",
+   "q": "Biyopsiyle mukormikoz tanısı konan diyabetik hastada tedavi?",
+   "scored": true,
+   "opts": [
+    "Oral flukonazol",
+    "Uzun süreli penisilin",
+    "Kültür sonucunu bekleyip izlem",
+    "Geniş cerrahi debridman, yüksek doz amfoterisin B ve diyabetin düzeltilmesi",
+    "Yalnız hiperbarik oksijen"
+   ],
+   "a": 3,
+   "exp": "Mukormikoz acildir: ölü doku geniş debridmanla çıkarılır, amfoterisin B verilir ve ketoasidoz düzeltilir. Tedaviye rağmen hastaların %40–50'si ölür.",
+   "t": 30
+  },
+  {
+   "id": "B4",
+   "type": "MCQ",
+   "label": "Ana madde 4: aktinomikozda mikroskop",
+   "q": "Çene açısındaki fistülden gelen akıntıda sarı granüller var. Biyopside ne beklenir?",
+   "scored": true,
+   "opts": [
+    "Kazeöz nekrozlu granülom",
+    "Nötrofillerle çevrili, ışınsal dallanan bakteri kolonisi",
+    "Geniş, bölmesiz hifalar",
+    "Çok çekirdekli epitel hücreleri",
+    "Plazma hücresinden zengin iltihap"
+   ],
+   "a": 1,
+   "exp": "Sülfür granülleri Actinomyces kolonileridir: ortası mor, kenarı ışınsal; çevresinde nötrofiller. Tedavi uzun süreli penisilin ve drenajdır.",
+   "t": 30
+  },
+  {
+   "id": "B5",
+   "type": "MCQ",
+   "label": "Ana madde 5: tüberkülozda biyopsi",
+   "q": "Dil ülserinin biyopsisinde kazeöz granülom var, Ziehl-Neelsen boyasında basil görülmedi. Doğru yorum?",
+   "scored": true,
+   "opts": [
+    "Tüberküloz dışlanır",
+    "Tanı skuamöz hücreli karsinomdur",
+    "Hasta yalnız izlenir",
+    "Sarkoidoz kesinleşir",
+    "Basil görülmemesi TB'yi dışlamaz; kültür, moleküler test ve akciğer grafisi istenir"
+   ],
+   "a": 4,
+   "exp": "Ziehl-Neelsen basili olguların ancak %27–60'ında gösterir. Kazeöz granülomda TB araştırması sürer; kültür için taze doku gerekir.",
+   "t": 30
+  },
+  {
+   "id": "B6",
+   "type": "MCQ",
+   "label": "Ana madde 6: sifiliste hasta yönetimi",
+   "q": "İkincil sifilizin ağızdaki müköz plakları için doğru olan hangisidir?",
+   "scored": true,
+   "opts": [
+    "Bulaştırıcı değildir",
+    "En bulaştırıcı evredir; eldivensiz dokunulmaz, hasta seroloji ve penisilin tedavisi için yönlendirilir",
+    "Antifungalle geçer",
+    "Cerrahi olarak çıkarılır",
+    "Kalıcıdır, kendiliğinden geçmez"
+   ],
+   "a": 1,
+   "exp": "Müköz plaklarda spiroket boldur; hasta bu evrede en bulaştırıcıdır. Tanı serolojiyle konur, tedavi penisilindir.",
+   "t": 30
+  },
+  {
+   "id": "B7",
+   "type": "MCQ",
+   "label": "Ana madde 7: HIV düşündüren bulgu",
+   "q": "Sağlıklı görünen 24 yaşında hastada dil kenarında silinmeyen, dikey çizgili beyaz plak var. En doğru yaklaşım?",
+   "scored": true,
+   "opts": [
+    "Antifungal verip izlemek",
+    "Lazerle çıkarmak",
+    "Normal varyasyon sayıp bırakmak",
+    "Bağışıklık baskılanmasını düşünüp HIV testi önermek",
+    "Biyopsiyi 6 ay ertelemek"
+   ],
+   "a": 3,
+   "exp": "Dil kenarında silinmeyen, dikey çizgili plak kıllı lökoplakidir (EBV) ve bağışıklık baskılanmasına işaret eder; HIV testi önerilir.",
+   "t": 30
+  },
+  {
+   "id": "B8",
+   "type": "MCQ",
+   "label": "Ana madde 8: osteonekrozdan korunma",
+   "q": "Kemik metastazı için damardan zoledronik asit başlanacak meme kanseri hastası diş hekimine geliyor. En doğru plan?",
+   "scored": true,
+   "opts": [
+    "Kurtarılamayacak dişleri ilaç başlamadan çekmek, ağzı tedaviye hazırlamak",
+    "İlaç başladıktan sonra gereken çekimleri yapmak",
+    "Bütün dişleri çekmek",
+    "Antibiyotik vererek her çekimi güvenle yapmak",
+    "Diş muayenesine gerek görmemek"
+   ],
+   "a": 0,
+   "exp": "Antirezorptif ilaçtan ve ışından önce ağız temizlenir; sorunlu dişler önce çekilir. Tedavi başladıktan sonra her çekim osteonekroz riski taşır.",
+   "t": 30
   }
  ],
  "slides": [
   {
-   "img": "slaytlar/M5/01.jpg?v=1",
+   "img": "slaytlar/M5/01.jpg?v=2",
    "title": "Ağız ve Çevre Dokularını Etkileyen Enfeksiyonlar ve Çevresel Yaralanmalar",
    "lobby": true,
-   "notes": "[0:00–1:00]\nSağdaki görüntü bugünün hastalıklarından birinin mikroskobu; dersin sonunda adını söyleyeceğim. Katılım ekranı açık: karekodu okutun, takma adınızı yazın. Herkes girince L ile kapatıp başlıyoruz."
+   "notes": "[0:00–1:00]\nSağdaki görüntü bugünün hastalıklarından birinin mikroskobu; adını sekiz maddenin içinde söyleyeceğim. Katılım ekranı açık: karekodu okutun, takma adınızı yazın. Herkes girince L ile kapatıp başlıyoruz."
   },
   {
-   "img": "slaytlar/M5/02a.jpg?v=1",
-   "title": "Bugün akılda kalacak 8 madde · 1/2",
+   "img": "slaytlar/M5/02a.jpg?v=2",
+   "title": "Bugünün ana fikri · 1/2",
    "step": [
     1,
     2
    ],
-   "notes": "[1:00–1:12]\nBugün aklınızda kalması gereken sekiz madde. İlk dördü virüs, mantar ve bakteri: her gün göreceğiniz ya da kaçırmamanız gereken enfeksiyonlar."
+   "notes": "[1:00–1:15]\nBugünün ana fikri tek cümle: ağızdaki enfeksiyon ve yaralanmaların çoğu yerinden ve öyküsünden tanınır; iki haftada iyileşmeyen lezyonu biyopsi kanserden ve granülomdan ayırır."
   },
   {
-   "img": "slaytlar/M5/02b.jpg?v=1",
-   "title": "Bugün akılda kalacak 8 madde · 2/2",
+   "img": "slaytlar/M5/02b.jpg?v=2",
+   "title": "Bugünün ana fikri · 2/2",
    "step": [
     2,
     2
    ],
-   "notes": "[1:12–1:24]\nSon dördü: kanseri taklit eden iki eski hastalık, HIV ve diş hekiminin elindeki kemik. Her maddeden sonra telefondan bir soru."
+   "notes": "[1:15–1:27]\nHer hastalıkta üç soru soracağız: ağızda nerede, kimde ve mikroskopta ne görülür? Her maddeden sonra telefondan iki soru."
   },
   {
-   "img": "slaytlar/M5/03a.jpg?v=1",
-   "title": "Herpes simpleks: ilki diş etinde, tekrarı damakta · 1/4",
-   "step": [
-    1,
-    4
-   ],
-   "notes": "[1:24–1:40]\nHerpes simpleks virüsüyle ilk karşılaşma çoğunlukla 6 ay ile 5 yaş arasında, en sık iki üç yaşında. Çocuk ateşli, huzursuz; ağızda çok sayıda küçük ülser var ve diş eti şiş, kırmızı, çok ağrılı. Bu primer herpetik gingivostomatit."
-  },
-  {
-   "img": "slaytlar/M5/03b.jpg?v=1",
-   "title": "Herpes simpleks: ilki diş etinde, tekrarı damakta · 2/4",
-   "step": [
-    2,
-    4
-   ],
-   "notes": "[1:40–1:49]\nVirüs iyileşince gitmez; trigeminal ganglionda saklanır. Güneş, ateş, stres ya da travmayla yeniden çıkar; en sık dudakta: uçuk, yani herpes labialis."
-  },
-  {
-   "img": "slaytlar/M5/03c.jpg?v=1",
-   "title": "Herpes simpleks: ilki diş etinde, tekrarı damakta · 3/4",
-   "step": [
-    3,
-    4
-   ],
-   "notes": "[1:49–2:02]\nBağışıklığı sağlam kişide ağız içindeki tekrar neredeyse her zaman kemiğe yapışık keratinize mukozada çıkar: sert damak ve yapışık diş eti. Çoğu zaman bir çekim ya da anesteziden birkaç gün sonra."
-  },
-  {
-   "img": "slaytlar/M5/03d.jpg?v=1",
-   "title": "Herpes simpleks: ilki diş etinde, tekrarı damakta · 4/4",
-   "step": [
-    4,
-    4
-   ],
-   "notes": "[2:02–2:16]\nAkılda kalsın: damakta ya da yapışık diş etinde küme hâlinde küçük ülserler aft değil, tekrarlayan herpestir; aft bu mukozada nadirdir. Mikroskopta epitel hücreleri balon gibi şişer, çekirdekleri birleşip çok çekirdekli hücreler oluşturur."
-  },
-  {
-   "img": "slaytlar/M5/04.jpg?v=1",
-   "title": "Soru · Herpes",
-   "q": "A1",
-   "notes": "[2:16–2:46]\n(Sonuç.) Doğru B: tekrarlayan herpes enfeksiyonu.\n\nCANLI (A1, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: B. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
-  },
-  {
-   "img": "slaytlar/M5/05a.jpg?v=1",
-   "title": "Kandidiyazis: silinen beyaz plak · 1/4",
-   "step": [
-    1,
-    4
-   ],
-   "notes": "[2:46–2:57]\nAğzın en sık mantar enfeksiyonu kandidiyazis. Candida albicans sağlıklı insanların yüzde 30 ila 50'sinin ağzında hiçbir belirti vermeden yaşar; hastalık konak zayıflayınca ortaya çıkar."
-  },
-  {
-   "img": "slaytlar/M5/05b.jpg?v=1",
-   "title": "Kandidiyazis: silinen beyaz plak · 2/4",
-   "step": [
-    2,
-    4
-   ],
-   "notes": "[2:57–3:07]\nTetikleyenler: geniş spektrumlu antibiyotik, inhaler ya da topikal steroid, protez, kontrolsüz diyabet ve HIV. İnhaler kullanan hastaya kullandıktan sonra ağzını çalkalamasını söyleyin."
-  },
-  {
-   "img": "slaytlar/M5/05c.jpg?v=1",
-   "title": "Kandidiyazis: silinen beyaz plak · 3/4",
-   "step": [
-    3,
-    4
-   ],
-   "notes": "[3:07–3:18]\nKandida her zaman beyaz değil. Protez altında kırmızılık, dil sırtının ortasında papillasız kırmızı alan, yani orta romboid glossit, ve ağız köşesinde çatlak: bunlar da kandida."
-  },
-  {
-   "img": "slaytlar/M5/05d.jpg?v=1",
-   "title": "Kandidiyazis: silinen beyaz plak · 4/4",
-   "step": [
-    4,
-    4
-   ],
-   "notes": "[3:18–3:32]\nAkılda kalsın: gazlı bezle silinen beyaz plak kandidadır. Silinmeyen beyaz plak kandidayla ilişkili olabilir ama antifungal tedaviden sonra geçmiyorsa biyopsi alın; altında lökoplaki ya da displazi olabilir. Mikroskopta hifaları PAS boyası gösterir."
-  },
-  {
-   "img": "slaytlar/M5/06.jpg?v=1",
-   "title": "Soru · Kandidiyazis",
-   "q": "A2",
-   "notes": "[3:32–4:02]\n(Sonuç.) Doğru D: psödomembranöz kandidiyazis; antifungal, inhalerden sonra ağzı çalkalama.\n\nCANLI (A2, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: D. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
-  },
-  {
-   "img": "slaytlar/M5/07a.jpg?v=1",
-   "title": "Mukormikoz: diyabetik hastada siyah damak · 1/3",
-   "step": [
-    1,
-    3
-   ],
-   "notes": "[4:02–4:17]\nMukormikoz fırsatçı ve çok hızlı ilerleyen bir mantar enfeksiyonu. Klasik hasta kontrolsüz, ketoasidozdaki diyabetik; nakil hastası, uzun süre steroid alan ve demir şelatörü kullanan talasemi hastası da risk altında. Mantar burun ve maksiller sinüsten başlar."
-  },
-  {
-   "img": "slaytlar/M5/07b.jpg?v=1",
-   "title": "Mukormikoz: diyabetik hastada siyah damak · 2/3",
-   "step": [
-    2,
-    3
-   ],
-   "notes": "[4:17–4:28]\nMantar küçük damarların duvarına girer ve damarı tıkar. Arkasındaki doku ölür: damakta siyah, nekrotik bir alan, yüzde şişlik, burundan kanlı akıntı. Tedavi edilmezse beyne ilerler."
-  },
-  {
-   "img": "slaytlar/M5/07c.jpg?v=1",
-   "title": "Mukormikoz: diyabetik hastada siyah damak · 3/3",
-   "step": [
-    3,
-    3
-   ],
-   "notes": "[4:28–4:42]\nAkılda kalsın: diyabetik hastada damakta siyah nekroz acildir. Tanıyı biyopsi koyar; kültürü beklemeden tedaviye başlanır: geniş cerrahi debridman ve yüksek doz amfoterisin B. Tedaviye rağmen hastaların yüzde 40 ila 50'si ölür."
-  },
-  {
-   "img": "slaytlar/M5/08.jpg?v=1",
-   "title": "Soru · Mukormikoz",
-   "q": "A3",
-   "notes": "[4:42–5:12]\n(Sonuç.) Doğru E: mukormikoz.\n\nCANLI (A3, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: E. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
-  },
-  {
-   "img": "slaytlar/M5/09a.jpg?v=1",
-   "title": "Aktinomikoz: adı mantar, kendisi bakteri · 1/4",
-   "step": [
-    1,
-    4
-   ],
-   "notes": "[5:12–5:24]\nAdı mantar gibi ama aktinomikoz bir bakteri enfeksiyonu. Actinomyces ağız florasında, diş plağında, tonsil kriptlerinde yaşar. Çekim yeri, cansız diş, periodontal cep ya da yaralanmadan dokuya girer."
-  },
-  {
-   "img": "slaytlar/M5/09b.jpg?v=1",
-   "title": "Aktinomikoz: adı mantar, kendisi bakteri · 2/4",
-   "step": [
-    2,
-    4
-   ],
-   "notes": "[5:24–5:39]\nEn sık çene açısının üstünde: tahta gibi sert bir şişlik, ortasında yumuşayan apse ve deriye açılan fistül. Ağrı az. Fasya planlarını ve lenf yolunu dinlemez, dokuyu delerek ilerler; bu yüzden lenf nodu genellikle büyümez."
-  },
-  {
-   "img": "slaytlar/M5/09c.jpg?v=1",
-   "title": "Aktinomikoz: adı mantar, kendisi bakteri · 3/4",
-   "step": [
-    3,
-    4
-   ],
-   "notes": "[5:39–5:49]\nAkıntıda sarı, kum gibi taneler görülür: sülfür granülleri, yani bakteri kolonileri. Mikroskopta ortası mor, kenarı pembe, ışınsal bir koloni ve çevresinde nötrofil denizi."
-  },
-  {
-   "img": "slaytlar/M5/09d.jpg?v=1",
-   "title": "Aktinomikoz: adı mantar, kendisi bakteri · 4/4",
-   "step": [
-    4,
-    4
-   ],
-   "notes": "[5:49–6:01]\nAkılda kalsın: aktinomikoz bakteridir, antifungal değil antibiyotik verilir. Haftalarca yüksek doz penisilin, apsenin boşaltılması ve fistülün çıkarılması. Kültür yarıdan azında üretir; tanıyı çoğu zaman biyopsideki koloni koyar."
-  },
-  {
-   "img": "slaytlar/M5/10.jpg?v=1",
-   "title": "Soru · Aktinomikoz",
-   "q": "A4",
-   "notes": "[6:01–6:31]\n(Sonuç.) Doğru A: aktinomikoz.\n\nCANLI (A4, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: A. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
-  },
-  {
-   "img": "slaytlar/M5/11a.jpg?v=1",
-   "title": "Tüberküloz: iyileşmeyen ülserde granülom · 1/4",
-   "step": [
-    1,
-    4
-   ],
-   "notes": "[6:31–6:41]\nTüberküloz akciğer hastalığı; ağızda lezyon nadir, hastaların yüzde yarım ila beşinde. Ağız lezyonlarının çoğu akciğerdeki hastalıktan ikincil; bu yüzden ağızda TB görürseniz akciğere bakılır."
-  },
-  {
-   "img": "slaytlar/M5/11b.jpg?v=1",
-   "title": "Tüberküloz: iyileşmeyen ülserde granülom · 2/4",
-   "step": [
-    2,
-    4
-   ],
-   "notes": "[6:41–6:57]\nEn sık görünüm dilde kronik, ağrılı ülser; sonra çenede şişlik, diş eti ve dudak. Boyunda lenf nodu da varsa tablo en çok skuamöz hücreli karsinomu düşündürür; ama özellikle genç hastada ve TB'nin sık olduğu yerlerde tüberküloz da düşünülmeli."
-  },
-  {
-   "img": "slaytlar/M5/11c.jpg?v=1",
-   "title": "Tüberküloz: iyileşmeyen ülserde granülom · 3/4",
-   "step": [
-    3,
-    4
-   ],
-   "notes": "[6:57–7:05]\nBiyopside epiteloid histiyositlerden oluşan granülomlar, ortalarında peynirimsi, yani kazeöz nekroz ve çekirdekleri at nalı gibi dizilmiş Langhans dev hücreleri."
-  },
-  {
-   "img": "slaytlar/M5/11d.jpg?v=1",
-   "title": "Tüberküloz: iyileşmeyen ülserde granülom · 4/4",
-   "step": [
-    4,
-    4
-   ],
-   "notes": "[7:05–7:15]\nAkılda kalsın: Ziehl-Neelsen boyası basili olguların ancak yüzde 27 ila 60'ında gösterir. Boya negatifse tüberküloz dışlanmaz; kültür ve moleküler test gerekir."
-  },
-  {
-   "img": "slaytlar/M5/12.jpg?v=1",
-   "title": "Soru · Tüberküloz",
-   "q": "A5",
-   "notes": "[7:15–7:45]\n(Sonuç.) Doğru C: kazeöz nekroz.\n\nCANLI (A5, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: C. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
-  },
-  {
-   "img": "slaytlar/M5/13a.jpg?v=1",
-   "title": "Sifiliz: ağrısız ülser, bulaştırıcı plak · 1/4",
-   "step": [
-    1,
-    4
-   ],
-   "notes": "[7:45–8:00]\nBirincil sifiliz: mikrobun girdiği yerde ağrısız, tabanı temiz bir ülser, yani şankr. Ağızda en sık dudakta, sonra dilde ve yanakta. Bölgesel lenf nodu büyür. Tedavi edilmese de 3 ila 8 haftada kapanır; hasta iyileştiğini sanır."
-  },
-  {
-   "img": "slaytlar/M5/13b.jpg?v=1",
-   "title": "Sifiliz: ağrısız ülser, bulaştırıcı plak · 2/4",
-   "step": [
-    2,
-    4
-   ],
-   "notes": "[8:00–8:13]\nİkincil sifilizde hastalık yayılmıştır: ateş, lenf nodları, avuç içine kadar inen döküntü. Ağızda beyaz, hafif kabarık, hassas müköz plaklar; ağız köşesinde ortasından yarılmış papül. En bulaştırıcı dönem bu; eldivensiz dokunmayın."
-  },
-  {
-   "img": "slaytlar/M5/13c.jpg?v=1",
-   "title": "Sifiliz: ağrısız ülser, bulaştırıcı plak · 3/4",
-   "step": [
-    3,
-    4
-   ],
-   "notes": "[8:13–8:24]\nHastaların yaklaşık üçte birinde yıllar sonra üçüncül evre gelir: damakta gom denen yıkıcı granülom, damak burna açılabilir. Doğuştan sifilizde Hutchinson kesicileri ve dut azılar görülür."
-  },
-  {
-   "img": "slaytlar/M5/13d.jpg?v=1",
-   "title": "Sifiliz: ağrısız ülser, bulaştırıcı plak · 4/4",
-   "step": [
-    4,
-    4
-   ],
-   "notes": "[8:24–8:38]\nAkılda kalsın: mikroskobu silik bir hastalık. Ülserin altında yoğun plazma hücresi ve damar çevresinde iltihap varsa patolog sifilizi düşünür, spiroketi immünohistokimyayla gösterir ve seroloji önerir. Serolojik tarama testi ilk altı haftada negatif olabilir."
-  },
-  {
-   "img": "slaytlar/M5/14.jpg?v=1",
-   "title": "Soru · Sifiliz",
-   "q": "A6",
-   "notes": "[8:38–9:08]\n(Sonuç.) Doğru E: ikincil sifiliz (müköz plak).\n\nCANLI (A6, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: E. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
-  },
-  {
-   "img": "slaytlar/M5/15a.jpg?v=1",
-   "title": "HIV: ilk bulgu ağızda olabilir · 1/4",
-   "step": [
-    1,
-    4
-   ],
-   "notes": "[9:08–9:21]\nHIV'in en sık ağız bulgusu kandidiyazis ve çoğu zaman hastayı tanıya götüren ilk bulgu. Tedavi almayan HIV'li hastada ağız kandidası iki yıl içinde AIDS'e ilerlemeyi öngörür."
-  },
-  {
-   "img": "slaytlar/M5/15b.jpg?v=1",
-   "title": "HIV: ilk bulgu ağızda olabilir · 2/4",
-   "step": [
-    2,
-    4
-   ],
-   "notes": "[9:21–9:29]\nKıllı lökoplaki dilin kenarında, dikey çizgili, silinmeyen beyaz bir plak. Etkeni Epstein-Barr virüsü. Görürseniz bağışıklık baskılanmasını araştırın."
-  },
-  {
-   "img": "slaytlar/M5/15c.jpg?v=1",
-   "title": "HIV: ilk bulgu ağızda olabilir · 3/4",
-   "step": [
-    3,
-    4
-   ],
-   "notes": "[9:29–9:43]\nKaposi sarkomu HHV-8'in yaptığı bir damar tümörü. Ağızda en sık sert damakta, diş etinde ve dilde; mor, kahverengi, bastırınca solmayan leke ya da nodül. Hastaların yüzde 22'sinde ilk yer ağız."
-  },
-  {
-   "img": "slaytlar/M5/15d.jpg?v=1",
-   "title": "HIV: ilk bulgu ağızda olabilir · 4/4",
-   "step": [
-    4,
-    4
-   ],
-   "notes": "[9:43–9:57]\nAkılda kalsın: genç ve sağlıklı görünen birinde açıklanamayan kandida, kıllı lökoplaki, Kaposi sarkomu ya da hızlı ilerleyen nekrotizan periodontit görürseniz HIV'i düşünün ve test önerin. Tanıyı ilk koyan diş hekimi olabilir."
-  },
-  {
-   "img": "slaytlar/M5/16.jpg?v=1",
-   "title": "Soru · HIV",
-   "q": "A7",
-   "notes": "[9:57–10:27]\n(Sonuç.) Doğru D: epstein-Barr virüsü.\n\nCANLI (A7, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: D. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
-  },
-  {
-   "img": "slaytlar/M5/17a.jpg?v=1",
-   "title": "Işın ve ilaç çene kemiğini öldürür · 1/5",
+   "img": "slaytlar/M5/03a.jpg?v=2",
+   "title": "Günün vakası: dilin altında ülser · 1/5",
    "step": [
     1,
     5
    ],
-   "notes": "[10:27–10:41]\nBaş-boyun kanseri için ışın almış kemik kanlanmasını kaybeder. Üç aydan uzun açıkta kalan ölü kemiğe osteoradyonekroz denir. Çoğu 60 Gy üstü dozda ve çoğunlukla bir çekimden sonra; risk ömür boyu sürer."
+   "notes": "[1:27–1:33]\nHastamız 52 yaşında bir erkek; yirmi paket-yıl sigara içmiş."
   },
   {
-   "img": "slaytlar/M5/17b.jpg?v=1",
-   "title": "Işın ve ilaç çene kemiğini öldürür · 2/5",
+   "img": "slaytlar/M5/03b.jpg?v=2",
+   "title": "Günün vakası: dilin altında ülser · 2/5",
    "step": [
     2,
     5
    ],
-   "notes": "[10:41–10:50]\nAlt çene üst çeneden 24 kat daha sık tutulur; dişli hastada risk üç kat. Bu yüzden ışından önce kötü dişler çekilir."
+   "notes": "[1:33–1:39]\nDilin alt yüzünde altı haftadır iyileşmeyen bir ülser var."
   },
   {
-   "img": "slaytlar/M5/17c.jpg?v=1",
-   "title": "Işın ve ilaç çene kemiğini öldürür · 3/5",
+   "img": "slaytlar/M5/03c.jpg?v=2",
+   "title": "Günün vakası: dilin altında ülser · 3/5",
    "step": [
     3,
     5
    ],
-   "notes": "[10:50–11:04]\nİkinci tablo ilaca bağlı çene osteonekrozu. Bisfosfonat ya da denosumab gibi kemik yıkımını durduran ilaçlar alan hastada, ışın öyküsü olmadan, sekiz haftadan uzun açıkta kalan kemik. Olguların üçte ikisi çekimden sonra başlar."
+   "notes": "[1:39–1:45]\nÜlser ağrılı; kenarları düzensiz ve hafif kabarık."
   },
   {
-   "img": "slaytlar/M5/17d.jpg?v=1",
-   "title": "Işın ve ilaç çene kemiğini öldürür · 4/5",
+   "img": "slaytlar/M5/03d.jpg?v=2",
+   "title": "Günün vakası: dilin altında ülser · 4/5",
    "step": [
     4,
     5
    ],
-   "notes": "[11:04–11:16]\nRisk ilacın nedenine göre çok değişir: kanser için damardan bisfosfonat alanda osteoporoz için alana göre yaklaşık yüz kat yüksek. En çok multipl miyelom, meme ve prostat kanseri hastaları."
+   "notes": "[1:45–1:51]\nAynı tarafta boyunda bir buçuk santimetrelik, ele gelen bir lenf nodu var."
   },
   {
-   "img": "slaytlar/M5/17e.jpg?v=1",
-   "title": "Işın ve ilaç çene kemiğini öldürür · 5/5",
-   "step": [
-    5,
-    5
-   ],
-   "notes": "[11:16–11:28]\nAkılda kalsın: ışın ya da antirezorptif ilaç başlamadan önce ağız temizlenir; kurtarılamayacak dişler önce çekilir. Tedavi başladıktan sonra her çekim kemiği riske atar; hastaya ilaçlarını sormadan çekim yapmayın."
-  },
-  {
-   "img": "slaytlar/M5/18.jpg?v=1",
-   "title": "Soru · Osteonekroz",
-   "q": "A8",
-   "notes": "[11:28–11:58]\n(Sonuç.) Doğru B: ilaca bağlı çene osteonekrozu.\n\nCANLI (A8, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: B. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
-  },
-  {
-   "img": "slaytlar/M5/19.jpg?v=1",
-   "title": "8 maddede bugünkü ders",
-   "notes": "[11:58–12:38]\nToparlayalım: sekiz madde, her birinin akılda kalacak cümlesi. Fotoğrafını çekmek isteyen çeksin; PowerPoint'te de var. Şimdi karar sizin: devam mı, tamam mı?"
-  },
-  {
-   "img": "slaytlar/M5/20.jpg?v=1",
-   "title": "Tamam mı, devam mı?",
-   "q": "K1",
-   "notes": "[12:38–13:18]\nAna maddeler bitti. Sonucu gösteriyorum. TAMAM çıkarsa kumandada Slaytlar menüsünden 'Çıkış bileti'ne atla (sonra liderlik ve kaynaklar). DEVAM çıkarsa → ile açılış vakasından sürdür.\n\nCANLI (K1, Anket): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
-  },
-  {
-   "img": "slaytlar/M5/21a.jpg?v=1",
-   "title": "Açılış vakası: dilin altında ülser · 1/5",
-   "step": [
-    1,
-    5
-   ],
-   "notes": "[13:18–13:24]\nHastamız 52 yaşında bir erkek; yirmi paket-yıl sigara içmiş."
-  },
-  {
-   "img": "slaytlar/M5/21b.jpg?v=1",
-   "title": "Açılış vakası: dilin altında ülser · 2/5",
-   "step": [
-    2,
-    5
-   ],
-   "notes": "[13:24–13:30]\nDilin alt yüzünde altı haftadır iyileşmeyen bir ülser var."
-  },
-  {
-   "img": "slaytlar/M5/21c.jpg?v=1",
-   "title": "Açılış vakası: dilin altında ülser · 3/5",
-   "step": [
-    3,
-    5
-   ],
-   "notes": "[13:30–13:36]\nÜlser ağrılı; kenarları düzensiz ve hafif kabarık."
-  },
-  {
-   "img": "slaytlar/M5/21d.jpg?v=1",
-   "title": "Açılış vakası: dilin altında ülser · 4/5",
-   "step": [
-    4,
-    5
-   ],
-   "notes": "[13:36–13:42]\nAynı tarafta boyunda bir buçuk santimetrelik, ele gelen bir lenf nodu var."
-  },
-  {
-   "img": "slaytlar/M5/21e.jpg?v=1",
-   "title": "Açılış vakası: dilin altında ülser · 5/5",
+   "img": "slaytlar/M5/03e.jpg?v=2",
+   "title": "Günün vakası: dilin altında ülser · 5/5",
    "step": [
     5,
     5
    ],
    "qopen": "W1",
-   "notes": "[13:42–13:49]\nProtezi yok, ülserin yanında keskin bir diş yok, ağzını ısırmıyor. Tahmininizi telefondan girin; cevabı dersin sonunda açacağım.\n\nCANLI (W1, Anket): Soru bu slayta gelince telefonlarda açılır; perde slaytı göstermeye devam eder. Oylama bir sonraki slayta (dağılım) kadar açık kalır, geri gelsen de kapanmaz. → sonraki slayt. T: 45 sn."
+   "notes": "[1:51–1:59]\nProtezi yok, ülserin yanında keskin bir diş yok, ağzını ısırmıyor. Tahmininizi telefondan girin; cevabı sekiz maddenin sonunda açacağım.\n\nCANLI (W1, Anket): Soru bu slayta gelince telefonlarda açılır; perde slaytı göstermeye devam eder. Oylama bir sonraki slayta (dağılım) kadar açık kalır, geri gelsen de kapanmaz. → sonraki slayt. T: 45 sn."
   },
   {
-   "img": "slaytlar/M5/22.jpg?v=1",
-   "title": "Açılış vakası: tahminin ne?",
+   "img": "slaytlar/M5/04.jpg?v=2",
+   "title": "Günün vakası: tahminin ne?",
    "q": "W1",
-   "notes": "[13:49–14:24]\nDağılımı gösteriyorum, yorum yok. Dersin sonunda hastanın söylemediği bir şeyi ve biyopsi sonucunu öğreneceğiz.\n\nCANLI (W1, Anket): Soru önceki slaytta açıldı, oylama hâlâ açık. → oylamayı kapatıp dağılımı gösterir, → sonraki slayt."
+   "notes": "[1:59–2:34]\nDağılımı gösteriyorum, yorum yok. Sekiz maddenin sonunda hastanın söylemediği bir şeyi ve biyopsi sonucunu öğreneceğiz.\n\nCANLI (W1, Anket): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp dağılımı gösterir, → sonraki slayt (tahmin anketi; cevap açılmaz). T: 45 sn (perdede T düğmesi bu soruda 45 sn sayar)."
   },
   {
-   "img": "slaytlar/M5/23a.jpg?v=1",
-   "title": "Dersin planı: dört grup · 1/5",
+   "img": "slaytlar/M5/05a.jpg?v=2",
+   "title": "Bugün akılda kalacak 8 madde · 1/2",
+   "step": [
+    1,
+    2
+   ],
+   "notes": "[2:34–2:46]\nBugün aklınızda kalması gereken sekiz madde. İlk dördü virüs, mantar ve bakteri: her gün göreceğiniz ya da kaçırmamanız gereken enfeksiyonlar."
+  },
+  {
+   "img": "slaytlar/M5/05b.jpg?v=2",
+   "title": "Bugün akılda kalacak 8 madde · 2/2",
+   "step": [
+    2,
+    2
+   ],
+   "notes": "[2:46–2:58]\nSon dördü: kanseri taklit eden iki eski hastalık, HIV ve diş hekiminin elindeki kemik. Her maddeden sonra telefondan iki soru: biri tanıya, biri tedaviye ya da mikroskoba."
+  },
+  {
+   "img": "slaytlar/M5/06a.jpg?v=2",
+   "title": "Herpes simpleks: ilki diş etinde, tekrarı damakta · 1/4",
+   "step": [
+    1,
+    4
+   ],
+   "notes": "[2:58–3:14]\nHerpes simpleks virüsüyle ilk karşılaşma çoğunlukla 6 ay ile 5 yaş arasında, en sık iki üç yaşında. Çocuk ateşli, huzursuz; ağızda çok sayıda küçük ülser var ve diş eti şiş, kırmızı, çok ağrılı. Bu primer herpetik gingivostomatit."
+  },
+  {
+   "img": "slaytlar/M5/06b.jpg?v=2",
+   "title": "Herpes simpleks: ilki diş etinde, tekrarı damakta · 2/4",
+   "step": [
+    2,
+    4
+   ],
+   "notes": "[3:14–3:23]\nVirüs iyileşince gitmez; trigeminal ganglionda saklanır. Güneş, ateş, stres ya da travmayla yeniden çıkar; en sık dudakta: uçuk, yani herpes labialis."
+  },
+  {
+   "img": "slaytlar/M5/06c.jpg?v=2",
+   "title": "Herpes simpleks: ilki diş etinde, tekrarı damakta · 3/4",
+   "step": [
+    3,
+    4
+   ],
+   "notes": "[3:23–3:36]\nBağışıklığı sağlam kişide ağız içindeki tekrar neredeyse her zaman kemiğe yapışık keratinize mukozada çıkar: sert damak ve yapışık diş eti. Çoğu zaman bir çekim ya da anesteziden birkaç gün sonra."
+  },
+  {
+   "img": "slaytlar/M5/06d.jpg?v=2",
+   "title": "Herpes simpleks: ilki diş etinde, tekrarı damakta · 4/4",
+   "step": [
+    4,
+    4
+   ],
+   "notes": "[3:36–3:50]\nAkılda kalsın: damakta ya da yapışık diş etinde küme hâlinde küçük ülserler aft değil, tekrarlayan herpestir; aft bu mukozada nadirdir. Mikroskopta epitel hücreleri balon gibi şişer, çekirdekleri birleşip çok çekirdekli hücreler oluşturur."
+  },
+  {
+   "img": "slaytlar/M5/07.jpg?v=2",
+   "title": "Soru · Herpes",
+   "q": "A1",
+   "notes": "[3:50–4:20]\n(Sonuç.) Doğru B: tekrarlayan herpes enfeksiyonu.\n\nCANLI (A1, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: B. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
+  },
+  {
+   "img": "slaytlar/M5/08.jpg?v=2",
+   "title": "Soru · Herpeste tedavi",
+   "q": "B1",
+   "notes": "[4:20–4:50]\n(Sonuç.) Doğru C: Primer herpetik gingivostomatitte asiklovir ilk 3 günde başlanırsa süreyi ve virüs saçılımını kısaltır; asıl tedavi sıvı ve ağrı kontrolüdür. Steroid virüsü yayar, antibiyotik etkisizdir.\n\nCANLI (B1, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: C. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
+  },
+  {
+   "img": "slaytlar/M5/09a.jpg?v=2",
+   "title": "Kandidiyazis: silinen beyaz plak · 1/4",
+   "step": [
+    1,
+    4
+   ],
+   "notes": "[4:50–5:01]\nAğzın en sık mantar enfeksiyonu kandidiyazis. Candida albicans sağlıklı insanların yüzde 30 ila 50'sinin ağzında hiçbir belirti vermeden yaşar; hastalık konak zayıflayınca ortaya çıkar."
+  },
+  {
+   "img": "slaytlar/M5/09b.jpg?v=2",
+   "title": "Kandidiyazis: silinen beyaz plak · 2/4",
+   "step": [
+    2,
+    4
+   ],
+   "notes": "[5:01–5:11]\nTetikleyenler: geniş spektrumlu antibiyotik, inhaler ya da topikal steroid, protez, kontrolsüz diyabet ve HIV. İnhaler kullanan hastaya kullandıktan sonra ağzını çalkalamasını söyleyin."
+  },
+  {
+   "img": "slaytlar/M5/09c.jpg?v=2",
+   "title": "Kandidiyazis: silinen beyaz plak · 3/4",
+   "step": [
+    3,
+    4
+   ],
+   "notes": "[5:11–5:22]\nKandida her zaman beyaz değil. Protez altında kırmızılık, dil sırtının ortasında papillasız kırmızı alan, yani orta romboid glossit, ve ağız köşesinde çatlak: bunlar da kandida."
+  },
+  {
+   "img": "slaytlar/M5/09d.jpg?v=2",
+   "title": "Kandidiyazis: silinen beyaz plak · 4/4",
+   "step": [
+    4,
+    4
+   ],
+   "notes": "[5:22–5:36]\nAkılda kalsın: gazlı bezle silinen beyaz plak kandidadır. Silinmeyen beyaz plak kandidayla ilişkili olabilir ama antifungal tedaviden sonra geçmiyorsa biyopsi alın; altında lökoplaki ya da displazi olabilir. Mikroskopta hifaları PAS boyası gösterir."
+  },
+  {
+   "img": "slaytlar/M5/10.jpg?v=2",
+   "title": "Soru · Kandidiyazis",
+   "q": "A2",
+   "notes": "[5:36–6:06]\n(Sonuç.) Doğru D: psödomembranöz kandidiyazis; antifungal, inhalerden sonra ağzı çalkalama.\n\nCANLI (A2, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: D. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
+  },
+  {
+   "img": "slaytlar/M5/11.jpg?v=2",
+   "title": "Soru · Kandidada sonraki adım",
+   "q": "B2",
+   "notes": "[6:06–6:36]\n(Sonuç.) Doğru C: Antifungalle geçmeyen silinmeyen beyaz plak lökoplaki ya da displazi olabilir; biyopsi alınır. Mikroskopta hifalar PAS ile görülür.\n\nCANLI (B2, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: C. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
+  },
+  {
+   "img": "slaytlar/M5/12a.jpg?v=2",
+   "title": "Mukormikoz: diyabetik hastada siyah damak · 1/3",
+   "step": [
+    1,
+    3
+   ],
+   "notes": "[6:36–6:51]\nMukormikoz fırsatçı ve çok hızlı ilerleyen bir mantar enfeksiyonu. Klasik hasta kontrolsüz, ketoasidozdaki diyabetik; nakil hastası, uzun süre steroid alan ve demir şelatörü kullanan talasemi hastası da risk altında. Mantar burun ve maksiller sinüsten başlar."
+  },
+  {
+   "img": "slaytlar/M5/12b.jpg?v=2",
+   "title": "Mukormikoz: diyabetik hastada siyah damak · 2/3",
+   "step": [
+    2,
+    3
+   ],
+   "notes": "[6:51–7:02]\nMantar küçük damarların duvarına girer ve damarı tıkar. Arkasındaki doku ölür: damakta siyah, nekrotik bir alan, yüzde şişlik, burundan kanlı akıntı. Tedavi edilmezse beyne ilerler."
+  },
+  {
+   "img": "slaytlar/M5/12c.jpg?v=2",
+   "title": "Mukormikoz: diyabetik hastada siyah damak · 3/3",
+   "step": [
+    3,
+    3
+   ],
+   "notes": "[7:02–7:16]\nAkılda kalsın: diyabetik hastada damakta siyah nekroz acildir. Tanıyı biyopsi koyar; kültürü beklemeden tedaviye başlanır: geniş cerrahi debridman ve yüksek doz amfoterisin B. Tedaviye rağmen hastaların yüzde 40 ila 50'si ölür."
+  },
+  {
+   "img": "slaytlar/M5/13.jpg?v=2",
+   "title": "Soru · Mukormikoz",
+   "q": "A3",
+   "notes": "[7:16–7:46]\n(Sonuç.) Doğru E: mukormikoz.\n\nCANLI (A3, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: E. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
+  },
+  {
+   "img": "slaytlar/M5/14.jpg?v=2",
+   "title": "Soru · Mukormikozda tedavi",
+   "q": "B3",
+   "notes": "[7:46–8:16]\n(Sonuç.) Doğru D: Mukormikoz acildir: ölü doku geniş debridmanla çıkarılır, amfoterisin B verilir ve ketoasidoz düzeltilir. Tedaviye rağmen hastaların %40–50'si ölür.\n\nCANLI (B3, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: D. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
+  },
+  {
+   "img": "slaytlar/M5/15a.jpg?v=2",
+   "title": "Aktinomikoz: adı mantar, kendisi bakteri · 1/4",
+   "step": [
+    1,
+    4
+   ],
+   "notes": "[8:16–8:28]\nAdı mantar gibi ama aktinomikoz bir bakteri enfeksiyonu. Actinomyces ağız florasında, diş plağında, tonsil kriptlerinde yaşar. Çekim yeri, cansız diş, periodontal cep ya da yaralanmadan dokuya girer."
+  },
+  {
+   "img": "slaytlar/M5/15b.jpg?v=2",
+   "title": "Aktinomikoz: adı mantar, kendisi bakteri · 2/4",
+   "step": [
+    2,
+    4
+   ],
+   "notes": "[8:28–8:43]\nEn sık çene açısının üstünde: tahta gibi sert bir şişlik, ortasında yumuşayan apse ve deriye açılan fistül. Ağrı az. Fasya planlarını ve lenf yolunu dinlemez, dokuyu delerek ilerler; bu yüzden lenf nodu genellikle büyümez."
+  },
+  {
+   "img": "slaytlar/M5/15c.jpg?v=2",
+   "title": "Aktinomikoz: adı mantar, kendisi bakteri · 3/4",
+   "step": [
+    3,
+    4
+   ],
+   "notes": "[8:43–8:53]\nAkıntıda sarı, kum gibi taneler görülür: sülfür granülleri, yani bakteri kolonileri. Mikroskopta ortası mor, kenarı pembe, ışınsal bir koloni ve çevresinde nötrofil denizi."
+  },
+  {
+   "img": "slaytlar/M5/15d.jpg?v=2",
+   "title": "Aktinomikoz: adı mantar, kendisi bakteri · 4/4",
+   "step": [
+    4,
+    4
+   ],
+   "notes": "[8:53–9:05]\nAkılda kalsın: aktinomikoz bakteridir, antifungal değil antibiyotik verilir. Haftalarca yüksek doz penisilin, apsenin boşaltılması ve fistülün çıkarılması. Kültür yarıdan azında üretir; tanıyı çoğu zaman biyopsideki koloni koyar."
+  },
+  {
+   "img": "slaytlar/M5/16.jpg?v=2",
+   "title": "Soru · Aktinomikoz",
+   "q": "A4",
+   "notes": "[9:05–9:35]\n(Sonuç.) Doğru A: aktinomikoz.\n\nCANLI (A4, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: A. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
+  },
+  {
+   "img": "slaytlar/M5/17.jpg?v=2",
+   "title": "Soru · Aktinomikozda mikroskop",
+   "q": "B4",
+   "notes": "[9:35–10:05]\n(Sonuç.) Doğru B: Sülfür granülleri Actinomyces kolonileridir: ortası mor, kenarı ışınsal; çevresinde nötrofiller. Tedavi uzun süreli penisilin ve drenajdır.\n\nCANLI (B4, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: B. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
+  },
+  {
+   "img": "slaytlar/M5/18a.jpg?v=2",
+   "title": "Tüberküloz: iyileşmeyen ülserde granülom · 1/4",
+   "step": [
+    1,
+    4
+   ],
+   "notes": "[10:05–10:15]\nTüberküloz akciğer hastalığı; ağızda lezyon nadir, hastaların yüzde yarım ila beşinde. Ağız lezyonlarının çoğu akciğerdeki hastalıktan ikincil; bu yüzden ağızda TB görürseniz akciğere bakılır."
+  },
+  {
+   "img": "slaytlar/M5/18b.jpg?v=2",
+   "title": "Tüberküloz: iyileşmeyen ülserde granülom · 2/4",
+   "step": [
+    2,
+    4
+   ],
+   "notes": "[10:15–10:31]\nEn sık görünüm dilde kronik, ağrılı ülser; sonra çenede şişlik, diş eti ve dudak. Boyunda lenf nodu da varsa tablo en çok skuamöz hücreli karsinomu düşündürür; ama özellikle genç hastada ve TB'nin sık olduğu yerlerde tüberküloz da düşünülmeli."
+  },
+  {
+   "img": "slaytlar/M5/18c.jpg?v=2",
+   "title": "Tüberküloz: iyileşmeyen ülserde granülom · 3/4",
+   "step": [
+    3,
+    4
+   ],
+   "notes": "[10:31–10:39]\nBiyopside epiteloid histiyositlerden oluşan granülomlar, ortalarında peynirimsi, yani kazeöz nekroz ve çekirdekleri at nalı gibi dizilmiş Langhans dev hücreleri."
+  },
+  {
+   "img": "slaytlar/M5/18d.jpg?v=2",
+   "title": "Tüberküloz: iyileşmeyen ülserde granülom · 4/4",
+   "step": [
+    4,
+    4
+   ],
+   "notes": "[10:39–10:49]\nAkılda kalsın: Ziehl-Neelsen boyası basili olguların ancak yüzde 27 ila 60'ında gösterir. Boya negatifse tüberküloz dışlanmaz; kültür ve moleküler test gerekir."
+  },
+  {
+   "img": "slaytlar/M5/19.jpg?v=2",
+   "title": "Soru · Tüberküloz",
+   "q": "A5",
+   "notes": "[10:49–11:19]\n(Sonuç.) Doğru C: kazeöz nekroz.\n\nCANLI (A5, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: C. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
+  },
+  {
+   "img": "slaytlar/M5/20.jpg?v=2",
+   "title": "Soru · Tüberkülozda biyopsi",
+   "q": "B5",
+   "notes": "[11:19–11:49]\n(Sonuç.) Doğru E: Ziehl-Neelsen basili olguların ancak %27–60'ında gösterir. Kazeöz granülomda TB araştırması sürer; kültür için taze doku gerekir.\n\nCANLI (B5, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: E. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
+  },
+  {
+   "img": "slaytlar/M5/21a.jpg?v=2",
+   "title": "Sifiliz: ağrısız ülser, bulaştırıcı plak · 1/4",
+   "step": [
+    1,
+    4
+   ],
+   "notes": "[11:49–12:04]\nBirincil sifiliz: mikrobun girdiği yerde ağrısız, tabanı temiz bir ülser, yani şankr. Ağızda en sık dudakta, sonra dilde ve yanakta. Bölgesel lenf nodu büyür. Tedavi edilmese de 3 ila 8 haftada kapanır; hasta iyileştiğini sanır."
+  },
+  {
+   "img": "slaytlar/M5/21b.jpg?v=2",
+   "title": "Sifiliz: ağrısız ülser, bulaştırıcı plak · 2/4",
+   "step": [
+    2,
+    4
+   ],
+   "notes": "[12:04–12:17]\nİkincil sifilizde hastalık yayılmıştır: ateş, lenf nodları, avuç içine kadar inen döküntü. Ağızda beyaz, hafif kabarık, hassas müköz plaklar; ağız köşesinde ortasından yarılmış papül. En bulaştırıcı dönem bu; eldivensiz dokunmayın."
+  },
+  {
+   "img": "slaytlar/M5/21c.jpg?v=2",
+   "title": "Sifiliz: ağrısız ülser, bulaştırıcı plak · 3/4",
+   "step": [
+    3,
+    4
+   ],
+   "notes": "[12:17–12:28]\nHastaların yaklaşık üçte birinde yıllar sonra üçüncül evre gelir: damakta gom denen yıkıcı granülom, damak burna açılabilir. Doğuştan sifilizde Hutchinson kesicileri ve dut azılar görülür."
+  },
+  {
+   "img": "slaytlar/M5/21d.jpg?v=2",
+   "title": "Sifiliz: ağrısız ülser, bulaştırıcı plak · 4/4",
+   "step": [
+    4,
+    4
+   ],
+   "notes": "[12:28–12:42]\nAkılda kalsın: mikroskobu silik bir hastalık. Ülserin altında yoğun plazma hücresi ve damar çevresinde iltihap varsa patolog sifilizi düşünür, spiroketi immünohistokimyayla gösterir ve seroloji önerir. Serolojik tarama testi ilk altı haftada negatif olabilir."
+  },
+  {
+   "img": "slaytlar/M5/22.jpg?v=2",
+   "title": "Soru · Sifiliz",
+   "q": "A6",
+   "notes": "[12:42–13:12]\n(Sonuç.) Doğru E: ikincil sifiliz (müköz plak).\n\nCANLI (A6, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: E. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
+  },
+  {
+   "img": "slaytlar/M5/23.jpg?v=2",
+   "title": "Soru · Sifiliste hasta yönetimi",
+   "q": "B6",
+   "notes": "[13:12–13:42]\n(Sonuç.) Doğru B: Müköz plaklarda spiroket boldur; hasta bu evrede en bulaştırıcıdır. Tanı serolojiyle konur, tedavi penisilindir.\n\nCANLI (B6, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: B. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
+  },
+  {
+   "img": "slaytlar/M5/24a.jpg?v=2",
+   "title": "HIV: ilk bulgu ağızda olabilir · 1/4",
+   "step": [
+    1,
+    4
+   ],
+   "notes": "[13:42–13:55]\nHIV'in en sık ağız bulgusu kandidiyazis ve çoğu zaman hastayı tanıya götüren ilk bulgu. Tedavi almayan HIV'li hastada ağız kandidası iki yıl içinde AIDS'e ilerlemeyi öngörür."
+  },
+  {
+   "img": "slaytlar/M5/24b.jpg?v=2",
+   "title": "HIV: ilk bulgu ağızda olabilir · 2/4",
+   "step": [
+    2,
+    4
+   ],
+   "notes": "[13:55–14:03]\nKıllı lökoplaki dilin kenarında, dikey çizgili, silinmeyen beyaz bir plak. Etkeni Epstein-Barr virüsü. Görürseniz bağışıklık baskılanmasını araştırın."
+  },
+  {
+   "img": "slaytlar/M5/24c.jpg?v=2",
+   "title": "HIV: ilk bulgu ağızda olabilir · 3/4",
+   "step": [
+    3,
+    4
+   ],
+   "notes": "[14:03–14:17]\nKaposi sarkomu HHV-8'in yaptığı bir damar tümörü. Ağızda en sık sert damakta, diş etinde ve dilde; mor, kahverengi, bastırınca solmayan leke ya da nodül. Hastaların yüzde 22'sinde ilk yer ağız."
+  },
+  {
+   "img": "slaytlar/M5/24d.jpg?v=2",
+   "title": "HIV: ilk bulgu ağızda olabilir · 4/4",
+   "step": [
+    4,
+    4
+   ],
+   "notes": "[14:17–14:31]\nAkılda kalsın: genç ve sağlıklı görünen birinde açıklanamayan kandida, kıllı lökoplaki, Kaposi sarkomu ya da hızlı ilerleyen nekrotizan periodontit görürseniz HIV'i düşünün ve test önerin. Tanıyı ilk koyan diş hekimi olabilir."
+  },
+  {
+   "img": "slaytlar/M5/25.jpg?v=2",
+   "title": "Soru · HIV",
+   "q": "A7",
+   "notes": "[14:31–15:01]\n(Sonuç.) Doğru D: epstein-Barr virüsü.\n\nCANLI (A7, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: D. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
+  },
+  {
+   "img": "slaytlar/M5/26.jpg?v=2",
+   "title": "Soru · HIV düşündüren bulgu",
+   "q": "B7",
+   "notes": "[15:01–15:31]\n(Sonuç.) Doğru D: Dil kenarında silinmeyen, dikey çizgili plak kıllı lökoplakidir (EBV) ve bağışıklık baskılanmasına işaret eder; HIV testi önerilir.\n\nCANLI (B7, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: D. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
+  },
+  {
+   "img": "slaytlar/M5/27a.jpg?v=2",
+   "title": "Işın ve ilaç çene kemiğini öldürür · 1/5",
    "step": [
     1,
     5
    ],
-   "notes": "[14:24–14:33]\nBirinci grup bakteriler: deri ve boğaz enfeksiyonlarından tüberküloz ve sifilize."
+   "notes": "[15:31–15:45]\nBaş-boyun kanseri için ışın almış kemik kanlanmasını kaybeder. Üç aydan uzun açıkta kalan ölü kemiğe osteoradyonekroz denir. Çoğu 60 Gy üstü dozda ve çoğunlukla bir çekimden sonra; risk ömür boyu sürer."
   },
   {
-   "img": "slaytlar/M5/23b.jpg?v=1",
-   "title": "Dersin planı: dört grup · 2/5",
+   "img": "slaytlar/M5/27b.jpg?v=2",
+   "title": "Işın ve ilaç çene kemiğini öldürür · 2/5",
    "step": [
     2,
     5
    ],
-   "notes": "[14:33–14:41]\nİkinci grup mantarlar ve iki parazit."
+   "notes": "[15:45–15:54]\nAlt çene üst çeneden 24 kat daha sık tutulur; dişli hastada risk üç kat. Bu yüzden ışından önce kötü dişler çekilir."
   },
   {
-   "img": "slaytlar/M5/23c.jpg?v=1",
-   "title": "Dersin planı: dört grup · 3/5",
+   "img": "slaytlar/M5/27c.jpg?v=2",
+   "title": "Işın ve ilaç çene kemiğini öldürür · 3/5",
    "step": [
     3,
     5
    ],
-   "notes": "[14:41–14:49]\nÜçüncü grup virüsler; herpes ailesi ve HIV."
+   "notes": "[15:54–16:08]\nİkinci tablo ilaca bağlı çene osteonekrozu. Bisfosfonat ya da denosumab gibi kemik yıkımını durduran ilaçlar alan hastada, ışın öyküsü olmadan, sekiz haftadan uzun açıkta kalan kemik. Olguların üçte ikisi çekimden sonra başlar."
   },
   {
-   "img": "slaytlar/M5/23d.jpg?v=1",
-   "title": "Dersin planı: dört grup · 4/5",
+   "img": "slaytlar/M5/27d.jpg?v=2",
+   "title": "Işın ve ilaç çene kemiğini öldürür · 4/5",
    "step": [
     4,
     5
    ],
-   "notes": "[14:49–14:57]\nDördüncü grup yaralanmalar: ısırmadan kimyasal yanığa, ışından amalgama."
+   "notes": "[16:08–16:20]\nRisk ilacın nedenine göre çok değişir: kanser için damardan bisfosfonat alanda osteoporoz için alana göre yaklaşık yüz kat yüksek. En çok multipl miyelom, meme ve prostat kanseri hastaları."
   },
   {
-   "img": "slaytlar/M5/23e.jpg?v=1",
-   "title": "Dersin planı: dört grup · 5/5",
+   "img": "slaytlar/M5/27e.jpg?v=2",
+   "title": "Işın ve ilaç çene kemiğini öldürür · 5/5",
    "step": [
     5,
     5
    ],
-   "notes": "[14:57–15:05]\nHer hastalıkta üç soru soracağız: ağızda nerede, kimde, mikroskopta ne var."
+   "notes": "[16:20–16:32]\nAkılda kalsın: ışın ya da antirezorptif ilaç başlamadan önce ağız temizlenir; kurtarılamayacak dişler önce çekilir. Tedavi başladıktan sonra her çekim kemiği riske atar; hastaya ilaçlarını sormadan çekim yapmayın."
   },
   {
-   "img": "slaytlar/M5/24a.jpg?v=1",
-   "title": "Deri ve boğaz enfeksiyonları · 1/4",
-   "step": [
-    1,
-    4
-   ],
-   "notes": "[15:05–15:14]\nİmpetigo çocukta ağız ve burun çevresinde bal renkli, kabuklu, sızıntılı lezyonlar yapar; etken Staphylococcus aureus ve A grubu streptokok. Uçukla karışır."
+   "img": "slaytlar/M5/28.jpg?v=2",
+   "title": "Soru · Osteonekroz",
+   "q": "A8",
+   "notes": "[16:32–17:02]\n(Sonuç.) Doğru B: ilaca bağlı çene osteonekrozu.\n\nCANLI (A8, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: B. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
   },
   {
-   "img": "slaytlar/M5/24b.jpg?v=1",
-   "title": "Deri ve boğaz enfeksiyonları · 2/4",
-   "step": [
-    2,
-    4
-   ],
-   "notes": "[15:14–15:21]\nErizipel streptokokun yaptığı yüzeysel bir deri enfeksiyonu: sınırları belirgin, sıcak, kırmızı, ağrılı şişlik. Diş kaynaklı selülitle karışır."
+   "img": "slaytlar/M5/29.jpg?v=2",
+   "title": "Soru · Osteonekrozdan korunma",
+   "q": "B8",
+   "notes": "[17:02–17:32]\n(Sonuç.) Doğru A: Antirezorptif ilaçtan ve ışından önce ağız temizlenir; sorunlu dişler önce çekilir. Tedavi başladıktan sonra her çekim osteonekroz riski taşır.\n\nCANLI (B8, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: A. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
   },
   {
-   "img": "slaytlar/M5/24c.jpg?v=1",
-   "title": "Deri ve boğaz enfeksiyonları · 3/4",
-   "step": [
-    3,
-    4
-   ],
-   "notes": "[15:21–15:32]\nKızıl A grubu beta hemolitik streptokokun toksiniyle olur: boğaz enfeksiyonu, kıvrımlarda yoğun döküntü. Dil önce beyaz kaplı, sonra papillaları kızarıp şişer: çilek dil. DUS sorar."
-  },
-  {
-   "img": "slaytlar/M5/24d.jpg?v=1",
-   "title": "Deri ve boğaz enfeksiyonları · 4/4",
-   "step": [
-    4,
-    4
-   ],
-   "notes": "[15:32–15:41]\nDifteride tonsil ve farenkste gri-beyaz, zor kalkan bir zar oluşur; kaldırınca kanar. Toksin kalp kasını ve sinirleri etkileyebilir. Aşıyla nadirleşti."
-  },
-  {
-   "img": "slaytlar/M5/25a.jpg?v=1",
-   "title": "(Zaman kalırsa) Noma ve kedi tırmığı hastalığı · 1/4",
-   "step": [
-    1,
-    4
-   ],
-   "notes": "[15:41–15:50] ZAMAN KALIRSA; yoksa → ile atla.\nNoma, yetersiz beslenen ve bağışıklığı zayıf çocukta ağız florasının yaptığı, hızla yüze yayılan bir nekroz. Çoğu nekrotizan ülseratif gingivitle başlar."
-  },
-  {
-   "img": "slaytlar/M5/25b.jpg?v=1",
-   "title": "(Zaman kalırsa) Noma ve kedi tırmığı hastalığı · 2/4",
-   "step": [
-    2,
-    4
-   ],
-   "notes": "[15:50–16:00] ZAMAN KALIRSA; yoksa → ile atla.\nTedavi beslenmenin ve genel durumun düzeltilmesi, penisilin ve ölü dokunun temizlenmesi. Neville'in örnek sorusu: noma çoğu zaman hangi enfeksiyonun ilerlemesidir? Nekrotizan ülseratif gingivit."
-  },
-  {
-   "img": "slaytlar/M5/25c.jpg?v=1",
-   "title": "(Zaman kalırsa) Noma ve kedi tırmığı hastalığı · 3/4",
-   "step": [
-    3,
-    4
-   ],
-   "notes": "[16:00–16:12] ZAMAN KALIRSA; yoksa → ile atla.\nKedi tırmığı hastalığında tırmık yerinde papül, birkaç hafta sonra bölgesel lenf nodu büyür. Yüz tırmalanmışsa submandibuler nod büyür ve ayırıcı tanıya pek çok hastalık girer. Etken Bartonella."
-  },
-  {
-   "img": "slaytlar/M5/25d.jpg?v=1",
-   "title": "(Zaman kalırsa) Noma ve kedi tırmığı hastalığı · 4/4",
-   "step": [
-    4,
-    4
-   ],
-   "notes": "[16:12–16:19] ZAMAN KALIRSA; yoksa → ile atla.\nLenf nodu biyopsisinde ortası apseli, çevresi epiteloid histiyositli granülom; Warthin-Starry gibi gümüş boyaları bakteriyi gösterir."
-  },
-  {
-   "img": "slaytlar/M5/26a.jpg?v=1",
-   "title": "Patoloğun notu: granülom görürsen · 1/4",
-   "step": [
-    1,
-    4
-   ],
-   "notes": "[16:19–16:29]\nİki haftada iyileşmeyen ülser ya da açıklanamayan kitlede biyopsi alırız. Kanser çıkmazsa patolog granülom arar; granülom bir tanı değil, bir tepki biçimi."
-  },
-  {
-   "img": "slaytlar/M5/26b.jpg?v=1",
-   "title": "Patoloğun notu: granülom görürsen · 2/4",
-   "step": [
-    2,
-    4
-   ],
-   "notes": "[16:29–16:37]\nGranülomun nedenleri: tüberküloz, derin mantar, üçüncül sifiliz, kedi tırmığı, sarkoidoz, yabancı cisim ve Crohn hastalığı. Hepsi mikroskopta birbirine benzer."
-  },
-  {
-   "img": "slaytlar/M5/26c.jpg?v=1",
-   "title": "Patoloğun notu: granülom görürsen · 3/4",
-   "step": [
-    3,
-    4
-   ],
-   "notes": "[16:37–16:48]\nPatolog özel boyalar ister: basil için Ziehl-Neelsen, mantar için PAS ve gümüş boyası. Ama türü ve ilaç duyarlılığını kültür söyler; kültür ancak taze dokudan yapılır."
-  },
-  {
-   "img": "slaytlar/M5/26d.jpg?v=1",
-   "title": "Patoloğun notu: granülom görürsen · 4/4",
-   "step": [
-    4,
-    4
-   ],
-   "notes": "[16:48–17:01]\nAkılda kalsın: enfeksiyon düşünüyorsanız biyopsiyi ikiye bölün. Bir parça taze, serum fizyolojikle ıslatılmış gazlı bezde mikrobiyolojiye; kalanı formalinde patolojiye. İstek formuna öyküyü yazın: öksürük, ateş, kilo kaybı, bağışıklık durumu."
-  },
-  {
-   "img": "slaytlar/M5/27a.jpg?v=1",
-   "title": "Kandidiyazisin biçimleri · 1/5",
-   "step": [
-    1,
-    5
-   ],
-   "notes": "[17:01–17:11]\nPsödomembranöz kandidiyazis en bilinen biçim: süt kesiği gibi, silinen beyaz plaklar; altı kırmızı ama kanamaz. Kanıyorsa altta başka bir hastalık vardır. Yenidoğanda pamukçuk."
-  },
-  {
-   "img": "slaytlar/M5/27b.jpg?v=1",
-   "title": "Kandidiyazisin biçimleri · 2/5",
-   "step": [
-    2,
-    5
-   ],
-   "notes": "[17:11–17:24]\nEritematöz kandidiyazis beyazdan daha sık ama gözden kaçar: geniş spektrumlu antibiyotikten sonra yanan, kırmızı, papillaları silinmiş dil. Dil sırtının ortasındaki eşkenar dörtgen kırmızı alan, orta romboid glossit, de kandida."
-  },
-  {
-   "img": "slaytlar/M5/27c.jpg?v=1",
-   "title": "Kandidiyazisin biçimleri · 3/5",
-   "step": [
-    3,
-    5
-   ],
-   "notes": "[17:24–17:31]\nProtez altında kırmızılık, yani protez stomatiti, ve ağız köşesindeki çatlak, angular keilit. Protez gece çıkarılır ve temizlenir."
-  },
-  {
-   "img": "slaytlar/M5/27d.jpg?v=1",
-   "title": "Kandidiyazisin biçimleri · 4/5",
-   "step": [
-    4,
-    5
-   ],
-   "notes": "[17:31–17:41]\nKronik hiperplastik kandidiyazis silinmez ve lökoplakiden ayırt edilemez; genellikle yanağın önünde, ağız köşesinin hemen arkasında. Antifungalden sonra tamamen geçerse tanı doğrulanır; kalırsa biyopsi."
-  },
-  {
-   "img": "slaytlar/M5/27e.jpg?v=1",
-   "title": "Kandidiyazisin biçimleri · 5/5",
-   "step": [
-    5,
-    5
-   ],
-   "notes": "[17:41–17:49]\nBiyopside hifalar yüzeydeki parakeratin içine gömülüdür; altında nötrofil kümeleri olabilir. PAS'ta pembe-mor, GMS gümüş boyasında siyah görünürler."
-  },
-  {
-   "img": "slaytlar/M5/28a.jpg?v=1",
-   "title": "Mukormikoz, aspergilloz ve derin mantarlar · 1/4",
-   "step": [
-    1,
-    4
-   ],
-   "notes": "[17:49–17:59]\nTekrar edelim: mukormikozda hifalar geniş, bölmesiz ve dik açıyla dallanır; damarı tıkar, doku ölür. Bilgisayarlı tomografide sinüs dolu ve kemik duvarlar silik; kanserle karışabilir."
-  },
-  {
-   "img": "slaytlar/M5/28b.jpg?v=1",
-   "title": "Mukormikoz, aspergilloz ve derin mantarlar · 2/4",
-   "step": [
-    2,
-    4
-   ],
-   "notes": "[17:59–18:07]\nAspergilloz kandidadan sonra en sık fırsatçı mantar enfeksiyonu. Hifalar ince, bölmeli ve dar açıyla dallanır; o da damara girebilir."
-  },
-  {
-   "img": "slaytlar/M5/28c.jpg?v=1",
-   "title": "Mukormikoz, aspergilloz ve derin mantarlar · 3/4",
-   "step": [
-    3,
-    4
-   ],
-   "notes": "[18:07–18:23]\nSağlıklı kişide aspergillus sinüste mantar topu ya da alerjik sinüzit yapar. Üst arka bölgede kanal tedavisi ya da çekimden sonra sinüs enfeksiyonu şeklinde de karşınıza çıkabilir. Bağışıklığı zayıf hastada diş etinde ağrılı, mor şişlik ve nekroz."
-  },
-  {
-   "img": "slaytlar/M5/28d.jpg?v=1",
-   "title": "Mukormikoz, aspergilloz ve derin mantarlar · 4/4",
-   "step": [
-    4,
-    4
-   ],
-   "notes": "[18:23–18:34]\nHistoplazmoz akciğerden yayılan endemik bir mantar; AIDS'te en sık görülen derin mantar enfeksiyonu. Ağızda sert, kabarık kenarlı, kronik bir ülser yapar: yine kanser taklitçisi."
-  },
-  {
-   "img": "slaytlar/M5/29a.jpg?v=1",
-   "title": "(Zaman kalırsa) Parazitler: leishmaniasis ve toksoplazmoz · 1/3",
+   "img": "slaytlar/M5/30a.jpg?v=2",
+   "title": "Günün vakası: hastanın söylemediği · 1/3",
    "step": [
     1,
     3
    ],
-   "notes": "[18:34–18:43] ZAMAN KALIRSA; yoksa → ile atla.\nLeishmaniasis tatarcık sineğinin ısırığıyla bulaşan bir protozoon hastalığı; ülkemizde doğu ve güneydoğuda sık. Deride kabuklu, ortası ülserli yara; dudak tutulabilir."
+   "notes": "[17:32–17:38]\nGünün vakasına döndük. Sorunca anlattı: iki aydır öksürüyor, geceleri terliyor ve beş kilo vermiş."
   },
   {
-   "img": "slaytlar/M5/29b.jpg?v=1",
-   "title": "(Zaman kalırsa) Parazitler: leishmaniasis ve toksoplazmoz · 2/3",
+   "img": "slaytlar/M5/30b.jpg?v=2",
+   "title": "Günün vakası: hastanın söylemediği · 2/3",
    "step": [
     2,
     3
    ],
-   "notes": "[18:43–18:49] ZAMAN KALIRSA; yoksa → ile atla.\nBiyopside makrofajların içinde küçük, noktalı parazitler görülür: Leishman-Donovan cisimcikleri. Giemsa boyası belirginleştirir."
+   "notes": "[17:38–17:45]\nÜlserin kenarından insizyonel biyopsi alındı. Rapor: kazeöz nekrozlu granülomlar ve Langhans dev hücreleri; displazi ve karsinom yok."
   },
   {
-   "img": "slaytlar/M5/29c.jpg?v=1",
-   "title": "(Zaman kalırsa) Parazitler: leishmaniasis ve toksoplazmoz · 3/3",
+   "img": "slaytlar/M5/30c.jpg?v=2",
+   "title": "Günün vakası: hastanın söylemediği · 3/3",
    "step": [
     3,
     3
    ],
-   "notes": "[18:49–19:00] ZAMAN KALIRSA; yoksa → ile atla.\nToksoplazmozun ana konağı kedi; çiğ et yemek de bulaştırır. Sağlıklı erişkinde çoğu zaman boyunda lenf nodu büyümesi; gebelikte bebeğe geçerse körlük ve zekâ geriliği yapabilir."
+   "notes": "[17:45–17:51]\nZiehl-Neelsen boyasında tek tük kırmızı basil görüldü."
   },
   {
-   "img": "slaytlar/M5/30.jpg?v=1",
-   "title": "DUS Molası 1/2",
-   "q": "W2",
-   "notes": "[19:00–19:30]\nNeville'in kitap sonundaki örnek sınav sorularından. 30 saniye. (Sonuç.) Doğuştan sifiliz.\n\nCANLI (W2, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: C. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
-  },
-  {
-   "img": "slaytlar/M5/31.jpg?v=1",
-   "title": "DUS Molası 2/2",
-   "q": "W3",
-   "notes": "[19:30–20:00]\n(Sonuç.) Kontrolsüz diyabet. Ketoasidoz demiri serbest bırakır; mantar demirle beslenir.\n\nCANLI (W3, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: D. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
-  },
-  {
-   "board": true,
-   "title": "Ara liderlik: ilk 5",
-   "notes": "[20:00–20:15]\nOn saniye: ilk beş. (→ ile devam.)",
-   "top": 5
-  },
-  {
-   "img": "slaytlar/M5/33a.jpg?v=1",
-   "title": "Su çiçeği ve zona: aynı virüs · 1/4",
-   "step": [
-    1,
-    4
-   ],
-   "notes": "[20:15–20:25]\nVarisella zoster virüsü çocukta su çiçeği yapar, sonra duyu ganglionunda saklanır. Yıllar sonra, yaşlıda ya da bağışıklığı zayıflayınca zona olarak geri gelir."
-  },
-  {
-   "img": "slaytlar/M5/33b.jpg?v=1",
-   "title": "Su çiçeği ve zona: aynı virüs · 2/4",
-   "step": [
-    2,
-    4
-   ],
-   "notes": "[20:25–20:34]\nZona tek taraflıdır ve bir sinirin alanını izler; orta hatta keskin biçimde durur. Tek taraflı deri döküntüsü DUS'ta zonayı sorar."
-  },
-  {
-   "img": "slaytlar/M5/33c.jpg?v=1",
-   "title": "Su çiçeği ve zona: aynı virüs · 3/4",
-   "step": [
-    3,
-    4
-   ],
-   "notes": "[20:34–20:45]\nDöküntüden günler önce o bölgede ağrı başlar; trigeminal dallarda bu diş ağrısı sanılabilir ve yanlış diş tedavisi yapılabilir. Sonra aynı tarafta yanak ve damakta veziküller."
-  },
-  {
-   "img": "slaytlar/M5/33d.jpg?v=1",
-   "title": "Su çiçeği ve zona: aynı virüs · 4/4",
-   "step": [
-    4,
-    4
-   ],
-   "notes": "[20:45–20:55]\nLezyonlar iyileşse de ağrı aylarca sürebilir: postherpetik nevralji. Bağışıklığı zayıf hastada çene kemiğinde nekroz ve diş kaybı bile görülebilir. Antiviral erken başlanmalı."
-  },
-  {
-   "img": "slaytlar/M5/34a.jpg?v=1",
-   "title": "Damağa ve yanağa bak: virüslerin ipuçları · 1/5",
-   "step": [
-    1,
-    5
-   ],
-   "notes": "[20:55–21:04]\nEnfeksiyöz mononükleozun etkeni EBV; öpüşme hastalığı. Genç erişkinde ateş, tonsillit, boyunda zincir gibi lenf nodları; erken bulgu yumuşak damakta peteşiler."
-  },
-  {
-   "img": "slaytlar/M5/34b.jpg?v=1",
-   "title": "Damağa ve yanağa bak: virüslerin ipuçları · 2/5",
-   "step": [
-    2,
-    5
-   ],
-   "notes": "[21:04–21:13]\nKızamıkta döküntüden bir iki gün önce yanak mukozasında kırmızı zeminde küçük beyaz noktalar görülür: Koplik lekeleri. Tanıyı ağızdan siz koyabilirsiniz."
-  },
-  {
-   "img": "slaytlar/M5/34c.jpg?v=1",
-   "title": "Damağa ve yanağa bak: virüslerin ipuçları · 3/5",
-   "step": [
-    3,
-    5
-   ],
-   "notes": "[21:13–21:21]\nKızamıkçık hafif seyirli ama gebelikte bebekte sağırlık, katarakt ve kalp kusuru yapar. Damakta küçük koyu kırmızı papüller: Forchheimer bulgusu."
-  },
-  {
-   "img": "slaytlar/M5/34d.jpg?v=1",
-   "title": "Damağa ve yanağa bak: virüslerin ipuçları · 4/5",
-   "step": [
-    4,
-    5
-   ],
-   "notes": "[21:21–21:33]\nKoksaki virüsleri iki tablo yapar. Herpanjina yalnız ağzın arkasında, yumuşak damak ve tonsil çevresinde küçük ülserler. El-ayak-ağız hastalığında ağzın önünde ülserler ve elde, ayakta veziküller."
-  },
-  {
-   "img": "slaytlar/M5/34e.jpg?v=1",
-   "title": "Damağa ve yanağa bak: virüslerin ipuçları · 5/5",
-   "step": [
-    5,
-    5
-   ],
-   "notes": "[21:33–21:45]\nSitomegalovirüs bağışıklığı zayıf hastada iyileşmeyen ülser yapar, çoğu zaman herpesle birlikte. Mikroskopta damar ve kanal hücrelerinde iri, baykuş gözü gibi içe kapanımlar. Kabakulak ise iki taraflı parotis şişliği."
-  },
-  {
-   "img": "slaytlar/M5/35a.jpg?v=1",
-   "title": "(Zaman kalırsa) HIV: diş eti, lenf nodu ve tümörler · 1/4",
-   "step": [
-    1,
-    4
-   ],
-   "notes": "[21:45–21:55] ZAMAN KALIRSA; yoksa → ile atla.\nHIV'li hastada diş eti kenarında plakla açıklanamayan kırmızı bir bant görülebilir: lineer diş eti eritemi. Kontrolsüz hastada nekrotizan periodontit hızla kemik kaybettirir."
-  },
-  {
-   "img": "slaytlar/M5/35b.jpg?v=1",
-   "title": "(Zaman kalırsa) HIV: diş eti, lenf nodu ve tümörler · 2/4",
-   "step": [
-    2,
-    4
-   ],
-   "notes": "[21:55–22:04] ZAMAN KALIRSA; yoksa → ile atla.\nÜç aydan uzun süren yaygın lenf nodu büyümesi, tükürük bezlerinde lenfoepitelyal kistler ve ağız kuruluğu da HIV'in baş-boyun bulguları."
-  },
-  {
-   "img": "slaytlar/M5/35c.jpg?v=1",
-   "title": "(Zaman kalırsa) HIV: diş eti, lenf nodu ve tümörler · 3/4",
-   "step": [
-    3,
-    4
-   ],
-   "notes": "[22:04–22:14] ZAMAN KALIRSA; yoksa → ile atla.\nKaposi sarkomundan sonra riski en çok artan tümör lenfoma. Ağızda hızla büyüyen kırmızı, ülserli bir kitle olarak görülür; 24 Kasım'ın ikinci dersinde ayrıntısı."
-  },
-  {
-   "img": "slaytlar/M5/35d.jpg?v=1",
-   "title": "(Zaman kalırsa) HIV: diş eti, lenf nodu ve tümörler · 4/4",
-   "step": [
-    4,
-    4
-   ],
-   "notes": "[22:14–22:28] ZAMAN KALIRSA; yoksa → ile atla.\nBir aydan uzun süren herpes ülseri AIDS tanımlayan bir bulgu. Çok sayıda HPV siğili, olağandışı büyük aftlar da görülür; tedaviye yanıt vermeyen ülserde biyopsi alın, altından CMV ya da derin mantar çıkabilir."
-  },
-  {
-   "img": "slaytlar/M5/36a.jpg?v=1",
-   "title": "Isırma, sürtünme ve travmatik ülser · 1/4",
-   "step": [
-    1,
-    4
-   ],
-   "notes": "[22:28–22:34]\nLinea alba yanakta, dişlerin kapanış hizasında uzanan beyaz bir çizgi; sürtünmeye bağlı keratoz, zararsız."
-  },
-  {
-   "img": "slaytlar/M5/36b.jpg?v=1",
-   "title": "Isırma, sürtünme ve travmatik ülser · 2/4",
-   "step": [
-    2,
-    4
-   ],
-   "notes": "[22:34–22:44]\nKronik yanak ve dudak ısırması iki taraflı, pütürlü, yer yer kırmızı alanlı beyaz değişiklik yapar. Mikroskopta kalın, parçalı keratin ve yüzeyde bakteriler."
-  },
-  {
-   "img": "slaytlar/M5/36c.jpg?v=1",
-   "title": "Isırma, sürtünme ve travmatik ülser · 3/4",
-   "step": [
-    3,
-    4
-   ],
-   "notes": "[22:44–22:53]\nTravmatik ülserde neden bulunur ve kaldırılır: keskin diş, protez, ısırma. İki haftada iyileşmezse biyopsi alınır; açılıştaki hastamız da travmatik ülser sanılabilirdi."
-  },
-  {
-   "img": "slaytlar/M5/36d.jpg?v=1",
-   "title": "Isırma, sürtünme ve travmatik ülser · 4/4",
-   "step": [
-    4,
-    4
-   ],
-   "notes": "[22:53–23:04]\nTravmatik ülseratif granülom, stromada eozinofillerle giden derin bir ülser; en sık dilde, kabarık kenarlı ve haftalarca sürer. Klinik olarak kansere benzer; biyopsiden sonra çoğu iyileşir."
-  },
-  {
-   "img": "slaytlar/M5/37a.jpg?v=1",
-   "title": "Yanıklar ve kimyasallar: diş hekiminin elindekiler · 1/4",
-   "step": [
-    1,
-    4
-   ],
-   "notes": "[23:04–23:13]\nDiş ağrısına aspirini dişin yanına koyan hasta: mukozada silinebilen beyaz nekroz, altı kırmızı. Kandida ya da lökoplaki sanılabilir; öykü tanıyı koyar."
-  },
-  {
-   "img": "slaytlar/M5/37b.jpg?v=1",
-   "title": "Yanıklar ve kimyasallar: diş hekiminin elindekiler · 2/4",
-   "step": [
-    2,
-    4
-   ],
-   "notes": "[23:13–23:25]\nDiş hekimliği malzemeleri de yakar: fenol, sodyum hipoklorit, formokrezol, yüzde üçün üstündeki hidrojen peroksit ve beyazlatma bantları. Hipoklorit kökün ucundan taşırsa yumuşak dokuda yaygın nekroz ve şişlik olur."
-  },
-  {
-   "img": "slaytlar/M5/37c.jpg?v=1",
-   "title": "Yanıklar ve kimyasallar: diş hekiminin elindekiler · 3/4",
-   "step": [
-    3,
-    4
-   ],
-   "notes": "[23:25–23:32]\nGümüş nitrat aftte sinir uçlarını yaktığı için ağrıyı hemen keser ama doku hasarını büyütür; kullanılmamalı."
-  },
-  {
-   "img": "slaytlar/M5/37d.jpg?v=1",
-   "title": "Yanıklar ve kimyasallar: diş hekiminin elindekiler · 4/4",
-   "step": [
-    4,
-    4
-   ],
-   "notes": "[23:32–23:45]\nElektrik yanığı çocuklarda en sık ağızda; yüzde 90'ı dört yaşından önce, kablo ısırılınca. Ağız köşesinde ağrısız, kömürleşmiş sarı alan. Dördüncü günden itibaren ölü doku ayrılırken dudak arteri kanayabilir; aileyi uyarın."
-  },
-  {
-   "img": "slaytlar/M5/38a.jpg?v=1",
-   "title": "(Zaman kalırsa) Anestezik nekrozu ve kanser tedavisinin izleri · 1/4",
-   "step": [
-    1,
-    4
-   ],
-   "notes": "[23:45–23:57] ZAMAN KALIRSA; yoksa → ile atla.\nKemiğe sıkı yapışık damak mukozasına hızlı ve bol anestezik verilirse, özellikle adrenalinliyse, birkaç gün sonra sınırlı, derin bir ülser çıkar ve yavaş iyileşir. Geçen haftaki nekrotizan sialometaplaziyi hatırlayın."
-  },
-  {
-   "img": "slaytlar/M5/38b.jpg?v=1",
-   "title": "(Zaman kalırsa) Anestezik nekrozu ve kanser tedavisinin izleri · 2/4",
-   "step": [
-    2,
-    4
-   ],
-   "notes": "[23:57–24:05] ZAMAN KALIRSA; yoksa → ile atla.\nKemoterapi ve ışın tümörle birlikte ağız mukozasını da yaralar: mukozit, kanama, tat kaybı; kandida ve herpes kolay yerleşir."
-  },
-  {
-   "img": "slaytlar/M5/38c.jpg?v=1",
-   "title": "(Zaman kalırsa) Anestezik nekrozu ve kanser tedavisinin izleri · 3/4",
-   "step": [
-    3,
-    4
-   ],
-   "notes": "[24:05–24:15] ZAMAN KALIRSA; yoksa → ile atla.\nIşın tükürük bezlerini kurutur; kuruluk diş boyunlarında hızlı, yaygın çürük yapar. Bu çürüğün nedeni ışının dişe değil, tükürüğe etkisi. Flor ve sık kontrol."
-  },
-  {
-   "img": "slaytlar/M5/38d.jpg?v=1",
-   "title": "(Zaman kalırsa) Anestezik nekrozu ve kanser tedavisinin izleri · 4/4",
-   "step": [
-    4,
-    4
-   ],
-   "notes": "[24:15–24:21] ZAMAN KALIRSA; yoksa → ile atla.\nÇiğneme kaslarında fibroz gelişirse ağız açılmaz; trismus. Egzersiz erken başlanır."
-  },
-  {
-   "img": "slaytlar/M5/39a.jpg?v=1",
-   "title": "Ağızda gri-mavi leke: amalgam dövmesi ve ilaçlar · 1/4",
-   "step": [
-    1,
-    4
-   ],
-   "notes": "[24:21–24:34]\nAğızda dışarıdan gelen en sık pigment amalgam dövmesi: diş eti, alveol mukozası ya da ağız tabanında gri-mavi, düz bir leke; yanında ya da eskiden orada amalgam dolgu var."
-  },
-  {
-   "img": "slaytlar/M5/39b.jpg?v=1",
-   "title": "Ağızda gri-mavi leke: amalgam dövmesi ve ilaçlar · 2/4",
-   "step": [
-    2,
-    4
-   ],
-   "notes": "[24:34–24:44]\nGrafide radyoopak parçacık görünüyorsa tanı için yeter. Görünmüyorsa biyopsi alın; ağızdaki melanom da gri-mavi ya da siyah bir leke olarak başlayabilir."
-  },
-  {
-   "img": "slaytlar/M5/39c.jpg?v=1",
-   "title": "Ağızda gri-mavi leke: amalgam dövmesi ve ilaçlar · 3/4",
-   "step": [
-    3,
-    4
-   ],
-   "notes": "[24:44–24:54]\nİlaçlar da boyar: minosiklin alveol kemiğini boyar, diş eti gri-mavi görünür; klorokin ve hidroksiklorokin damakta gri pigment yapar. DUS ikisini de sorar."
-  },
-  {
-   "img": "slaytlar/M5/39d.jpg?v=1",
-   "title": "Ağızda gri-mavi leke: amalgam dövmesi ve ilaçlar · 4/4",
-   "step": [
-    4,
-    4
-   ],
-   "notes": "[24:54–25:01]\nSigara içenlerde ön alt diş etinde kahverengi melanin pigmenti artar; sigara bırakılınca yavaş yavaş solar."
-  },
-  {
-   "img": "slaytlar/M5/40.jpg?v=1",
-   "title": "Patolog gibi düşün",
-   "q": "W4",
-   "notes": "[25:01–25:56]\nBugünkü dört hastalığın mikroskobu. Eşleştirin. (Sonuç.) Herpes balonlaşma, tüberküloz kazeöz granülom, mukor bölmesiz hifa, aktinomikoz ışınsal koloni.\n\nCANLI (W4, Eşleştirme): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. T: 60 sn (perdede T düğmesi bu soruda 60 sn sayar)."
-  },
-  {
-   "img": "slaytlar/M5/41a.jpg?v=1",
-   "title": "Açılış vakası: hastanın söylemediği · 1/3",
-   "step": [
-    1,
-    3
-   ],
-   "notes": "[25:56–26:03]\nDersin başındaki hastaya döndük. Sorunca anlattı: iki aydır öksürüyor, geceleri terliyor ve beş kilo vermiş."
-  },
-  {
-   "img": "slaytlar/M5/41b.jpg?v=1",
-   "title": "Açılış vakası: hastanın söylemediği · 2/3",
-   "step": [
-    2,
-    3
-   ],
-   "notes": "[26:03–26:10]\nÜlserin kenarından insizyonel biyopsi alındı. Rapor: kazeöz nekrozlu granülomlar ve Langhans dev hücreleri; displazi ve karsinom yok."
-  },
-  {
-   "img": "slaytlar/M5/41c.jpg?v=1",
-   "title": "Açılış vakası: hastanın söylemediği · 3/3",
-   "step": [
-    3,
-    3
-   ],
-   "notes": "[26:10–26:16]\nZiehl-Neelsen boyasında tek tük kırmızı basil görüldü."
-  },
-  {
-   "img": "slaytlar/M5/42.jpg?v=1",
+   "img": "slaytlar/M5/31.jpg?v=2",
    "title": "Vakaya dönüş: şimdi ne diyorsun?",
    "q": "W5",
-   "notes": "[26:16–26:51]\nAynı soru, aynı şıklar. Ders başındaki tahminle şimdiki dağılımı karşılaştırıyorum.\n\nCANLI (W5, Anket): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: B. T: 45 sn (perdede T düğmesi bu soruda 45 sn sayar)."
+   "notes": "[17:51–18:26]\nAynı soru, aynı şıklar. Ders başındaki tahmininizle şimdiki dağılımı karşılaştırıyorum.\n\nCANLI (W5, Anket): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: B. T: 45 sn (perdede T düğmesi bu soruda 45 sn sayar)."
   },
   {
-   "img": "slaytlar/M5/43a.jpg?v=1",
+   "img": "slaytlar/M5/32a.jpg?v=2",
    "title": "Tanı: tüberküloz · 1/4",
    "step": [
     1,
     4
    ],
-   "notes": "[26:51–26:59]\nKanıtları sırayla koyalım. Dilde kronik, ağrılı ülser ve lenf nodu: ilk akla gelen karsinomdu ve biyopsi bunun için alındı."
+   "notes": "[18:26–18:34]\nKanıtları sırayla koyalım. Dilde kronik, ağrılı ülser ve lenf nodu: ilk akla gelen karsinomdu ve biyopsi bunun için alındı."
   },
   {
-   "img": "slaytlar/M5/43b.jpg?v=1",
+   "img": "slaytlar/M5/32b.jpg?v=2",
    "title": "Tanı: tüberküloz · 2/4",
    "step": [
     2,
     4
    ],
-   "notes": "[26:59–27:05]\nÖykü akciğeri gösteriyor: öksürük, gece terlemesi, kilo kaybı. Ağız lezyonu akciğerdeki hastalıktan ikincil."
+   "notes": "[18:34–18:40]\nÖykü akciğeri gösteriyor: öksürük, gece terlemesi, kilo kaybı. Ağız lezyonu akciğerdeki hastalıktan ikincil."
   },
   {
-   "img": "slaytlar/M5/43c.jpg?v=1",
+   "img": "slaytlar/M5/32c.jpg?v=2",
    "title": "Tanı: tüberküloz · 3/4",
    "step": [
     3,
     4
    ],
-   "notes": "[27:05–27:11]\nBiyopsi kazeöz granülom gösterdi, Ziehl-Neelsen basili yakaladı."
+   "notes": "[18:40–18:46]\nBiyopsi kazeöz granülom gösterdi, Ziehl-Neelsen basili yakaladı."
   },
   {
-   "img": "slaytlar/M5/43d.jpg?v=1",
+   "img": "slaytlar/M5/32d.jpg?v=2",
    "title": "Tanı: tüberküloz · 4/4",
    "step": [
     4,
     4
    ],
-   "notes": "[27:11–27:23]\nHasta göğüs hastalıklarına yönlendirilir: akciğer grafisi, balgam incelemesi ve kültür. Aktif hastalık bulaşıcıdır; tedavi bitene kadar ertelenebilecek diş işlemleri ertelenir, zorunlu işlemde maske. Ağızdaki ülser ilaçlarla iyileşir."
+   "notes": "[18:46–18:58]\nHasta göğüs hastalıklarına yönlendirilir: akciğer grafisi, balgam incelemesi ve kültür. Aktif hastalık bulaşıcıdır; tedavi bitene kadar ertelenebilecek diş işlemleri ertelenir, zorunlu işlemde maske. Ağızdaki ülser ilaçlarla iyileşir."
   },
   {
-   "img": "slaytlar/M5/44.jpg?v=1",
+   "img": "slaytlar/M5/33.jpg?v=2",
+   "title": "8 maddede bugünkü ders",
+   "notes": "[18:58–19:38]\nToparlayalım: sekiz madde, her birinin akılda kalacak cümlesi. Fotoğrafını çekmek isteyen çeksin; PowerPoint'te de var. Şimdi karar sizin: devam mı, tamam mı?"
+  },
+  {
+   "img": "slaytlar/M5/34a.jpg?v=2",
+   "title": "Ana fikre dönüş · 1/2",
+   "step": [
+    1,
+    2
+   ],
+   "notes": "[19:38–19:53]\nSekiz maddeyi bitirdik; ana fikre dönüyoruz: ağızdaki enfeksiyon ve yaralanmaların çoğu yerinden ve öyküsünden tanınır; iki haftada iyileşmeyen lezyonu biyopsi kanserden ve granülomdan ayırır."
+  },
+  {
+   "img": "slaytlar/M5/34b.jpg?v=2",
+   "title": "Ana fikre dönüş · 2/2",
+   "step": [
+    2,
+    2
+   ],
+   "notes": "[19:53–20:05]\nÖnce yer ve öykü: hasta kim, ne kullanıyor, nerede çıkmış? İyileşmeyen lezyonda biyopsi; enfeksiyon düşünüyorsan bir parça taze kültüre."
+  },
+  {
+   "img": "slaytlar/M5/35.jpg?v=2",
+   "title": "Tamam mı, devam mı?",
+   "q": "K1",
+   "notes": "[20:05–20:45]\nAna maddeler bitti. Sonucu gösteriyorum. TAMAM çıkarsa kumandada Slaytlar menüsünden 'Çıkış bileti'ne atla (sonra liderlik ve kaynaklar). DEVAM çıkarsa → ile ayrıntılı bölüme geç; bu bölüm sekiz maddeyi derinleştirir.\n\nCANLI (K1, Anket): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
+  },
+  {
+   "img": "slaytlar/M5/36a.jpg?v=2",
+   "title": "Dersin planı: dört grup · 1/5",
+   "step": [
+    1,
+    5
+   ],
+   "notes": "[20:45–20:54]\nBirinci grup bakteriler: deri ve boğaz enfeksiyonlarından tüberküloz ve sifilize."
+  },
+  {
+   "img": "slaytlar/M5/36b.jpg?v=2",
+   "title": "Dersin planı: dört grup · 2/5",
+   "step": [
+    2,
+    5
+   ],
+   "notes": "[20:54–21:02]\nİkinci grup mantarlar ve iki parazit."
+  },
+  {
+   "img": "slaytlar/M5/36c.jpg?v=2",
+   "title": "Dersin planı: dört grup · 3/5",
+   "step": [
+    3,
+    5
+   ],
+   "notes": "[21:02–21:10]\nÜçüncü grup virüsler; herpes ailesi ve HIV."
+  },
+  {
+   "img": "slaytlar/M5/36d.jpg?v=2",
+   "title": "Dersin planı: dört grup · 4/5",
+   "step": [
+    4,
+    5
+   ],
+   "notes": "[21:10–21:18]\nDördüncü grup yaralanmalar: ısırmadan kimyasal yanığa, ışından amalgama."
+  },
+  {
+   "img": "slaytlar/M5/36e.jpg?v=2",
+   "title": "Dersin planı: dört grup · 5/5",
+   "step": [
+    5,
+    5
+   ],
+   "notes": "[21:18–21:26]\nHer hastalıkta üç soru soracağız: ağızda nerede, kimde, mikroskopta ne var."
+  },
+  {
+   "img": "slaytlar/M5/37a.jpg?v=2",
+   "title": "Deri ve boğaz enfeksiyonları · 1/4",
+   "step": [
+    1,
+    4
+   ],
+   "notes": "[21:26–21:35]\nİmpetigo çocukta ağız ve burun çevresinde bal renkli, kabuklu, sızıntılı lezyonlar yapar; etken Staphylococcus aureus ve A grubu streptokok. Uçukla karışır."
+  },
+  {
+   "img": "slaytlar/M5/37b.jpg?v=2",
+   "title": "Deri ve boğaz enfeksiyonları · 2/4",
+   "step": [
+    2,
+    4
+   ],
+   "notes": "[21:35–21:42]\nErizipel streptokokun yaptığı yüzeysel bir deri enfeksiyonu: sınırları belirgin, sıcak, kırmızı, ağrılı şişlik. Diş kaynaklı selülitle karışır."
+  },
+  {
+   "img": "slaytlar/M5/37c.jpg?v=2",
+   "title": "Deri ve boğaz enfeksiyonları · 3/4",
+   "step": [
+    3,
+    4
+   ],
+   "notes": "[21:42–21:53]\nKızıl A grubu beta hemolitik streptokokun toksiniyle olur: boğaz enfeksiyonu, kıvrımlarda yoğun döküntü. Dil önce beyaz kaplı, sonra papillaları kızarıp şişer: çilek dil. DUS sorar."
+  },
+  {
+   "img": "slaytlar/M5/37d.jpg?v=2",
+   "title": "Deri ve boğaz enfeksiyonları · 4/4",
+   "step": [
+    4,
+    4
+   ],
+   "notes": "[21:53–22:02]\nDifteride tonsil ve farenkste gri-beyaz, zor kalkan bir zar oluşur; kaldırınca kanar. Toksin kalp kasını ve sinirleri etkileyebilir. Aşıyla nadirleşti."
+  },
+  {
+   "img": "slaytlar/M5/38a.jpg?v=2",
+   "title": "(Zaman kalırsa) Noma ve kedi tırmığı hastalığı · 1/4",
+   "step": [
+    1,
+    4
+   ],
+   "notes": "[22:02–22:11] ZAMAN KALIRSA; yoksa → ile atla.\nNoma, yetersiz beslenen ve bağışıklığı zayıf çocukta ağız florasının yaptığı, hızla yüze yayılan bir nekroz. Çoğu nekrotizan ülseratif gingivitle başlar."
+  },
+  {
+   "img": "slaytlar/M5/38b.jpg?v=2",
+   "title": "(Zaman kalırsa) Noma ve kedi tırmığı hastalığı · 2/4",
+   "step": [
+    2,
+    4
+   ],
+   "notes": "[22:11–22:21] ZAMAN KALIRSA; yoksa → ile atla.\nTedavi beslenmenin ve genel durumun düzeltilmesi, penisilin ve ölü dokunun temizlenmesi. Neville'in örnek sorusu: noma çoğu zaman hangi enfeksiyonun ilerlemesidir? Nekrotizan ülseratif gingivit."
+  },
+  {
+   "img": "slaytlar/M5/38c.jpg?v=2",
+   "title": "(Zaman kalırsa) Noma ve kedi tırmığı hastalığı · 3/4",
+   "step": [
+    3,
+    4
+   ],
+   "notes": "[22:21–22:33] ZAMAN KALIRSA; yoksa → ile atla.\nKedi tırmığı hastalığında tırmık yerinde papül, birkaç hafta sonra bölgesel lenf nodu büyür. Yüz tırmalanmışsa submandibuler nod büyür ve ayırıcı tanıya pek çok hastalık girer. Etken Bartonella."
+  },
+  {
+   "img": "slaytlar/M5/38d.jpg?v=2",
+   "title": "(Zaman kalırsa) Noma ve kedi tırmığı hastalığı · 4/4",
+   "step": [
+    4,
+    4
+   ],
+   "notes": "[22:33–22:40] ZAMAN KALIRSA; yoksa → ile atla.\nLenf nodu biyopsisinde ortası apseli, çevresi epiteloid histiyositli granülom; Warthin-Starry gibi gümüş boyaları bakteriyi gösterir."
+  },
+  {
+   "img": "slaytlar/M5/39a.jpg?v=2",
+   "title": "Patoloğun notu: granülom görürsen · 1/4",
+   "step": [
+    1,
+    4
+   ],
+   "notes": "[22:40–22:50]\nİki haftada iyileşmeyen ülser ya da açıklanamayan kitlede biyopsi alırız. Kanser çıkmazsa patolog granülom arar; granülom bir tanı değil, bir tepki biçimi."
+  },
+  {
+   "img": "slaytlar/M5/39b.jpg?v=2",
+   "title": "Patoloğun notu: granülom görürsen · 2/4",
+   "step": [
+    2,
+    4
+   ],
+   "notes": "[22:50–22:58]\nGranülomun nedenleri: tüberküloz, derin mantar, üçüncül sifiliz, kedi tırmığı, sarkoidoz, yabancı cisim ve Crohn hastalığı. Hepsi mikroskopta birbirine benzer."
+  },
+  {
+   "img": "slaytlar/M5/39c.jpg?v=2",
+   "title": "Patoloğun notu: granülom görürsen · 3/4",
+   "step": [
+    3,
+    4
+   ],
+   "notes": "[22:58–23:09]\nPatolog özel boyalar ister: basil için Ziehl-Neelsen, mantar için PAS ve gümüş boyası. Ama türü ve ilaç duyarlılığını kültür söyler; kültür ancak taze dokudan yapılır."
+  },
+  {
+   "img": "slaytlar/M5/39d.jpg?v=2",
+   "title": "Patoloğun notu: granülom görürsen · 4/4",
+   "step": [
+    4,
+    4
+   ],
+   "notes": "[23:09–23:22]\nAkılda kalsın: enfeksiyon düşünüyorsanız biyopsiyi ikiye bölün. Bir parça taze, serum fizyolojikle ıslatılmış gazlı bezde mikrobiyolojiye; kalanı formalinde patolojiye. İstek formuna öyküyü yazın: öksürük, ateş, kilo kaybı, bağışıklık durumu."
+  },
+  {
+   "img": "slaytlar/M5/40a.jpg?v=2",
+   "title": "Kandidiyazisin biçimleri · 1/5",
+   "step": [
+    1,
+    5
+   ],
+   "notes": "[23:22–23:32]\nPsödomembranöz kandidiyazis en bilinen biçim: süt kesiği gibi, silinen beyaz plaklar; altı kırmızı ama kanamaz. Kanıyorsa altta başka bir hastalık vardır. Yenidoğanda pamukçuk."
+  },
+  {
+   "img": "slaytlar/M5/40b.jpg?v=2",
+   "title": "Kandidiyazisin biçimleri · 2/5",
+   "step": [
+    2,
+    5
+   ],
+   "notes": "[23:32–23:45]\nEritematöz kandidiyazis beyazdan daha sık ama gözden kaçar: geniş spektrumlu antibiyotikten sonra yanan, kırmızı, papillaları silinmiş dil. Dil sırtının ortasındaki eşkenar dörtgen kırmızı alan, orta romboid glossit, de kandida."
+  },
+  {
+   "img": "slaytlar/M5/40c.jpg?v=2",
+   "title": "Kandidiyazisin biçimleri · 3/5",
+   "step": [
+    3,
+    5
+   ],
+   "notes": "[23:45–23:52]\nProtez altında kırmızılık, yani protez stomatiti, ve ağız köşesindeki çatlak, angular keilit. Protez gece çıkarılır ve temizlenir."
+  },
+  {
+   "img": "slaytlar/M5/40d.jpg?v=2",
+   "title": "Kandidiyazisin biçimleri · 4/5",
+   "step": [
+    4,
+    5
+   ],
+   "notes": "[23:52–24:02]\nKronik hiperplastik kandidiyazis silinmez ve lökoplakiden ayırt edilemez; genellikle yanağın önünde, ağız köşesinin hemen arkasında. Antifungalden sonra tamamen geçerse tanı doğrulanır; kalırsa biyopsi."
+  },
+  {
+   "img": "slaytlar/M5/40e.jpg?v=2",
+   "title": "Kandidiyazisin biçimleri · 5/5",
+   "step": [
+    5,
+    5
+   ],
+   "notes": "[24:02–24:10]\nBiyopside hifalar yüzeydeki parakeratin içine gömülüdür; altında nötrofil kümeleri olabilir. PAS'ta pembe-mor, GMS gümüş boyasında siyah görünürler."
+  },
+  {
+   "img": "slaytlar/M5/41a.jpg?v=2",
+   "title": "Mukormikoz, aspergilloz ve derin mantarlar · 1/4",
+   "step": [
+    1,
+    4
+   ],
+   "notes": "[24:10–24:20]\nTekrar edelim: mukormikozda hifalar geniş, bölmesiz ve dik açıyla dallanır; damarı tıkar, doku ölür. Bilgisayarlı tomografide sinüs dolu ve kemik duvarlar silik; kanserle karışabilir."
+  },
+  {
+   "img": "slaytlar/M5/41b.jpg?v=2",
+   "title": "Mukormikoz, aspergilloz ve derin mantarlar · 2/4",
+   "step": [
+    2,
+    4
+   ],
+   "notes": "[24:20–24:28]\nAspergilloz kandidadan sonra en sık fırsatçı mantar enfeksiyonu. Hifalar ince, bölmeli ve dar açıyla dallanır; o da damara girebilir."
+  },
+  {
+   "img": "slaytlar/M5/41c.jpg?v=2",
+   "title": "Mukormikoz, aspergilloz ve derin mantarlar · 3/4",
+   "step": [
+    3,
+    4
+   ],
+   "notes": "[24:28–24:44]\nSağlıklı kişide aspergillus sinüste mantar topu ya da alerjik sinüzit yapar. Üst arka bölgede kanal tedavisi ya da çekimden sonra sinüs enfeksiyonu şeklinde de karşınıza çıkabilir. Bağışıklığı zayıf hastada diş etinde ağrılı, mor şişlik ve nekroz."
+  },
+  {
+   "img": "slaytlar/M5/41d.jpg?v=2",
+   "title": "Mukormikoz, aspergilloz ve derin mantarlar · 4/4",
+   "step": [
+    4,
+    4
+   ],
+   "notes": "[24:44–24:55]\nHistoplazmoz akciğerden yayılan endemik bir mantar; AIDS'te en sık görülen derin mantar enfeksiyonu. Ağızda sert, kabarık kenarlı, kronik bir ülser yapar: yine kanser taklitçisi."
+  },
+  {
+   "img": "slaytlar/M5/42a.jpg?v=2",
+   "title": "(Zaman kalırsa) Parazitler: leishmaniasis ve toksoplazmoz · 1/3",
+   "step": [
+    1,
+    3
+   ],
+   "notes": "[24:55–25:04] ZAMAN KALIRSA; yoksa → ile atla.\nLeishmaniasis tatarcık sineğinin ısırığıyla bulaşan bir protozoon hastalığı; ülkemizde doğu ve güneydoğuda sık. Deride kabuklu, ortası ülserli yara; dudak tutulabilir."
+  },
+  {
+   "img": "slaytlar/M5/42b.jpg?v=2",
+   "title": "(Zaman kalırsa) Parazitler: leishmaniasis ve toksoplazmoz · 2/3",
+   "step": [
+    2,
+    3
+   ],
+   "notes": "[25:04–25:10] ZAMAN KALIRSA; yoksa → ile atla.\nBiyopside makrofajların içinde küçük, noktalı parazitler görülür: Leishman-Donovan cisimcikleri. Giemsa boyası belirginleştirir."
+  },
+  {
+   "img": "slaytlar/M5/42c.jpg?v=2",
+   "title": "(Zaman kalırsa) Parazitler: leishmaniasis ve toksoplazmoz · 3/3",
+   "step": [
+    3,
+    3
+   ],
+   "notes": "[25:10–25:21] ZAMAN KALIRSA; yoksa → ile atla.\nToksoplazmozun ana konağı kedi; çiğ et yemek de bulaştırır. Sağlıklı erişkinde çoğu zaman boyunda lenf nodu büyümesi; gebelikte bebeğe geçerse körlük ve zekâ geriliği yapabilir."
+  },
+  {
+   "img": "slaytlar/M5/43.jpg?v=2",
+   "title": "DUS Molası 1/2",
+   "q": "W2",
+   "notes": "[25:21–25:51]\nNeville'in kitap sonundaki örnek sınav sorularından. 30 saniye. (Sonuç.) Doğuştan sifiliz.\n\nCANLI (W2, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: C. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
+  },
+  {
+   "img": "slaytlar/M5/44.jpg?v=2",
+   "title": "DUS Molası 2/2",
+   "q": "W3",
+   "notes": "[25:51–26:21]\n(Sonuç.) Kontrolsüz diyabet. Ketoasidoz demiri serbest bırakır; mantar demirle beslenir.\n\nCANLI (W3, Çoktan seçmeli): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. Doğru: D. T: 30 sn (perdede T düğmesi bu soruda 30 sn sayar)."
+  },
+  {
+   "board": true,
+   "title": "Ara liderlik: ilk 5",
+   "notes": "[26:21–26:36]\nOn saniye: ilk beş. (→ ile devam.)",
+   "top": 5
+  },
+  {
+   "img": "slaytlar/M5/46a.jpg?v=2",
+   "title": "Su çiçeği ve zona: aynı virüs · 1/4",
+   "step": [
+    1,
+    4
+   ],
+   "notes": "[26:36–26:46]\nVarisella zoster virüsü çocukta su çiçeği yapar, sonra duyu ganglionunda saklanır. Yıllar sonra, yaşlıda ya da bağışıklığı zayıflayınca zona olarak geri gelir."
+  },
+  {
+   "img": "slaytlar/M5/46b.jpg?v=2",
+   "title": "Su çiçeği ve zona: aynı virüs · 2/4",
+   "step": [
+    2,
+    4
+   ],
+   "notes": "[26:46–26:55]\nZona tek taraflıdır ve bir sinirin alanını izler; orta hatta keskin biçimde durur. Tek taraflı deri döküntüsü DUS'ta zonayı sorar."
+  },
+  {
+   "img": "slaytlar/M5/46c.jpg?v=2",
+   "title": "Su çiçeği ve zona: aynı virüs · 3/4",
+   "step": [
+    3,
+    4
+   ],
+   "notes": "[26:55–27:06]\nDöküntüden günler önce o bölgede ağrı başlar; trigeminal dallarda bu diş ağrısı sanılabilir ve yanlış diş tedavisi yapılabilir. Sonra aynı tarafta yanak ve damakta veziküller."
+  },
+  {
+   "img": "slaytlar/M5/46d.jpg?v=2",
+   "title": "Su çiçeği ve zona: aynı virüs · 4/4",
+   "step": [
+    4,
+    4
+   ],
+   "notes": "[27:06–27:16]\nLezyonlar iyileşse de ağrı aylarca sürebilir: postherpetik nevralji. Bağışıklığı zayıf hastada çene kemiğinde nekroz ve diş kaybı bile görülebilir. Antiviral erken başlanmalı."
+  },
+  {
+   "img": "slaytlar/M5/47a.jpg?v=2",
+   "title": "Damağa ve yanağa bak: virüslerin ipuçları · 1/5",
+   "step": [
+    1,
+    5
+   ],
+   "notes": "[27:16–27:25]\nEnfeksiyöz mononükleozun etkeni EBV; öpüşme hastalığı. Genç erişkinde ateş, tonsillit, boyunda zincir gibi lenf nodları; erken bulgu yumuşak damakta peteşiler."
+  },
+  {
+   "img": "slaytlar/M5/47b.jpg?v=2",
+   "title": "Damağa ve yanağa bak: virüslerin ipuçları · 2/5",
+   "step": [
+    2,
+    5
+   ],
+   "notes": "[27:25–27:34]\nKızamıkta döküntüden bir iki gün önce yanak mukozasında kırmızı zeminde küçük beyaz noktalar görülür: Koplik lekeleri. Tanıyı ağızdan siz koyabilirsiniz."
+  },
+  {
+   "img": "slaytlar/M5/47c.jpg?v=2",
+   "title": "Damağa ve yanağa bak: virüslerin ipuçları · 3/5",
+   "step": [
+    3,
+    5
+   ],
+   "notes": "[27:34–27:42]\nKızamıkçık hafif seyirli ama gebelikte bebekte sağırlık, katarakt ve kalp kusuru yapar. Damakta küçük koyu kırmızı papüller: Forchheimer bulgusu."
+  },
+  {
+   "img": "slaytlar/M5/47d.jpg?v=2",
+   "title": "Damağa ve yanağa bak: virüslerin ipuçları · 4/5",
+   "step": [
+    4,
+    5
+   ],
+   "notes": "[27:42–27:54]\nKoksaki virüsleri iki tablo yapar. Herpanjina yalnız ağzın arkasında, yumuşak damak ve tonsil çevresinde küçük ülserler. El-ayak-ağız hastalığında ağzın önünde ülserler ve elde, ayakta veziküller."
+  },
+  {
+   "img": "slaytlar/M5/47e.jpg?v=2",
+   "title": "Damağa ve yanağa bak: virüslerin ipuçları · 5/5",
+   "step": [
+    5,
+    5
+   ],
+   "notes": "[27:54–28:06]\nSitomegalovirüs bağışıklığı zayıf hastada iyileşmeyen ülser yapar, çoğu zaman herpesle birlikte. Mikroskopta damar ve kanal hücrelerinde iri, baykuş gözü gibi içe kapanımlar. Kabakulak ise iki taraflı parotis şişliği."
+  },
+  {
+   "img": "slaytlar/M5/48a.jpg?v=2",
+   "title": "(Zaman kalırsa) HIV: diş eti, lenf nodu ve tümörler · 1/4",
+   "step": [
+    1,
+    4
+   ],
+   "notes": "[28:06–28:16] ZAMAN KALIRSA; yoksa → ile atla.\nHIV'li hastada diş eti kenarında plakla açıklanamayan kırmızı bir bant görülebilir: lineer diş eti eritemi. Kontrolsüz hastada nekrotizan periodontit hızla kemik kaybettirir."
+  },
+  {
+   "img": "slaytlar/M5/48b.jpg?v=2",
+   "title": "(Zaman kalırsa) HIV: diş eti, lenf nodu ve tümörler · 2/4",
+   "step": [
+    2,
+    4
+   ],
+   "notes": "[28:16–28:25] ZAMAN KALIRSA; yoksa → ile atla.\nÜç aydan uzun süren yaygın lenf nodu büyümesi, tükürük bezlerinde lenfoepitelyal kistler ve ağız kuruluğu da HIV'in baş-boyun bulguları."
+  },
+  {
+   "img": "slaytlar/M5/48c.jpg?v=2",
+   "title": "(Zaman kalırsa) HIV: diş eti, lenf nodu ve tümörler · 3/4",
+   "step": [
+    3,
+    4
+   ],
+   "notes": "[28:25–28:34] ZAMAN KALIRSA; yoksa → ile atla.\nKaposi sarkomundan sonra riski en çok artan tümör lenfoma. Ağızda hızla büyüyen kırmızı, ülserli bir kitle olarak görülür; ayrıntısı ikinci derste."
+  },
+  {
+   "img": "slaytlar/M5/48d.jpg?v=2",
+   "title": "(Zaman kalırsa) HIV: diş eti, lenf nodu ve tümörler · 4/4",
+   "step": [
+    4,
+    4
+   ],
+   "notes": "[28:34–28:48] ZAMAN KALIRSA; yoksa → ile atla.\nBir aydan uzun süren herpes ülseri AIDS tanımlayan bir bulgu. Çok sayıda HPV siğili, olağandışı büyük aftlar da görülür; tedaviye yanıt vermeyen ülserde biyopsi alın, altından CMV ya da derin mantar çıkabilir."
+  },
+  {
+   "img": "slaytlar/M5/49a.jpg?v=2",
+   "title": "Isırma, sürtünme ve travmatik ülser · 1/4",
+   "step": [
+    1,
+    4
+   ],
+   "notes": "[28:48–28:54]\nLinea alba yanakta, dişlerin kapanış hizasında uzanan beyaz bir çizgi; sürtünmeye bağlı keratoz, zararsız."
+  },
+  {
+   "img": "slaytlar/M5/49b.jpg?v=2",
+   "title": "Isırma, sürtünme ve travmatik ülser · 2/4",
+   "step": [
+    2,
+    4
+   ],
+   "notes": "[28:54–29:04]\nKronik yanak ve dudak ısırması iki taraflı, pütürlü, yer yer kırmızı alanlı beyaz değişiklik yapar. Mikroskopta kalın, parçalı keratin ve yüzeyde bakteriler."
+  },
+  {
+   "img": "slaytlar/M5/49c.jpg?v=2",
+   "title": "Isırma, sürtünme ve travmatik ülser · 3/4",
+   "step": [
+    3,
+    4
+   ],
+   "notes": "[29:04–29:13]\nTravmatik ülserde neden bulunur ve kaldırılır: keskin diş, protez, ısırma. İki haftada iyileşmezse biyopsi alınır; açılıştaki hastamız da travmatik ülser sanılabilirdi."
+  },
+  {
+   "img": "slaytlar/M5/49d.jpg?v=2",
+   "title": "Isırma, sürtünme ve travmatik ülser · 4/4",
+   "step": [
+    4,
+    4
+   ],
+   "notes": "[29:13–29:24]\nTravmatik ülseratif granülom, stromada eozinofillerle giden derin bir ülser; en sık dilde, kabarık kenarlı ve haftalarca sürer. Klinik olarak kansere benzer; biyopsiden sonra çoğu iyileşir."
+  },
+  {
+   "img": "slaytlar/M5/50a.jpg?v=2",
+   "title": "Yanıklar ve kimyasallar: diş hekiminin elindekiler · 1/4",
+   "step": [
+    1,
+    4
+   ],
+   "notes": "[29:24–29:33]\nDiş ağrısına aspirini dişin yanına koyan hasta: mukozada silinebilen beyaz nekroz, altı kırmızı. Kandida ya da lökoplaki sanılabilir; öykü tanıyı koyar."
+  },
+  {
+   "img": "slaytlar/M5/50b.jpg?v=2",
+   "title": "Yanıklar ve kimyasallar: diş hekiminin elindekiler · 2/4",
+   "step": [
+    2,
+    4
+   ],
+   "notes": "[29:33–29:45]\nDiş hekimliği malzemeleri de yakar: fenol, sodyum hipoklorit, formokrezol, yüzde üçün üstündeki hidrojen peroksit ve beyazlatma bantları. Hipoklorit kökün ucundan taşırsa yumuşak dokuda yaygın nekroz ve şişlik olur."
+  },
+  {
+   "img": "slaytlar/M5/50c.jpg?v=2",
+   "title": "Yanıklar ve kimyasallar: diş hekiminin elindekiler · 3/4",
+   "step": [
+    3,
+    4
+   ],
+   "notes": "[29:45–29:52]\nGümüş nitrat aftte sinir uçlarını yaktığı için ağrıyı hemen keser ama doku hasarını büyütür; kullanılmamalı."
+  },
+  {
+   "img": "slaytlar/M5/50d.jpg?v=2",
+   "title": "Yanıklar ve kimyasallar: diş hekiminin elindekiler · 4/4",
+   "step": [
+    4,
+    4
+   ],
+   "notes": "[29:52–30:05]\nElektrik yanığı çocuklarda en sık ağızda; yüzde 90'ı dört yaşından önce, kablo ısırılınca. Ağız köşesinde ağrısız, kömürleşmiş sarı alan. Dördüncü günden itibaren ölü doku ayrılırken dudak arteri kanayabilir; aileyi uyarın."
+  },
+  {
+   "img": "slaytlar/M5/51a.jpg?v=2",
+   "title": "(Zaman kalırsa) Anestezik nekrozu ve kanser tedavisinin izleri · 1/4",
+   "step": [
+    1,
+    4
+   ],
+   "notes": "[30:05–30:18] ZAMAN KALIRSA; yoksa → ile atla.\nKemiğe sıkı yapışık damak mukozasına hızlı ve bol anestezik verilirse, özellikle adrenalinliyse, birkaç gün sonra sınırlı, derin bir ülser çıkar ve yavaş iyileşir. Tükürük bezi dersindeki nekrotizan sialometaplaziyi hatırlayın."
+  },
+  {
+   "img": "slaytlar/M5/51b.jpg?v=2",
+   "title": "(Zaman kalırsa) Anestezik nekrozu ve kanser tedavisinin izleri · 2/4",
+   "step": [
+    2,
+    4
+   ],
+   "notes": "[30:18–30:26] ZAMAN KALIRSA; yoksa → ile atla.\nKemoterapi ve ışın tümörle birlikte ağız mukozasını da yaralar: mukozit, kanama, tat kaybı; kandida ve herpes kolay yerleşir."
+  },
+  {
+   "img": "slaytlar/M5/51c.jpg?v=2",
+   "title": "(Zaman kalırsa) Anestezik nekrozu ve kanser tedavisinin izleri · 3/4",
+   "step": [
+    3,
+    4
+   ],
+   "notes": "[30:26–30:36] ZAMAN KALIRSA; yoksa → ile atla.\nIşın tükürük bezlerini kurutur; kuruluk diş boyunlarında hızlı, yaygın çürük yapar. Bu çürüğün nedeni ışının dişe değil, tükürüğe etkisi. Flor ve sık kontrol."
+  },
+  {
+   "img": "slaytlar/M5/51d.jpg?v=2",
+   "title": "(Zaman kalırsa) Anestezik nekrozu ve kanser tedavisinin izleri · 4/4",
+   "step": [
+    4,
+    4
+   ],
+   "notes": "[30:36–30:42] ZAMAN KALIRSA; yoksa → ile atla.\nÇiğneme kaslarında fibroz gelişirse ağız açılmaz; trismus. Egzersiz erken başlanır."
+  },
+  {
+   "img": "slaytlar/M5/52a.jpg?v=2",
+   "title": "Ağızda gri-mavi leke: amalgam dövmesi ve ilaçlar · 1/4",
+   "step": [
+    1,
+    4
+   ],
+   "notes": "[30:42–30:55]\nAğızda dışarıdan gelen en sık pigment amalgam dövmesi: diş eti, alveol mukozası ya da ağız tabanında gri-mavi, düz bir leke; yanında ya da eskiden orada amalgam dolgu var."
+  },
+  {
+   "img": "slaytlar/M5/52b.jpg?v=2",
+   "title": "Ağızda gri-mavi leke: amalgam dövmesi ve ilaçlar · 2/4",
+   "step": [
+    2,
+    4
+   ],
+   "notes": "[30:55–31:05]\nGrafide radyoopak parçacık görünüyorsa tanı için yeter. Görünmüyorsa biyopsi alın; ağızdaki melanom da gri-mavi ya da siyah bir leke olarak başlayabilir."
+  },
+  {
+   "img": "slaytlar/M5/52c.jpg?v=2",
+   "title": "Ağızda gri-mavi leke: amalgam dövmesi ve ilaçlar · 3/4",
+   "step": [
+    3,
+    4
+   ],
+   "notes": "[31:05–31:15]\nİlaçlar da boyar: minosiklin alveol kemiğini boyar, diş eti gri-mavi görünür; klorokin ve hidroksiklorokin damakta gri pigment yapar. DUS ikisini de sorar."
+  },
+  {
+   "img": "slaytlar/M5/52d.jpg?v=2",
+   "title": "Ağızda gri-mavi leke: amalgam dövmesi ve ilaçlar · 4/4",
+   "step": [
+    4,
+    4
+   ],
+   "notes": "[31:15–31:22]\nSigara içenlerde ön alt diş etinde kahverengi melanin pigmenti artar; sigara bırakılınca yavaş yavaş solar."
+  },
+  {
+   "img": "slaytlar/M5/53.jpg?v=2",
+   "title": "Patolog gibi düşün",
+   "q": "W4",
+   "notes": "[31:22–32:17]\nBugünkü dört hastalığın mikroskobu. Eşleştirin. (Sonuç.) Herpes balonlaşma, tüberküloz kazeöz granülom, mukor bölmesiz hifa, aktinomikoz ışınsal koloni.\n\nCANLI (W4, Eşleştirme): Bu slayta gelince soru telefonlarda kendiliğinden açılır. → oylamayı kapatıp sonuçları gösterir, → doğru cevabı ve açıklamayı açar, → sonraki slayt. T: 60 sn (perdede T düğmesi bu soruda 60 sn sayar)."
+  },
+  {
+   "img": "slaytlar/M5/54.jpg?v=2",
    "title": "Çıkış bileti",
    "q": "W6",
-   "notes": "[27:23–27:53]\nKelime bulutu. Hangi konu kafanızı karıştırdı? İkinci dersin başında en büyük kelimeye bir cümleyle cevap vereceğim.\n\nCANLI (W6, Kelime bulutu): Bu slayta gelince soru telefonlarda kendiliğinden açılır. Bulut canlı akar. → kapatır, → sonraki slayt. T: 45 sn (perdede T düğmesi bu soruda 45 sn sayar)."
+   "notes": "[32:17–32:47]\nKelime bulutu. Hangi konu kafanızı karıştırdı? İkinci dersin başında en büyük kelimeye bir cümleyle cevap vereceğim.\n\nCANLI (W6, Kelime bulutu): Bu slayta gelince soru telefonlarda kendiliğinden açılır. Bulut canlı akar. → kapatır, → sonraki slayt. T: 45 sn (perdede T düğmesi bu soruda 45 sn sayar)."
   },
   {
    "board": true,
    "title": "Liderlik tablosu",
-   "notes": "[27:53–28:13]\nLiderlik tablosu. İlk üçü alkışlayalım. Eşit puanda hızlı olan önde."
+   "notes": "[32:47–33:07]\nLiderlik tablosu. İlk üçü alkışlayalım. Eşit puanda hızlı olan önde."
   },
   {
-   "img": "slaytlar/M5/46.jpg?v=1",
+   "img": "slaytlar/M5/56.jpg?v=2",
    "title": "Kaynaklar ve evde tekrar",
-   "notes": "[28:13–28:23]\nKaynaklar burada. Evde tekrar için quiz: Neville'in örnek sınav soruları Türkçe, cevap açıklamalı. Şimdi kısa ara; ikinci ders hematolojik hastalıklar. İkinci derse geçince telefondaki 'Sıradaki derse geç' düğmesine dokunun."
+   "notes": "[33:07–33:17]\nKaynaklar burada. Evde tekrar için quiz: Neville'in örnek sınav soruları Türkçe, cevap açıklamalı. Şimdi kısa ara; ikinci ders hematolojik hastalıklar. İkinci derse geçince telefondaki 'Sıradaki derse geç' düğmesine dokunun."
   }
  ],
- "duration": "28:23",
+ "duration": "33:17",
  "cta": "Sınava kadar isteyen Neville'in örnek sorularını Türkçe quiz olarak çözsün: olgunak.github.io/lam-basinda/quiz.",
  "frame": "Dört grup: bakteri, mantar ve parazit, virüs, yaralanma",
  "quiz": "../quiz/#ey"

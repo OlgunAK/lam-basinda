@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 # ESKİ/İLK KAYNAK: M5 ve M6 artık canli/dersler/kaynak/ JSON dosyalarından üretilir; bu betikler yalnız ilk sürümü yazdı.
 """M6 · Hematolojik ve Lenfoid Hastalıkların Ağız ve Çevre Dokularına Etkileri
-(24 Kasım 2026, blok dersin ikincisi). Sıra fakültenin ders notunu izler; rakamlar Neville 5'ten.
+(1 Aralık 2026, blok dersin ikincisi). Sıra fakültenin ders notunu izler; rakamlar Neville 5'ten.
 Langerhans hücreli histiyositoz ders notunda yok; Neville'den eklendi."""
-import sys; sys.path.insert(0, "/home/claude/work")
+import sys; import os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ders import *
 
 I = lambda f: "img/M6/" + f
@@ -11,7 +11,7 @@ S, Q = [], []
 
 S.append({"tip": "kapak", "baslik": "Hematolojik ve Lenfoid Hastalıkların Ağız ve Çevre Dokularına Etkileri",
           "alt": "Anemiler, kanama bozuklukları, lösemi ve lenfomalar; sistemik ve nöromüsküler hastalıklar",
-          "tarih": "24 Kasım 2026  ·  Uzm. Dr. M. Olgun Ak", "ust": "4. Sınıf Patoloji · Diş Hekimliği",
+          "tarih": "1 Aralık 2026  ·  Uzm. Dr. M. Olgun Ak", "ust": "4. Sınıf Patoloji · Diş Hekimliği",
           "vaka": "17 yaşında erkek, üç haftadır diş etleri şiş ve kanıyor.",
           "gorsel": {"foto": I("n13-39.jpg")}, "kaynak": NEV, "sure": 60, "katilim": True, "numarasiz": True,
           "not": "Sağdaki görüntü bugünün tümörlerinden birinin mikroskobu; adını dersin ortasında söyleyeceğim. İlk dersten gelenler telefondaki 'Sıradaki derse geç' düğmesine dokunur; tekrar kod okutmak gerekmez. Herkes girince L ile kapatıp başlıyoruz."})
@@ -20,12 +20,12 @@ S.append({"tip": "bulut", "baslik": "Geçen dersin çıkış bileti", "bulut": {
 
 S.append({"tip": "kutular", "baslik": "Bugün akılda kalacak 8 madde", "yazi": 46,
           "kutular": [
-              {"ton": "koyu", "numara": 1, "maddeler": ["Demir ve B12 eksikliği: kırmızı, düz, yanan dil", "Talasemi: kemik iliği büyür, çene genişler",
-                                                          "Lösemi: şiş, kanayan diş eti", "Trombositopeni: peteşi ve kan bülü"]},
-              {"ton": "mor", "numara": 5, "maddeler": ["Hemofili: çekimden sonra durmayan kanama", "Lenfoma: damakta ağrısız, yumuşak şişlik",
-                                                         "Burkitt: çocukta hızla büyüyen çene", "Miyelom: zımba deliği ve bisfosfonat"]}],
+              {"ton": "koyu", "numara": 1, "maddeler": ["Kırmızı, düzleşmiş, yanan dil ve ağız köşesi çatlağı demir ya da B12 eksikliğini düşündürür.", "Talasemide büyüyen kemik iliği çeneleri genişletir ve sincap yüzü oluşturur.",
+                                                          "Plakla açıklanmayan şiş, kanayan diş eti ve halsizlik akut lösemiyi düşündürür.", "Nedensiz peteşi ve kan bülü trombositopeninin ağızdaki işaretidir."]},
+              {"ton": "mor", "numara": 5, "maddeler": ["Hemofilide çekimden sonra kanama durmaz; işlem hematologla planlanır.", "Damakta ağrısız, yumuşak, mor şişlik lenfoma olabilir; izlenmez, biyopsi alınır.",
+                                                         "Çocukta hızla büyüyen çene ve sallanan dişler Burkitt lenfomayı düşündürür.", "Multipl miyelom çenede zımba deliği yapar; hastalar bisfosfonat alır."]}],
           "adimlar": [{"sure": 12, "not": "Bugün aklınızda kalması gereken sekiz madde. İlk dördü kırmızı kan hücreleri, beyaz kan hücreleri ve trombosit: ağız kanın aynası."},
-                      {"sure": 12, "not": "Son dördü kanama bozukluğu ve üç tümör: lenfoma, Burkitt ve multipl miyelom. Her maddeden sonra telefondan bir soru."}]})
+                      {"sure": 12, "not": "Son dördü kanama bozukluğu ve üç tümör: lenfoma, Burkitt ve multipl miyelom. Her maddeden sonra telefondan iki soru."}]})
 
 # 1 anemi
 ana(S, Q, 1, "Demir ve B12 eksikliği: kırmızı, düz, yanan dil", "Demir ve B12 eksikliği", [
@@ -163,17 +163,17 @@ S.append({"tip": "soru", "baslik": "Tamam mı, devam mı?", "soru": "K1", "sure"
           "not": "Ana maddeler bitti. Sonucu gösteriyorum. TAMAM çıkarsa kumandada Slaytlar menüsünden 'Çıkış bileti'ne atla. DEVAM çıkarsa → ile açılış vakasından sürdür."})
 
 VAKA = ["Plağa bağlı gingivit", "İlaca bağlı diş eti büyümesi", "Akut lösemi", "İmmün trombositopeni", "Primer herpetik gingivostomatit"]
-Q.append({"id": "W1", "type": "POLL", "label": "Açılış vakası: tahminin ne?", "q": "Bu hastada en olası tanı ne?", "scored": False,
+Q.append({"id": "W1", "type": "POLL", "label": "Günün vakası: tahminin ne?", "q": "Bu hastada en olası tanı ne?", "scored": False,
           "img": I("n13-17.jpg"), "opts": VAKA, "hide": True, "t": 45})
-S.append(ADIM("Açılış vakası: şiş, kanayan diş eti", [
+S.append(ADIM("Günün vakası: şiş, kanayan diş eti", [
     M("17 yaşında erkek; düzenli ilaç kullanmıyor", "Hastamız 17 yaşında bir erkek; düzenli kullandığı ilaç yok.",
-      g=[F(I("n13-17.jpg"), "Diş etleri"), {"soruIsareti": "Devamı dersin sonunda"}, {"kutu": "Tahminini telefondan gir. Cevap dersin sonunda.", "ton": "vurgu"}]),
+      g=[F(I("n13-17.jpg"), "Diş etleri"), {"soruIsareti": "Devamı 8 maddenin sonunda"}, {"kutu": "Tahmininizi telefondan girin; cevap sekiz maddenin sonunda açıklanacak.", "ton": "vurgu"}]),
     M("Üç haftadır diş etleri şişiyor; fırçalarken kanıyor", "Üç haftadır diş etleri şişiyor ve fırçalarken kanıyor."),
     M("Diş eti yaygın büyümüş, mor-kırmızı, süngerimsi; plak az", "Diş eti yaygın büyümüş, mor-kırmızı ve süngerimsi; ama plak az, büyümeyi açıklamıyor."),
     M("Yumuşak damakta peteşiler", "Yumuşak damakta peteşiler var."),
-    M("Son bir haftadır halsiz; iki kez ateşlenmiş", "Son bir haftadır halsiz, iki kez ateşlenmiş. Tahmininizi telefondan girin; cevabı dersin sonunda açacağım."),
+    M("Son bir haftadır halsiz; iki kez ateşlenmiş", "Son bir haftadır halsiz, iki kez ateşlenmiş. Tahmininizi telefondan girin; cevabı sekiz maddenin sonunda açacağım."),
 ], soruAc="W1"))
-S.append(SORU("Açılış vakası: tahminin ne?", "W1", "Dağılımı gösteriyorum, yorum yok. Dersin sonunda tetkik sonucu gelecek.", sure=35, devam=True, gorsel=[F(I("n13-17.jpg"))]))
+S.append(SORU("Günün vakası: tahminin ne?", "W1", "Dağılımı gösteriyorum, yorum yok. Sekiz maddenin sonunda tetkik sonucu gelecek.", sure=35, devam=True, gorsel=[F(I("n13-17.jpg"))]))
 
 S.append({"tip": "kutular", "baslik": "Dersin planı: dört grup",
           "kutular": [
@@ -322,15 +322,15 @@ Q.append({"id": "W4", "type": "MATCH", "label": "Patolog gibi düşün", "scored
           "exp": "Burkitt: makrofajların yıldız gibi durduğu yıldızlı gökyüzü. Hodgkin: baykuş gözü Reed-Sternberg hücresi (CD15, CD30). Langerhans hücreli histiyositoz: CD1a ve langerin pozitif hücreler, eozinofiller. Miyelom: hepsi kappa ya da hepsi lambda taşıyan plazma hücreleri.", "t": 60})
 S.append(SORU("Patolog gibi düşün", "W4", "Bugünkü dört tümörün mikroskobu. Eşleştirin. (Sonuç.) Burkitt yıldızlı gökyüzü, Hodgkin Reed-Sternberg, Langerhans CD1a ve eozinofil, miyelom tek tip hafif zincir.", sure=55))
 
-S.append(ADIM("Açılış vakası: tetkik geldi", [
-    M("Tam kan sayımı: lökosit 86.000/mm³, yaymada blastların çoğu monositik görünümde", "Dersin başındaki 17 yaşındaki hastaya döndük. Diş eti tedavisi yerine aynı gün tam kan sayımı istendi. Lökosit milimetreküpte 86 bin; yaymada hücrelerin çoğu blast, monosit benzeri.",
+S.append(ADIM("Günün vakası: tetkik geldi", [
+    M("Tam kan sayımı: lökosit 86.000/mm³, yaymada blastların çoğu monositik görünümde", "Günün vakasındaki 17 yaşındaki hastaya döndük. Diş eti tedavisi yerine aynı gün tam kan sayımı istendi. Lökosit milimetreküpte 86 bin; yaymada hücrelerin çoğu blast, monosit benzeri.",
       g=F(I("n13-17.jpg"), "Yaygın diş eti büyümesi")),
     M("Hemoglobin 8 g/dL; trombosit 18.000/mm³", "Hemoglobin 8, trombosit 18 bin: anemi ve trombositopeni de var."),
     M("Hasta aynı gün hematolojiye gönderildi", "Hasta aynı gün hematolojiye gönderildi."),
 ]))
 Q.append({"id": "W5", "type": "POLL", "label": "Vakaya dönüş: şimdi ne diyorsun?", "q": "Kan sayımı sonucundan sonra en olası tanı?", "scored": False,
           "img": I("n13-17.jpg"), "opts": VAKA, "a": 2, "compare": "W1", "t": 45})
-S.append(SORU("Vakaya dönüş: şimdi ne diyorsun?", "W5", "Aynı soru, aynı şıklar. Ders başındaki tahminle şimdiki dağılımı karşılaştırıyorum.", sure=35, gorsel=[F(I("l40-3.jpg"))]))
+S.append(SORU("Vakaya dönüş: şimdi ne diyorsun?", "W5", "Aynı soru, aynı şıklar. Ders başındaki tahmininizle şimdiki dağılımı karşılaştırıyorum.", sure=35, gorsel=[F(I("l40-3.jpg"))]))
 S.append(ADIM("Tanı: akut miyeloid lösemi (miyelomonositik)", [
     M("Diş eti: plakla açıklanmayan, yaygın, süngerimsi, mor büyüme: lösemik infiltrasyon", "Kanıtları sırayla koyalım. Diş eti büyümesi plakla açıklanmıyor; yaygın, süngerimsi, mor: lösemik hücrelerin diş etini doldurması. En sık miyelomonositik ve monositik tiplerde.", ust="Diş eti", g=F(I("l40-3.jpg"), "Miyelomonositik lösemide kanamalı diş eti")),
     M("Peteşi ve kanama: trombositopeni; halsizlik: anemi; ateş: nötropeni", "Peteşi ve kanama trombositopeni, halsizlik anemi, ateş nötropeni demek: kemik iliği lösemik hücrelerle dolmuş.", ust="Kan"),
@@ -351,7 +351,36 @@ S.append({"tip": "kaynaklar", "baslik": "Kaynaklar ve evde tekrar", "sure": 10,
           "not": "Kaynaklar burada. Evde tekrar için quiz; altı dersin PowerPoint'leri indirme sayfasında. Teşekkürler."})
 
 D = {"id": "M6", "baslik": "Hematolojik ve Lenfoid Hastalıkların Ağız ve Çevre Dokularına Etkileri", "kisa": "Hematolojik ve Lenfoid Hastalıklar",
-     "tarih": "24 Kasım 2026", "surum": "1", "cerceve": "Dört grup: kırmızı seri, kanama, beyaz seri ve lenfoid doku, sistemik hastalıklar", "serit": SER,
+     "tarih": "1 Aralık 2026", "surum": "1", "cerceve": "Dört grup: kırmızı seri, kanama, beyaz seri ve lenfoid doku, sistemik hastalıklar", "serit": SER,
      "cta": "Sınava kadar isteyen Neville'in örnek sorularını Türkçe quiz olarak çözsün: olgunak.github.io/lam-basinda/quiz.",
      "quiz": "../quiz/#hl", "sorular": Q, "slaytlar": S}
+B = {
+ 1: ("Anemide biyopsi", MCQ("B1", "Ana madde 1: anemide biyopsi", "Pernisiyöz anemili hastanın dil biyopsisinde ne görülebilir ve neden önemlidir?",
+     ["Kazeöz granülom; TB araştırılır", "Atrofik epitel ve iri çekirdekler; displazi sanılabilir, istek formuna anemi yazılır", "Bölmesiz hifalar", "Amiloid birikimi", "Reed-Sternberg hücreleri"], 1,
+     "B12 eksikliğinde epitel incelir, çekirdekler büyür; patolog displazi sanabilir. Klinik bilgi forma yazılır; tedavi B12 yerine koymaktır.")),
+ 2: ("Talasemide risk", MCQ("B2", "Ana madde 2: talasemide risk", "Demir şelatörü (deferoksamin) kullanan talasemi hastasında hangi enfeksiyonun riski artar?",
+     ["Kızamık", "Herpes simpleks", "Mukormikoz", "Sifiliz", "Aktinomikoz"], 2,
+     "Mukor mantarları demirle çoğalır; deferoksamin mantarın demir almasını kolaylaştırır. Ketoasidozdaki diyabetik de aynı nedenle risk altındadır.")),
+ 3: ("Lösemide ilk adım", MCQ("B3", "Ana madde 3: lösemide ilk adım", "Diş eti büyümesi, kendiliğinden kanama ve ateşi olan 17 yaşında hastada diş hekiminin ilk yapacağı?",
+     ["Aynı gün tam kan sayımı ve hekime yönlendirme", "Diş eti eksizyonu", "Detertraj ve küretaj", "Antibiyotik verip 2 hafta sonra kontrol", "Klorheksidinle izlem"], 0,
+     "Lösemiden şüphelenince ilk adım tam kan sayımıdır; cerrahi işlem trombositopeni nedeniyle tehlikelidir. Tanıyı kemik iliği koyar.")),
+ 4: ("İTP", MCQ("B4", "Ana madde 4: İTP", "İmmün trombositopeni (İTP) için hangisi doğrudur?",
+     ["Kalıtsaldır", "Pıhtılaşma faktörü eksiktir", "Çocukta çoğu virüs enfeksiyonundan sonra başlar ve kendiliğinden geçer", "Trombosit sayısı normaldir", "Yalnız erkekleri etkiler"], 2,
+     "İTP'de trombositlere karşı antikor gelişir. Çocukta virüs enfeksiyonundan sonra ani başlar, çoğu 4–6 haftada geçer; erişkin kadında kronikleşir.")),
+ 5: ("Hemofilide ağrı kesici", MCQ("B5", "Ana madde 5: hemofilide ağrı kesici", "Hemofili A'lı hastada çekimden sonra hangisi verilmez?",
+     ["Parasetamol", "Traneksamik asit gargarası", "Soğuk uygulama", "Aspirin", "Dikiş ve lokal hemostatik"], 3,
+     "Aspirin trombosit işlevini bozar ve kanamayı artırır. Ağrıda parasetamol; yarada dikiş, lokal hemostatik ve antifibrinolitik kullanılır.")),
+ 6: ("Lenfomada biyopsi", MCQ("B6", "Ana madde 6: lenfomada biyopsi", "Damakta lenfoma şüphesiyle biyopsi alınırken hangisi YANLIŞTIR?",
+     ["Yeterince büyük parça alınır", "Bir parça taze gönderilir", "İstek formuna B belirtileri yazılır", "Dokuyu pensle sıkıştırmak sorun değildir", "Kalan doku formaline konur"], 3,
+     "Ezilme artefaktı lenfoid hücreleri bozar ve tanıyı engeller. Bir parça taze doku akım sitometri için hemen laboratuvara gönderilir.")),
+ 7: ("Burkitt'te mikroskop", MCQ("B7", "Ana madde 7: Burkitt'te mikroskop", "Burkitt lenfomadaki 'yıldızlı gökyüzü' görünümünde yıldızlar hangi hücrelerdir?",
+     ["Tümör hücreleri", "Plazma hücreleri", "Eozinofiller", "Reed-Sternberg hücreleri", "Hücre artıklarını yutmuş makrofajlar"], 4,
+     "Mor tümör hücreleri gökyüzü, aralarındaki açık renkli makrofajlar yıldızdır. Hücreler çok hızlı bölünür; Ki-67 neredeyse %100.")),
+ 8: ("Miyelomda idrar", MCQ("B8", "Ana madde 8: miyelomda idrar", "Multipl miyelomda idrarda görülen hafif zincirlere ne ad verilir?",
+     ["Russell cisimciği", "Bence Jones proteini", "Birbeck granülü", "Amiloid P", "Ferritin"], 1,
+     "Tümöral plazma hücreleri tek tip hafif zincir (kappa ya da lambda) üretir; idrarda Bence Jones proteini olarak görülür. Russell cisimciği plazma hücresi içindeki immünglobulin birikimidir.")),
+}
+yeni_akis(D, "Ağız kanın aynasıdır: açıklanamayan kanama, solukluk, ülser ya da şişlik kan hastalığının ilk işareti olabilir; önce kan sayımı, kitlede biyopsi.",
+          "Her hastalıkta üç soru soracağız: ağızda ne görülür, hangi tetkik istenir ve işlemden önce ne yapılır?",
+          "Ağızda kan hastalığı düşündüren bulguda önce tam kan sayımı; kitlede biyopsi; cerrahiden önce kanama öyküsü ve ilaçlar sorulur.", B)
 yaz(D)

@@ -138,7 +138,7 @@ window.QUIZ = [
    o: ["Asinik hücreli karsinom", "Adenoid kistik karsinom", "Mukoepidermoid karsinom", "Pleomorfik adenom", "Polimorf adenokarsinom"], a: 3,
    e: "Pleomorfik adenom iyi huyludur; uygun cerrahiyle (enükleasyon değil) kür oranı %95'in üzerinde. Uzun süre bırakılırsa %3–4'e kadar malign dönüşebilir."}
  ]},
- {id: "ey", title: "Enfeksiyonlar ve Çevresel Yaralanmalar", sub: "Neville Bölüm 5–8 · 30 soru", ders: "24 Kasım 2026", qs: [
+ {id: "ey", title: "Enfeksiyonlar ve Çevresel Yaralanmalar", sub: "Neville Bölüm 5–8 · 30 soru", ders: "1 Aralık 2026", qs: [
   {q: "Skrofula hangi hastalığın bir biçimidir?", o: ["Kedi tırmığı hastalığı", "Gonore", "Lenfoma", "Sifiliz", "Tüberküloz"], a: 4,
    e: "Skrofula boyun lenf nodlarının mikobakteri enfeksiyonudur; geçmişte çoğu pastörize edilmemiş sütteki M. bovis'ten. Nodlar kazeifiye olup deriye fistül açabilir."},
   {q: "Aşağıdakilerden hangisi mantar enfeksiyonu DEĞİLDİR?", o: ["Aktinomikoz", "Blastomikoz", "Kandidiyazis", "Histoplazmoz", "Mukormikoz"], a: 0,
@@ -200,7 +200,7 @@ window.QUIZ = [
   {q: "Bisfosfonatlar nasıl etki eder?", o: ["Böbrekten fosfat atılımını artırır", "Serum kalsiyumunu düşürür", "Kalsitonini baskılar", "Osteoklastların kemik yıkımını baskılar", "Parathormonun etkisini artırır"], a: 3,
    e: "Bisfosfonatlar ve denosumab antirezorptiftir: osteoklastları baskılar. Bu yüzden çekim yerinde kemik yenilenemez; ilaca bağlı çene osteonekrozu gelişebilir."}
  ]},
- {id: "hl", title: "Hematolojik ve Lenfoid Hastalıklar", sub: "Neville Bölüm 13 · 15 soru", ders: "24 Kasım 2026", qs: [
+ {id: "hl", title: "Hematolojik ve Lenfoid Hastalıklar", sub: "Neville Bölüm 13 · 15 soru", ders: "1 Aralık 2026", qs: [
   {q: "Lösemili hastada sık görülen bulgu hangisidir?", o: ["Hematokrit yüksekliği", "Hemoglobin yüksekliği", "Polisitemi", "Trombositopeni", "Hepsi"], a: 3,
    e: "Lösemik hücreler kemik iliğini doldurur; trombosit yapımı azalır. Peteşi ve kendiliğinden diş eti kanaması olur."},
   {q: "Hangisi T lenfositten köken alır?", o: ["Akut miyeloid lösemi", "Burkitt lenfoma", "Hodgkin lenfoma", "Multipl miyelom", "Mikozis fungoides"], a: 4,

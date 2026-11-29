@@ -2,8 +2,8 @@
  "id": "M5",
  "baslik": "Ağız ve Çevre Dokularını Etkileyen Enfeksiyonlar ve Çevresel Yaralanmalar",
  "kisa": "Enfeksiyonlar ve Yaralanmalar",
- "tarih": "24 Kasım 2026",
- "surum": "1",
+ "tarih": "1 Aralık 2026",
+ "surum": "2",
  "cerceve": "Dört grup: bakteri, mantar ve parazit, virüs, yaralanma",
  "serit": {
   "ad": "Dört grup",
@@ -168,7 +168,7 @@
   {
    "id": "W1",
    "type": "POLL",
-   "label": "Açılış vakası: tahminin ne?",
+   "label": "Günün vakası: tahminin ne?",
    "q": "Bu hastada en olası tanı ne?",
    "scored": false,
    "img": "img/M5/n5-21.jpg",
@@ -268,6 +268,142 @@
    "q": "Bu derste en çok kafanı karıştıran konu hangisiydi? (Tek kelime ya da kısa ifade)",
    "scored": false,
    "t": 45
+  },
+  {
+   "id": "B1",
+   "type": "MCQ",
+   "label": "Ana madde 1: herpeste tedavi",
+   "q": "Ateşli, diş etleri şiş ve ağızda yaygın ülserleri olan 3 yaşında çocuk; belirtiler 2 gün önce başlamış. En uygun yaklaşım?",
+   "scored": true,
+   "opts": [
+    "Geniş spektrumlu antibiyotik",
+    "Topikal steroid",
+    "İlk 3 günde başlandığı için asiklovir; sıvı ve ağrı kontrolü",
+    "Diş eti biyopsisi",
+    "Ülserleri gümüş nitratla dağlamak"
+   ],
+   "a": 2,
+   "exp": "Primer herpetik gingivostomatitte asiklovir ilk 3 günde başlanırsa süreyi ve virüs saçılımını kısaltır; asıl tedavi sıvı ve ağrı kontrolüdür. Steroid virüsü yayar, antibiyotik etkisizdir.",
+   "t": 30
+  },
+  {
+   "id": "B2",
+   "type": "MCQ",
+   "label": "Ana madde 2: kandidada sonraki adım",
+   "q": "Yanakta silinmeyen beyaz plak, 2 haftalık antifungal tedaviden sonra tamamen geçmedi. Sonraki adım?",
+   "scored": true,
+   "opts": [
+    "Antifungali 6 ay sürdürmek",
+    "Klorheksidinle izlem",
+    "Biyopsi",
+    "Lazerle biyopsisiz buharlaştırmak",
+    "Bir yıl sonra kontrol"
+   ],
+   "a": 2,
+   "exp": "Antifungalle geçmeyen silinmeyen beyaz plak lökoplaki ya da displazi olabilir; biyopsi alınır. Mikroskopta hifalar PAS ile görülür.",
+   "t": 30
+  },
+  {
+   "id": "B3",
+   "type": "MCQ",
+   "label": "Ana madde 3: mukormikozda tedavi",
+   "q": "Biyopsiyle mukormikoz tanısı konan diyabetik hastada tedavi?",
+   "scored": true,
+   "opts": [
+    "Oral flukonazol",
+    "Uzun süreli penisilin",
+    "Kültür sonucunu bekleyip izlem",
+    "Geniş cerrahi debridman, yüksek doz amfoterisin B ve diyabetin düzeltilmesi",
+    "Yalnız hiperbarik oksijen"
+   ],
+   "a": 3,
+   "exp": "Mukormikoz acildir: ölü doku geniş debridmanla çıkarılır, amfoterisin B verilir ve ketoasidoz düzeltilir. Tedaviye rağmen hastaların %40–50'si ölür.",
+   "t": 30
+  },
+  {
+   "id": "B4",
+   "type": "MCQ",
+   "label": "Ana madde 4: aktinomikozda mikroskop",
+   "q": "Çene açısındaki fistülden gelen akıntıda sarı granüller var. Biyopside ne beklenir?",
+   "scored": true,
+   "opts": [
+    "Kazeöz nekrozlu granülom",
+    "Nötrofillerle çevrili, ışınsal dallanan bakteri kolonisi",
+    "Geniş, bölmesiz hifalar",
+    "Çok çekirdekli epitel hücreleri",
+    "Plazma hücresinden zengin iltihap"
+   ],
+   "a": 1,
+   "exp": "Sülfür granülleri Actinomyces kolonileridir: ortası mor, kenarı ışınsal; çevresinde nötrofiller. Tedavi uzun süreli penisilin ve drenajdır.",
+   "t": 30
+  },
+  {
+   "id": "B5",
+   "type": "MCQ",
+   "label": "Ana madde 5: tüberkülozda biyopsi",
+   "q": "Dil ülserinin biyopsisinde kazeöz granülom var, Ziehl-Neelsen boyasında basil görülmedi. Doğru yorum?",
+   "scored": true,
+   "opts": [
+    "Tüberküloz dışlanır",
+    "Tanı skuamöz hücreli karsinomdur",
+    "Hasta yalnız izlenir",
+    "Sarkoidoz kesinleşir",
+    "Basil görülmemesi TB'yi dışlamaz; kültür, moleküler test ve akciğer grafisi istenir"
+   ],
+   "a": 4,
+   "exp": "Ziehl-Neelsen basili olguların ancak %27–60'ında gösterir. Kazeöz granülomda TB araştırması sürer; kültür için taze doku gerekir.",
+   "t": 30
+  },
+  {
+   "id": "B6",
+   "type": "MCQ",
+   "label": "Ana madde 6: sifiliste hasta yönetimi",
+   "q": "İkincil sifilizin ağızdaki müköz plakları için doğru olan hangisidir?",
+   "scored": true,
+   "opts": [
+    "Bulaştırıcı değildir",
+    "En bulaştırıcı evredir; eldivensiz dokunulmaz, hasta seroloji ve penisilin tedavisi için yönlendirilir",
+    "Antifungalle geçer",
+    "Cerrahi olarak çıkarılır",
+    "Kalıcıdır, kendiliğinden geçmez"
+   ],
+   "a": 1,
+   "exp": "Müköz plaklarda spiroket boldur; hasta bu evrede en bulaştırıcıdır. Tanı serolojiyle konur, tedavi penisilindir.",
+   "t": 30
+  },
+  {
+   "id": "B7",
+   "type": "MCQ",
+   "label": "Ana madde 7: HIV düşündüren bulgu",
+   "q": "Sağlıklı görünen 24 yaşında hastada dil kenarında silinmeyen, dikey çizgili beyaz plak var. En doğru yaklaşım?",
+   "scored": true,
+   "opts": [
+    "Antifungal verip izlemek",
+    "Lazerle çıkarmak",
+    "Normal varyasyon sayıp bırakmak",
+    "Bağışıklık baskılanmasını düşünüp HIV testi önermek",
+    "Biyopsiyi 6 ay ertelemek"
+   ],
+   "a": 3,
+   "exp": "Dil kenarında silinmeyen, dikey çizgili plak kıllı lökoplakidir (EBV) ve bağışıklık baskılanmasına işaret eder; HIV testi önerilir.",
+   "t": 30
+  },
+  {
+   "id": "B8",
+   "type": "MCQ",
+   "label": "Ana madde 8: osteonekrozdan korunma",
+   "q": "Kemik metastazı için damardan zoledronik asit başlanacak meme kanseri hastası diş hekimine geliyor. En doğru plan?",
+   "scored": true,
+   "opts": [
+    "Kurtarılamayacak dişleri ilaç başlamadan çekmek, ağzı tedaviye hazırlamak",
+    "İlaç başladıktan sonra gereken çekimleri yapmak",
+    "Bütün dişleri çekmek",
+    "Antibiyotik vererek her çekimi güvenle yapmak",
+    "Diş muayenesine gerek görmemek"
+   ],
+   "a": 0,
+   "exp": "Antirezorptif ilaçtan ve ışından önce ağız temizlenir; sorunlu dişler önce çekilir. Tedavi başladıktan sonra her çekim osteonekroz riski taşır.",
+   "t": 30
   }
  ],
  "slaytlar": [
@@ -275,7 +411,7 @@
    "tip": "kapak",
    "baslik": "Ağız ve Çevre Dokularını Etkileyen Enfeksiyonlar ve Çevresel Yaralanmalar",
    "alt": "Bakteri, mantar, virüs; fiziksel ve kimyasal yaralanmalar",
-   "tarih": "24 Kasım 2026  ·  Uzm. Dr. M. Olgun Ak",
+   "tarih": "1 Aralık 2026  ·  Uzm. Dr. M. Olgun Ak",
    "ust": "4. Sınıf Patoloji · Diş Hekimliği",
    "vaka": "52 yaşında erkek, dilin altında altı haftadır iyileşmeyen ağrılı ülser.",
    "gorsel": {
@@ -285,7 +421,94 @@
    "sure": 60,
    "katilim": true,
    "numarasiz": true,
-   "not": "Sağdaki görüntü bugünün hastalıklarından birinin mikroskobu; dersin sonunda adını söyleyeceğim. Katılım ekranı açık: karekodu okutun, takma adınızı yazın. Herkes girince L ile kapatıp başlıyoruz."
+   "not": "Sağdaki görüntü bugünün hastalıklarından birinin mikroskobu; adını sekiz maddenin içinde söyleyeceğim. Katılım ekranı açık: karekodu okutun, takma adınızı yazın. Herkes girince L ile kapatıp başlıyoruz."
+  },
+  {
+   "tip": "kutular",
+   "baslik": "Bugünün ana fikri",
+   "yazi": 56,
+   "kutular": [
+    {
+     "ton": "koyu",
+     "baslik": "Ağızdaki enfeksiyon ve yaralanmaların çoğu yerinden ve öyküsünden tanınır; iki haftada iyileşmeyen lezyonu biyopsi kanserden ve granülomdan ayırır.",
+     "maddeler": []
+    },
+    {
+     "ton": "vurgu",
+     "maddeler": [
+      "Her hastalıkta üç soru soracağız: ağızda nerede, kimde ve mikroskopta ne görülür?"
+     ]
+    }
+   ],
+   "adimlar": [
+    {
+     "sure": 15,
+     "not": "Bugünün ana fikri tek cümle: ağızdaki enfeksiyon ve yaralanmaların çoğu yerinden ve öyküsünden tanınır; iki haftada iyileşmeyen lezyonu biyopsi kanserden ve granülomdan ayırır."
+    },
+    {
+     "sure": 12,
+     "not": "Her hastalıkta üç soru soracağız: ağızda nerede, kimde ve mikroskopta ne görülür? Her maddeden sonra telefondan iki soru."
+    }
+   ]
+  },
+  {
+   "tip": "adim",
+   "baslik": "Günün vakası: dilin altında ülser",
+   "maddeler": [
+    {
+     "metin": "52 yaşında erkek; 20 paket-yıl sigara",
+     "sure": 6,
+     "not": "Hastamız 52 yaşında bir erkek; yirmi paket-yıl sigara içmiş.",
+     "gorsel": [
+      {
+       "foto": "img/M5/n5-21.jpg",
+       "yazi": "Dilin alt yüzü"
+      },
+      {
+       "soruIsareti": "Devamı 8 maddenin sonunda"
+      },
+      {
+       "kutu": "Tahmininizi telefondan girin; cevap sekiz maddenin sonunda açıklanacak.",
+       "ton": "vurgu"
+      }
+     ]
+    },
+    {
+     "metin": "Dilin alt yüzünde 6 haftadır iyileşmeyen ülser",
+     "sure": 6,
+     "not": "Dilin alt yüzünde altı haftadır iyileşmeyen bir ülser var."
+    },
+    {
+     "metin": "Ağrılı; kenarları düzensiz, hafif kabarık",
+     "sure": 6,
+     "not": "Ülser ağrılı; kenarları düzensiz ve hafif kabarık."
+    },
+    {
+     "metin": "Aynı tarafta boyunda 1,5 cm lenf nodu",
+     "sure": 6,
+     "not": "Aynı tarafta boyunda bir buçuk santimetrelik, ele gelen bir lenf nodu var."
+    },
+    {
+     "metin": "Protez yok, keskin diş yok; ağzını ısırmıyor",
+     "sure": 8,
+     "not": "Protezi yok, ülserin yanında keskin bir diş yok, ağzını ısırmıyor. Tahmininizi telefondan girin; cevabı sekiz maddenin sonunda açacağım."
+    }
+   ],
+   "soruAc": "W1",
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024)"
+  },
+  {
+   "tip": "soru",
+   "baslik": "Günün vakası: tahminin ne?",
+   "soru": "W1",
+   "sure": 35,
+   "not": "Dağılımı gösteriyorum, yorum yok. Sekiz maddenin sonunda hastanın söylemediği bir şeyi ve biyopsi sonucunu öğreneceğiz.",
+   "gorsel": [
+    {
+     "foto": "img/M5/n5-21.jpg"
+    }
+   ],
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024)"
   },
   {
    "tip": "kutular",
@@ -296,20 +519,20 @@
      "ton": "koyu",
      "numara": 1,
      "maddeler": [
-      "Herpes: ilki diş etinde, tekrarı damakta",
-      "Kandida: silinen beyaz plak",
-      "Mukormikoz: diyabetikte siyah damak",
-      "Aktinomikoz: adı mantar, kendisi bakteri"
+      "Herpesin ilk enfeksiyonu çocukta diş etinde, tekrarı ağız içinde damakta ve yapışık diş etinde çıkar.",
+      "Gazlı bezle silinen beyaz plak kandidadır; silinmeyen plak antifungalden sonra geçmezse biyopsi alınır.",
+      "Kontrolsüz diyabetik hastada damakta siyah nekroz mukormikozdur ve acildir.",
+      "Aktinomikoz mantar değil bakteridir: çene açısında fistül ve sarı granül yapar."
      ]
     },
     {
      "ton": "mor",
      "numara": 5,
      "maddeler": [
-      "Tüberküloz: iyileşmeyen ülserde granülom",
-      "Sifiliz: ağrısız ülser, bulaştırıcı plak",
-      "HIV: ilk bulgu ağızda olabilir",
-      "Işın ve ilaç çene kemiğini öldürür"
+      "Tüberküloz dilde kanser gibi iyileşmeyen ülser yapar; biyopside kazeöz granülom görülür.",
+      "Sifilizde şankr ağrısızdır, ikincil evredeki müköz plaklar çok bulaştırıcıdır.",
+      "Açıklanamayan kandida, kıllı lökoplaki ya da Kaposi sarkomu HIV'in ilk bulgusu olabilir.",
+      "Işın ve antirezorptif ilaç çene kemiğini öldürür; kötü diş tedaviden önce çekilir."
      ]
     }
    ],
@@ -320,7 +543,7 @@
     },
     {
      "sure": 12,
-     "not": "Son dördü: kanseri taklit eden iki eski hastalık, HIV ve diş hekiminin elindeki kemik. Her maddeden sonra telefondan bir soru."
+     "not": "Son dördü: kanseri taklit eden iki eski hastalık, HIV ve diş hekiminin elindeki kemik. Her maddeden sonra telefondan iki soru: biri tanıya, biri tedaviye ya da mikroskoba."
     }
    ]
   },
@@ -383,6 +606,17 @@
    "soru": "A1",
    "sure": 30,
    "not": "(Sonuç.) Doğru B: tekrarlayan herpes enfeksiyonu.",
+   "ilerleme": [
+    1,
+    8
+   ]
+  },
+  {
+   "tip": "soru",
+   "baslik": "Soru · Herpeste tedavi",
+   "soru": "B1",
+   "sure": 30,
+   "not": "(Sonuç.) Doğru C: Primer herpetik gingivostomatitte asiklovir ilk 3 günde başlanırsa süreyi ve virüs saçılımını kısaltır; asıl tedavi sıvı ve ağrı kontrolüdür. Steroid virüsü yayar, antibiyotik etkisizdir.",
    "ilerleme": [
     1,
     8
@@ -452,6 +686,17 @@
    ]
   },
   {
+   "tip": "soru",
+   "baslik": "Soru · Kandidada sonraki adım",
+   "soru": "B2",
+   "sure": 30,
+   "not": "(Sonuç.) Doğru C: Antifungalle geçmeyen silinmeyen beyaz plak lökoplaki ya da displazi olabilir; biyopsi alınır. Mikroskopta hifalar PAS ile görülür.",
+   "ilerleme": [
+    2,
+    8
+   ]
+  },
+  {
    "tip": "adim",
    "baslik": "Mukormikoz: diyabetik hastada siyah damak",
    "maddeler": [
@@ -513,6 +758,17 @@
    ]
   },
   {
+   "tip": "soru",
+   "baslik": "Soru · Mukormikozda tedavi",
+   "soru": "B3",
+   "sure": 30,
+   "not": "(Sonuç.) Doğru D: Mukormikoz acildir: ölü doku geniş debridmanla çıkarılır, amfoterisin B verilir ve ketoasidoz düzeltilir. Tedaviye rağmen hastaların %40–50'si ölür.",
+   "ilerleme": [
+    3,
+    8
+   ]
+  },
+  {
    "tip": "adim",
    "baslik": "Aktinomikoz: adı mantar, kendisi bakteri",
    "maddeler": [
@@ -563,6 +819,17 @@
    "soru": "A4",
    "sure": 30,
    "not": "(Sonuç.) Doğru A: aktinomikoz.",
+   "ilerleme": [
+    4,
+    8
+   ]
+  },
+  {
+   "tip": "soru",
+   "baslik": "Soru · Aktinomikozda mikroskop",
+   "soru": "B4",
+   "sure": 30,
+   "not": "(Sonuç.) Doğru B: Sülfür granülleri Actinomyces kolonileridir: ortası mor, kenarı ışınsal; çevresinde nötrofiller. Tedavi uzun süreli penisilin ve drenajdır.",
    "ilerleme": [
     4,
     8
@@ -631,6 +898,17 @@
    "soru": "A5",
    "sure": 30,
    "not": "(Sonuç.) Doğru C: kazeöz nekroz.",
+   "ilerleme": [
+    5,
+    8
+   ]
+  },
+  {
+   "tip": "soru",
+   "baslik": "Soru · Tüberkülozda biyopsi",
+   "soru": "B5",
+   "sure": 30,
+   "not": "(Sonuç.) Doğru E: Ziehl-Neelsen basili olguların ancak %27–60'ında gösterir. Kazeöz granülomda TB araştırması sürer; kültür için taze doku gerekir.",
    "ilerleme": [
     5,
     8
@@ -708,6 +986,17 @@
    ]
   },
   {
+   "tip": "soru",
+   "baslik": "Soru · Sifiliste hasta yönetimi",
+   "soru": "B6",
+   "sure": 30,
+   "not": "(Sonuç.) Doğru B: Müköz plaklarda spiroket boldur; hasta bu evrede en bulaştırıcıdır. Tanı serolojiyle konur, tedavi penisilindir.",
+   "ilerleme": [
+    6,
+    8
+   ]
+  },
+  {
    "tip": "adim",
    "baslik": "HIV: ilk bulgu ağızda olabilir",
    "maddeler": [
@@ -764,6 +1053,17 @@
    "soru": "A7",
    "sure": 30,
    "not": "(Sonuç.) Doğru D: epstein-Barr virüsü.",
+   "ilerleme": [
+    7,
+    8
+   ]
+  },
+  {
+   "tip": "soru",
+   "baslik": "Soru · HIV düşündüren bulgu",
+   "soru": "B7",
+   "sure": 30,
+   "not": "(Sonuç.) Doğru D: Dil kenarında silinmeyen, dikey çizgili plak kıllı lökoplakidir (EBV) ve bağışıklık baskılanmasına işaret eder; HIV testi önerilir.",
    "ilerleme": [
     7,
     8
@@ -843,6 +1143,107 @@
    ]
   },
   {
+   "tip": "soru",
+   "baslik": "Soru · Osteonekrozdan korunma",
+   "soru": "B8",
+   "sure": 30,
+   "not": "(Sonuç.) Doğru A: Antirezorptif ilaçtan ve ışından önce ağız temizlenir; sorunlu dişler önce çekilir. Tedavi başladıktan sonra her çekim osteonekroz riski taşır.",
+   "ilerleme": [
+    8,
+    8
+   ]
+  },
+  {
+   "tip": "adim",
+   "baslik": "Günün vakası: hastanın söylemediği",
+   "maddeler": [
+    {
+     "metin": "İki aydır öksürüyor; geceleri terliyor, 5 kg vermiş",
+     "sure": 6,
+     "not": "Günün vakasına döndük. Sorunca anlattı: iki aydır öksürüyor, geceleri terliyor ve beş kilo vermiş.",
+     "gorsel": [
+      {
+       "foto": "img/M5/n5-21.jpg",
+       "yazi": "Dilin alt yüzünde ülser"
+      }
+     ]
+    },
+    {
+     "metin": "Ülserden insizyonel biyopsi: kazeöz nekrozlu granülomlar, Langhans dev hücreleri",
+     "sure": 7,
+     "not": "Ülserin kenarından insizyonel biyopsi alındı. Rapor: kazeöz nekrozlu granülomlar ve Langhans dev hücreleri; displazi ve karsinom yok.",
+     "gorsel": [
+      {
+       "foto": "img/M5/n5-25.jpg",
+       "yazi": "Biyopsi: kazeöz granülom"
+      }
+     ]
+    },
+    {
+     "metin": "Ziehl-Neelsen boyasında tek tük kırmızı basil",
+     "sure": 6,
+     "not": "Ziehl-Neelsen boyasında tek tük kırmızı basil görüldü.",
+     "gorsel": [
+      {
+       "foto": "img/M5/n5-26.jpg",
+       "yazi": "Ziehl-Neelsen"
+      }
+     ]
+    }
+   ],
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024)"
+  },
+  {
+   "tip": "soru",
+   "baslik": "Vakaya dönüş: şimdi ne diyorsun?",
+   "soru": "W5",
+   "sure": 35,
+   "not": "Aynı soru, aynı şıklar. Ders başındaki tahmininizle şimdiki dağılımı karşılaştırıyorum.",
+   "gorsel": [
+    {
+     "foto": "img/M5/n5-25.jpg"
+    }
+   ],
+   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024)"
+  },
+  {
+   "tip": "adim",
+   "baslik": "Tanı: tüberküloz",
+   "maddeler": [
+    {
+     "metin": "Yer ve görünüm: dilde kronik, ağrılı ülser + lenf nodu: kanseri taklit eder",
+     "sure": 8,
+     "not": "Kanıtları sırayla koyalım. Dilde kronik, ağrılı ülser ve lenf nodu: ilk akla gelen karsinomdu ve biyopsi bunun için alındı.",
+     "ust": "Klinik",
+     "gorsel": [
+      {
+       "foto": "img/M5/l17-37.jpg",
+       "yazi": "Dilde tüberküloz ülseri"
+      }
+     ]
+    },
+    {
+     "metin": "öksürük, gece terlemesi, kilo kaybı: akciğer tüberkülozu",
+     "sure": 6,
+     "not": "Öykü akciğeri gösteriyor: öksürük, gece terlemesi, kilo kaybı. Ağız lezyonu akciğerdeki hastalıktan ikincil.",
+     "ust": "Öykü"
+    },
+    {
+     "metin": "kazeöz granülom, Ziehl-Neelsen pozitif",
+     "sure": 6,
+     "not": "Biyopsi kazeöz granülom gösterdi, Ziehl-Neelsen basili yakaladı.",
+     "ust": "Biyopsi"
+    },
+    {
+     "metin": "akciğer grafisi, balgam, göğüs hastalıkları; maske; dört ilaçla tedavi",
+     "sure": 12,
+     "not": "Hasta göğüs hastalıklarına yönlendirilir: akciğer grafisi, balgam incelemesi ve kültür. Aktif hastalık bulaşıcıdır; tedavi bitene kadar ertelenebilecek diş işlemleri ertelenir, zorunlu işlemde maske. Ağızdaki ülser ilaçlarla iyileşir.",
+     "ust": "Yönetim"
+    }
+   ],
+   "kaynak": "Laskaris, *Color Atlas of Oral Diseases*, 4. baskı (Thieme, 2017)"
+  },
+  {
    "tip": "ozet",
    "baslik": "8 maddede bugünkü ders",
    "sure": 40,
@@ -883,74 +1284,42 @@
    ]
   },
   {
+   "tip": "kutular",
+   "baslik": "Ana fikre dönüş",
+   "yazi": 56,
+   "kutular": [
+    {
+     "ton": "koyu",
+     "baslik": "Ağızdaki enfeksiyon ve yaralanmaların çoğu yerinden ve öyküsünden tanınır; iki haftada iyileşmeyen lezyonu biyopsi kanserden ve granülomdan ayırır.",
+     "maddeler": []
+    },
+    {
+     "ton": "vurgu",
+     "maddeler": [
+      "Önce yer ve öykü: hasta kim, ne kullanıyor, nerede çıkmış? İyileşmeyen lezyonda biyopsi; enfeksiyon düşünüyorsan bir parça taze kültüre."
+     ]
+    }
+   ],
+   "adimlar": [
+    {
+     "sure": 15,
+     "not": "Sekiz maddeyi bitirdik; ana fikre dönüyoruz: ağızdaki enfeksiyon ve yaralanmaların çoğu yerinden ve öyküsünden tanınır; iki haftada iyileşmeyen lezyonu biyopsi kanserden ve granülomdan ayırır."
+    },
+    {
+     "sure": 12,
+     "not": "Önce yer ve öykü: hasta kim, ne kullanıyor, nerede çıkmış? İyileşmeyen lezyonda biyopsi; enfeksiyon düşünüyorsan bir parça taze kültüre."
+    }
+   ]
+  },
+  {
    "tip": "soru",
    "baslik": "Tamam mı, devam mı?",
    "soru": "K1",
    "sure": 40,
    "alan": true,
    "yazi": 84,
-   "aciklama": "Tamam çıkarsa çıkış biletine geçiyoruz; devam çıkarsa açılış vakasıyla ayrıntılara giriyoruz.",
-   "not": "Ana maddeler bitti. Sonucu gösteriyorum. TAMAM çıkarsa kumandada Slaytlar menüsünden 'Çıkış bileti'ne atla (sonra liderlik ve kaynaklar). DEVAM çıkarsa → ile açılış vakasından sürdür."
-  },
-  {
-   "tip": "adim",
-   "baslik": "Açılış vakası: dilin altında ülser",
-   "maddeler": [
-    {
-     "metin": "52 yaşında erkek; 20 paket-yıl sigara",
-     "sure": 6,
-     "not": "Hastamız 52 yaşında bir erkek; yirmi paket-yıl sigara içmiş.",
-     "gorsel": [
-      {
-       "foto": "img/M5/n5-21.jpg",
-       "yazi": "Dilin alt yüzü"
-      },
-      {
-       "soruIsareti": "Devamı dersin sonunda"
-      },
-      {
-       "kutu": "Tahminini telefondan gir. Cevap dersin sonunda.",
-       "ton": "vurgu"
-      }
-     ]
-    },
-    {
-     "metin": "Dilin alt yüzünde 6 haftadır iyileşmeyen ülser",
-     "sure": 6,
-     "not": "Dilin alt yüzünde altı haftadır iyileşmeyen bir ülser var."
-    },
-    {
-     "metin": "Ağrılı; kenarları düzensiz, hafif kabarık",
-     "sure": 6,
-     "not": "Ülser ağrılı; kenarları düzensiz ve hafif kabarık."
-    },
-    {
-     "metin": "Aynı tarafta boyunda 1,5 cm lenf nodu",
-     "sure": 6,
-     "not": "Aynı tarafta boyunda bir buçuk santimetrelik, ele gelen bir lenf nodu var."
-    },
-    {
-     "metin": "Protez yok, keskin diş yok; ağzını ısırmıyor",
-     "sure": 7,
-     "not": "Protezi yok, ülserin yanında keskin bir diş yok, ağzını ısırmıyor. Tahmininizi telefondan girin; cevabı dersin sonunda açacağım."
-    }
-   ],
-   "soruAc": "W1",
-   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024)"
-  },
-  {
-   "tip": "soru",
-   "baslik": "Açılış vakası: tahminin ne?",
-   "soru": "W1",
-   "sure": 35,
-   "not": "Dağılımı gösteriyorum, yorum yok. Dersin sonunda hastanın söylemediği bir şeyi ve biyopsi sonucunu öğreneceğiz.",
-   "devam": true,
-   "gorsel": [
-    {
-     "foto": "img/M5/n5-21.jpg"
-    }
-   ],
-   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024)"
+   "aciklama": "Tamam çıkarsa çıkış biletine geçiyoruz; devam çıkarsa ayrıntılı bölüme geçiyoruz.",
+   "not": "Ana maddeler bitti. Sonucu gösteriyorum. TAMAM çıkarsa kumandada Slaytlar menüsünden 'Çıkış bileti'ne atla (sonra liderlik ve kaynaklar). DEVAM çıkarsa → ile ayrıntılı bölüme geç; bu bölüm sekiz maddeyi derinleştirir."
   },
   {
    "tip": "kutular",
@@ -1488,8 +1857,8 @@
     },
     {
      "metin": "Lenfoma riski artar: ağızda kırmızı, ülserli kitle",
-     "sure": 10,
-     "not": "Kaposi sarkomundan sonra riski en çok artan tümör lenfoma. Ağızda hızla büyüyen kırmızı, ülserli bir kitle olarak görülür; 24 Kasım'ın ikinci dersinde ayrıntısı.",
+     "sure": 9,
+     "not": "Kaposi sarkomundan sonra riski en çok artan tümör lenfoma. Ağızda hızla büyüyen kırmızı, ülserli bir kitle olarak görülür; ayrıntısı ikinci derste.",
      "gorsel": [
       {
        "foto": "img/M5/n7-45.jpg",
@@ -1623,8 +1992,8 @@
    "maddeler": [
     {
      "metin": "birkaç gün sonra sınırlı, derin, yavaş iyileşen ülser",
-     "sure": 12,
-     "not": "Kemiğe sıkı yapışık damak mukozasına hızlı ve bol anestezik verilirse, özellikle adrenalinliyse, birkaç gün sonra sınırlı, derin bir ülser çıkar ve yavaş iyileşir. Geçen haftaki nekrotizan sialometaplaziyi hatırlayın.",
+     "sure": 13,
+     "not": "Kemiğe sıkı yapışık damak mukozasına hızlı ve bol anestezik verilirse, özellikle adrenalinliyse, birkaç gün sonra sınırlı, derin bir ülser çıkar ve yavaş iyileşir. Tükürük bezi dersindeki nekrotizan sialometaplaziyi hatırlayın.",
      "ust": "Anestezik",
      "gorsel": [
       {
@@ -1734,96 +2103,6 @@
    "soru": "W4",
    "sure": 55,
    "not": "Bugünkü dört hastalığın mikroskobu. Eşleştirin. (Sonuç.) Herpes balonlaşma, tüberküloz kazeöz granülom, mukor bölmesiz hifa, aktinomikoz ışınsal koloni."
-  },
-  {
-   "tip": "adim",
-   "baslik": "Açılış vakası: hastanın söylemediği",
-   "maddeler": [
-    {
-     "metin": "İki aydır öksürüyor; geceleri terliyor, 5 kg vermiş",
-     "sure": 7,
-     "not": "Dersin başındaki hastaya döndük. Sorunca anlattı: iki aydır öksürüyor, geceleri terliyor ve beş kilo vermiş.",
-     "gorsel": [
-      {
-       "foto": "img/M5/n5-21.jpg",
-       "yazi": "Dilin alt yüzünde ülser"
-      }
-     ]
-    },
-    {
-     "metin": "Ülserden insizyonel biyopsi: kazeöz nekrozlu granülomlar, Langhans dev hücreleri",
-     "sure": 7,
-     "not": "Ülserin kenarından insizyonel biyopsi alındı. Rapor: kazeöz nekrozlu granülomlar ve Langhans dev hücreleri; displazi ve karsinom yok.",
-     "gorsel": [
-      {
-       "foto": "img/M5/n5-25.jpg",
-       "yazi": "Biyopsi: kazeöz granülom"
-      }
-     ]
-    },
-    {
-     "metin": "Ziehl-Neelsen boyasında tek tük kırmızı basil",
-     "sure": 6,
-     "not": "Ziehl-Neelsen boyasında tek tük kırmızı basil görüldü.",
-     "gorsel": [
-      {
-       "foto": "img/M5/n5-26.jpg",
-       "yazi": "Ziehl-Neelsen"
-      }
-     ]
-    }
-   ],
-   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024)"
-  },
-  {
-   "tip": "soru",
-   "baslik": "Vakaya dönüş: şimdi ne diyorsun?",
-   "soru": "W5",
-   "sure": 35,
-   "not": "Aynı soru, aynı şıklar. Ders başındaki tahminle şimdiki dağılımı karşılaştırıyorum.",
-   "gorsel": [
-    {
-     "foto": "img/M5/n5-25.jpg"
-    }
-   ],
-   "kaynak": "Neville ve ark., *Oral and Maxillofacial Pathology*, 5. baskı (Elsevier, 2024)"
-  },
-  {
-   "tip": "adim",
-   "baslik": "Tanı: tüberküloz",
-   "maddeler": [
-    {
-     "metin": "Yer ve görünüm: dilde kronik, ağrılı ülser + lenf nodu: kanseri taklit eder",
-     "sure": 8,
-     "not": "Kanıtları sırayla koyalım. Dilde kronik, ağrılı ülser ve lenf nodu: ilk akla gelen karsinomdu ve biyopsi bunun için alındı.",
-     "ust": "Klinik",
-     "gorsel": [
-      {
-       "foto": "img/M5/l17-37.jpg",
-       "yazi": "Dilde tüberküloz ülseri"
-      }
-     ]
-    },
-    {
-     "metin": "öksürük, gece terlemesi, kilo kaybı: akciğer tüberkülozu",
-     "sure": 6,
-     "not": "Öykü akciğeri gösteriyor: öksürük, gece terlemesi, kilo kaybı. Ağız lezyonu akciğerdeki hastalıktan ikincil.",
-     "ust": "Öykü"
-    },
-    {
-     "metin": "kazeöz granülom, Ziehl-Neelsen pozitif",
-     "sure": 6,
-     "not": "Biyopsi kazeöz granülom gösterdi, Ziehl-Neelsen basili yakaladı.",
-     "ust": "Biyopsi"
-    },
-    {
-     "metin": "akciğer grafisi, balgam, göğüs hastalıkları; maske; dört ilaçla tedavi",
-     "sure": 12,
-     "not": "Hasta göğüs hastalıklarına yönlendirilir: akciğer grafisi, balgam incelemesi ve kültür. Aktif hastalık bulaşıcıdır; tedavi bitene kadar ertelenebilecek diş işlemleri ertelenir, zorunlu işlemde maske. Ağızdaki ülser ilaçlarla iyileşir.",
-     "ust": "Yönetim"
-    }
-   ],
-   "kaynak": "Laskaris, *Color Atlas of Oral Diseases*, 4. baskı (Thieme, 2017)"
   },
   {
    "tip": "soru",

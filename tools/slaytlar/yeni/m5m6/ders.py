@@ -121,3 +121,48 @@ def yaz(ders):
         for k in ("soru", "soruAc"):
             if s.get(k) and s[k] not in ids: eksik.append("soru " + s[k])
     print(ders["id"], len(ders["slaytlar"]), "slayt", len(ders["sorular"]), "soru", "EKSİK:" if eksik else "", eksik)
+
+
+def yeni_akis(D, ana_fikir, vurgu, donus_metni, B):
+    """M3/M4'ün 23 Kasım akışı: ana fikir → günün vakası → 8 madde (A ve B soruları) → vakaya dönüş ve tanı
+    → sentez → ana fikre dönüş → K1 → ayrıntı. B: {no: (soru_baslik, MCQ)}."""
+    S, Q = D["slaytlar"], D["sorular"]
+    # B soruları A'nın hemen ardına
+    out = []
+    for s in S:
+        out.append(s)
+        if s.get("tip") == "soru" and re.fullmatch(r"A\d", s.get("soru", "")):
+            no = int(s["soru"][1])
+            if no in B:
+                bas, q = B[no]
+                Q.append(q)
+                out.append({"tip": "soru", "baslik": "Soru · " + bas, "soru": q["id"], "sure": 30,
+                            "not": "(Sonuç.) Doğru %s: %s" % ("ABCDE"[q["a"]], q["exp"]), "ilerleme": [no, 8]})
+    S = out
+    bul = lambda f: next(i for i, s in enumerate(S) if f(s))
+    i_vaka = bul(lambda s: s["tip"] == "adim" and s.get("soruAc") == "W1")
+    vaka = S[i_vaka:i_vaka + 2]
+    i_don = bul(lambda s: s["tip"] == "adim" and s["baslik"].startswith("Günün vakası:") and not s.get("soruAc"))
+    donus = S[i_don:i_don + 3]                      # dönüş, W5, tanı
+    S = [s for s in S if not any(s is x for x in vaka + donus)]
+    fikir = {"tip": "kutular", "baslik": "Bugünün ana fikri", "yazi": 56,
+             "kutular": [{"ton": "koyu", "baslik": ana_fikir, "maddeler": []}, {"ton": "vurgu", "maddeler": [vurgu]}],
+             "adimlar": [{"sure": 15, "not": "Bugünün ana fikri tek cümle: " + ana_fikir[0].lower() + ana_fikir[1:]},
+                         {"sure": 12, "not": vurgu + " Her maddeden sonra telefondan iki soru."}]}
+    geri = {"tip": "kutular", "baslik": "Ana fikre dönüş", "yazi": 56,
+            "kutular": [{"ton": "koyu", "baslik": ana_fikir, "maddeler": []}, {"ton": "vurgu", "maddeler": [donus_metni]}],
+            "adimlar": [{"sure": 15, "not": "Sekiz maddeyi bitirdik; ana fikre dönüyoruz: " + ana_fikir[0].lower() + ana_fikir[1:]},
+                        {"sure": 12, "not": donus_metni}]}
+    i8 = bul(lambda s: s["tip"] == "kutular" and s["baslik"].startswith("Bugün akılda kalacak"))
+    S = S[:i8] + [fikir] + vaka + S[i8:]
+    io = bul(lambda s: s["tip"] == "ozet")
+    S = S[:io] + donus + [S[io], geri] + S[io + 1:]
+    for s in S:
+        if s.get("soru") == "K1":
+            s["aciklama"] = "Tamam çıkarsa çıkış biletine geçiyoruz; devam çıkarsa ayrıntılı bölüme geçiyoruz."
+            s["not"] = "Ana maddeler bitti. Sonucu gösteriyorum. TAMAM çıkarsa kumandada Slaytlar menüsünden 'Çıkış bileti'ne atla (sonra liderlik ve kaynaklar). DEVAM çıkarsa → ile ayrıntılı bölüme geç; bu bölüm sekiz maddeyi derinleştirir."
+    for s in vaka + donus:
+        if s["tip"] == "soru": s.pop("devam", None)
+    D["slaytlar"] = S
+    D["surum"] = "2"
+    return D

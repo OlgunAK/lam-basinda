@@ -142,6 +142,10 @@ def gecti(t):
 
 def main():
     info = [i for i in json.load(open(os.path.join(OUT, "dersler.json"), encoding="utf-8")) if not gecti(i["date"])]
+    # GitHub 100 MB sınırı: toplam hâlâ büyükse en eski dersler çıkarılır (sayfadan indirilir).
+    boyut = lambda: sum(os.path.getsize(os.path.join(OUT, i["file"])) for i in info)
+    while len(info) > 1 and boyut() > 90e6:
+        info.pop(0)
     path = os.path.join(OUT, "flas.zip")
     with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr(D + "BASLAT.html", page(info).encode())

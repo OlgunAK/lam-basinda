@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 # ESKİ/İLK KAYNAK: M5 ve M6 artık canli/dersler/kaynak/ JSON dosyalarından üretilir; bu betikler yalnız ilk sürümü yazdı.
 """M5 · Ağız ve Çevre Dokularını Etkileyen Enfeksiyon Hastalıkları ve Çevresel Yaralanmalar
-(24 Kasım 2026, blok dersin birincisi). Sıra fakültenin ders notunu izler; rakamlar Neville 5'ten."""
-import sys; sys.path.insert(0, "/home/claude/work")
+(1 Aralık 2026, blok dersin birincisi). Sıra fakültenin ders notunu izler; rakamlar Neville 5'ten."""
+import sys; import os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ders import *
 
 I = lambda f: "img/M5/" + f
@@ -11,20 +11,20 @@ S, Q = [], []
 # ---------------- kapak ----------------
 S.append({"tip": "kapak", "baslik": "Ağız ve Çevre Dokularını Etkileyen Enfeksiyonlar ve Çevresel Yaralanmalar",
           "alt": "Bakteri, mantar, virüs; fiziksel ve kimyasal yaralanmalar",
-          "tarih": "24 Kasım 2026  ·  Uzm. Dr. M. Olgun Ak", "ust": "4. Sınıf Patoloji · Diş Hekimliği",
+          "tarih": "1 Aralık 2026  ·  Uzm. Dr. M. Olgun Ak", "ust": "4. Sınıf Patoloji · Diş Hekimliği",
           "vaka": "52 yaşında erkek, dilin altında altı haftadır iyileşmeyen ağrılı ülser.",
           "gorsel": {"foto": I("n5-25.jpg")}, "kaynak": NEV, "sure": 60, "katilim": True, "numarasiz": True,
-          "not": "Sağdaki görüntü bugünün hastalıklarından birinin mikroskobu; dersin sonunda adını söyleyeceğim. Katılım ekranı açık: karekodu okutun, takma adınızı yazın. Herkes girince L ile kapatıp başlıyoruz."})
+          "not": "Sağdaki görüntü bugünün hastalıklarından birinin mikroskobu; adını sekiz maddenin içinde söyleyeceğim. Katılım ekranı açık: karekodu okutun, takma adınızı yazın. Herkes girince L ile kapatıp başlıyoruz."})
 
 # ---------------- 8 madde ----------------
 S.append({"tip": "kutular", "baslik": "Bugün akılda kalacak 8 madde", "yazi": 46,
           "kutular": [
-              {"ton": "koyu", "numara": 1, "maddeler": ["Herpes: ilki diş etinde, tekrarı damakta", "Kandida: silinen beyaz plak",
-                                                          "Mukormikoz: diyabetikte siyah damak", "Aktinomikoz: adı mantar, kendisi bakteri"]},
-              {"ton": "mor", "numara": 5, "maddeler": ["Tüberküloz: iyileşmeyen ülserde granülom", "Sifiliz: ağrısız ülser, bulaştırıcı plak",
-                                                         "HIV: ilk bulgu ağızda olabilir", "Işın ve ilaç çene kemiğini öldürür"]}],
+              {"ton": "koyu", "numara": 1, "maddeler": ["Herpesin ilk enfeksiyonu çocukta diş etinde, tekrarı ağız içinde damakta ve yapışık diş etinde çıkar.", "Gazlı bezle silinen beyaz plak kandidadır; silinmeyen plak antifungalden sonra geçmezse biyopsi alınır.",
+                                                          "Kontrolsüz diyabetik hastada damakta siyah nekroz mukormikozdur ve acildir.", "Aktinomikoz mantar değil bakteridir: çene açısında fistül ve sarı granül yapar."]},
+              {"ton": "mor", "numara": 5, "maddeler": ["Tüberküloz dilde kanser gibi iyileşmeyen ülser yapar; biyopside kazeöz granülom görülür.", "Sifilizde şankr ağrısızdır, ikincil evredeki müköz plaklar çok bulaştırıcıdır.",
+                                                         "Açıklanamayan kandida, kıllı lökoplaki ya da Kaposi sarkomu HIV'in ilk bulgusu olabilir.", "Işın ve antirezorptif ilaç çene kemiğini öldürür; kötü diş tedaviden önce çekilir."]}],
           "adimlar": [{"sure": 12, "not": "Bugün aklınızda kalması gereken sekiz madde. İlk dördü virüs, mantar ve bakteri: her gün göreceğiniz ya da kaçırmamanız gereken enfeksiyonlar."},
-                      {"sure": 12, "not": "Son dördü: kanseri taklit eden iki eski hastalık, HIV ve diş hekiminin elindeki kemik. Her maddeden sonra telefondan bir soru."}]})
+                      {"sure": 12, "not": "Son dördü: kanseri taklit eden iki eski hastalık, HIV ve diş hekiminin elindeki kemik. Her maddeden sonra telefondan iki soru: biri tanıya, biri tedaviye ya da mikroskoba."}]})
 
 # 1 Herpes
 ana(S, Q, 1, "Herpes simpleks: ilki diş etinde, tekrarı damakta", "Herpes", [
@@ -187,17 +187,17 @@ S.append({"tip": "soru", "baslik": "Tamam mı, devam mı?", "soru": "K1", "sure"
 
 # ---------------- açılış vakası ----------------
 VAKA = ["Skuamöz hücreli karsinom", "Tüberküloz", "Travmatik ülser", "Birincil sifiliz (şankr)", "Majör aft"]
-Q.append({"id": "W1", "type": "POLL", "label": "Açılış vakası: tahminin ne?", "q": "Bu hastada en olası tanı ne?", "scored": False,
+Q.append({"id": "W1", "type": "POLL", "label": "Günün vakası: tahminin ne?", "q": "Bu hastada en olası tanı ne?", "scored": False,
           "img": I("n5-21.jpg"), "opts": VAKA, "hide": True, "t": 45})
-S.append(ADIM("Açılış vakası: dilin altında ülser", [
+S.append(ADIM("Günün vakası: dilin altında ülser", [
     M("52 yaşında erkek; 20 paket-yıl sigara", "Hastamız 52 yaşında bir erkek; yirmi paket-yıl sigara içmiş.",
-      g=[F(I("n5-21.jpg"), "Dilin alt yüzü"), {"soruIsareti": "Devamı dersin sonunda"}, {"kutu": "Tahminini telefondan gir. Cevap dersin sonunda.", "ton": "vurgu"}]),
+      g=[F(I("n5-21.jpg"), "Dilin alt yüzü"), {"soruIsareti": "Devamı 8 maddenin sonunda"}, {"kutu": "Tahmininizi telefondan girin; cevap sekiz maddenin sonunda açıklanacak.", "ton": "vurgu"}]),
     M("Dilin alt yüzünde 6 haftadır iyileşmeyen ülser", "Dilin alt yüzünde altı haftadır iyileşmeyen bir ülser var."),
     M("Ağrılı; kenarları düzensiz, hafif kabarık", "Ülser ağrılı; kenarları düzensiz ve hafif kabarık."),
     M("Aynı tarafta boyunda 1,5 cm lenf nodu", "Aynı tarafta boyunda bir buçuk santimetrelik, ele gelen bir lenf nodu var."),
-    M("Protez yok, keskin diş yok; ağzını ısırmıyor", "Protezi yok, ülserin yanında keskin bir diş yok, ağzını ısırmıyor. Tahmininizi telefondan girin; cevabı dersin sonunda açacağım."),
+    M("Protez yok, keskin diş yok; ağzını ısırmıyor", "Protezi yok, ülserin yanında keskin bir diş yok, ağzını ısırmıyor. Tahmininizi telefondan girin; cevabı sekiz maddenin sonunda açacağım."),
 ], soruAc="W1"))
-S.append(SORU("Açılış vakası: tahminin ne?", "W1", "Dağılımı gösteriyorum, yorum yok. Dersin sonunda hastanın söylemediği bir şeyi ve biyopsi sonucunu öğreneceğiz.", sure=35, devam=True,
+S.append(SORU("Günün vakası: tahminin ne?", "W1", "Dağılımı gösteriyorum, yorum yok. Sekiz maddenin sonunda hastanın söylemediği bir şeyi ve biyopsi sonucunu öğreneceğiz.", sure=35, devam=True,
               gorsel=[F(I("n5-21.jpg"))]))
 
 S.append({"tip": "kutular", "baslik": "Dersin planı: dört grup",
@@ -289,7 +289,7 @@ S.append(ADIM("Damağa ve yanağa bak: virüslerin ipuçları", [
 S.append(ADIM("HIV: diş eti, lenf nodu ve tümörler", [
     M("Diş eti kenarında kırmızı bant (lineer diş eti eritemi); hızlı ilerleyen nekrotizan periodontit", "HIV'li hastada diş eti kenarında plakla açıklanamayan kırmızı bir bant görülebilir: lineer diş eti eritemi. Kontrolsüz hastada nekrotizan periodontit hızla kemik kaybettirir.", g=[F(I("n7-46.jpg"), "Diş eti kenarında kırmızı bant"), F(I("n7-49.jpg"), "Nekrotizan periodontit")]),
     M("Kalıcı lenf nodu büyümesi; tükürük bezinde kistler, ağız kuruluğu", "Üç aydan uzun süren yaygın lenf nodu büyümesi, tükürük bezlerinde lenfoepitelyal kistler ve ağız kuruluğu da HIV'in baş-boyun bulguları."),
-    M("Lenfoma riski artar: ağızda kırmızı, ülserli kitle", "Kaposi sarkomundan sonra riski en çok artan tümör lenfoma. Ağızda hızla büyüyen kırmızı, ülserli bir kitle olarak görülür; 24 Kasım'ın ikinci dersinde ayrıntısı.", g=F(I("n7-45.jpg"), "HIV ile ilişkili lenfoma")),
+    M("Lenfoma riski artar: ağızda kırmızı, ülserli kitle", "Kaposi sarkomundan sonra riski en çok artan tümör lenfoma. Ağızda hızla büyüyen kırmızı, ülserli bir kitle olarak görülür; ayrıntısı ikinci derste.", g=F(I("n7-45.jpg"), "HIV ile ilişkili lenfoma")),
     M("Bir aydan uzun süren herpes, HPV siğilleri, büyük aftlar: hepsi biyopsiye değer", "Bir aydan uzun süren herpes ülseri AIDS tanımlayan bir bulgu. Çok sayıda HPV siğili, olağandışı büyük aftlar da görülür; tedaviye yanıt vermeyen ülserde biyopsi alın, altından CMV ya da derin mantar çıkabilir."),
 ], serit=[3], opsiyonel=True))
 
@@ -309,7 +309,7 @@ S.append(ADIM("Yanıklar ve kimyasallar: diş hekiminin elindekiler", [
 ], serit=[4]))
 
 S.append(ADIM("Anestezik nekrozu ve kanser tedavisinin izleri", [
-    M("Damağa hızlı, bol anestezik: birkaç gün sonra sınırlı, derin, yavaş iyileşen ülser", "Kemiğe sıkı yapışık damak mukozasına hızlı ve bol anestezik verilirse, özellikle adrenalinliyse, birkaç gün sonra sınırlı, derin bir ülser çıkar ve yavaş iyileşir. Geçen haftaki nekrotizan sialometaplaziyi hatırlayın.", ust="Anestezik", g=F(I("r_anestezik.jpg"), "Damakta enjeksiyon yerinde ülser")),
+    M("Damağa hızlı, bol anestezik: birkaç gün sonra sınırlı, derin, yavaş iyileşen ülser", "Kemiğe sıkı yapışık damak mukozasına hızlı ve bol anestezik verilirse, özellikle adrenalinliyse, birkaç gün sonra sınırlı, derin bir ülser çıkar ve yavaş iyileşir. Tükürük bezi dersindeki nekrotizan sialometaplaziyi hatırlayın.", ust="Anestezik", g=F(I("r_anestezik.jpg"), "Damakta enjeksiyon yerinde ülser")),
     M("Kemoterapi ve ışın: mukozit, kanama, tat kaybı, kandida ve herpes", "Kemoterapi ve ışın tümörle birlikte ağız mukozasını da yaralar: mukozit, kanama, tat kaybı; kandida ve herpes kolay yerleşir.", ust="Kanser tedavisi", g=F(I("n8-22.jpg"), "Işın mukoziti", sigdir=True)),
     M("Işın tükürük bezini kurutur: diş boyunlarında hızlı çürük; flor ve sıkı takip", "Işın tükürük bezlerini kurutur; kuruluk diş boyunlarında hızlı, yaygın çürük yapar. Bu çürüğün nedeni ışının dişe değil, tükürüğe etkisi. Flor ve sık kontrol.", g=F(I("n8-24.jpg"), "Işın sonrası boyun çürükleri")),
     M("Çiğneme kaslarında fibroz: ağız açılamaz (trismus)", "Çiğneme kaslarında fibroz gelişirse ağız açılmaz; trismus. Egzersiz erken başlanır."),
@@ -330,14 +330,14 @@ Q.append({"id": "W4", "type": "MATCH", "label": "Patolog gibi düşün", "scored
 S.append(SORU("Patolog gibi düşün", "W4", "Bugünkü dört hastalığın mikroskobu. Eşleştirin. (Sonuç.) Herpes balonlaşma, tüberküloz kazeöz granülom, mukor bölmesiz hifa, aktinomikoz ışınsal koloni.", sure=55))
 
 # ---------------- vakaya dönüş ----------------
-S.append(ADIM("Açılış vakası: hastanın söylemediği", [
-    M("İki aydır öksürüyor; geceleri terliyor, 5 kg vermiş", "Dersin başındaki hastaya döndük. Sorunca anlattı: iki aydır öksürüyor, geceleri terliyor ve beş kilo vermiş.", g=F(I("n5-21.jpg"), "Dilin alt yüzünde ülser")),
+S.append(ADIM("Günün vakası: hastanın söylemediği", [
+    M("İki aydır öksürüyor; geceleri terliyor, 5 kg vermiş", "Günün vakasına döndük. Sorunca anlattı: iki aydır öksürüyor, geceleri terliyor ve beş kilo vermiş.", g=F(I("n5-21.jpg"), "Dilin alt yüzünde ülser")),
     M("Ülserden insizyonel biyopsi: kazeöz nekrozlu granülomlar, Langhans dev hücreleri", "Ülserin kenarından insizyonel biyopsi alındı. Rapor: kazeöz nekrozlu granülomlar ve Langhans dev hücreleri; displazi ve karsinom yok.", g=F(I("n5-25.jpg"), "Biyopsi: kazeöz granülom")),
     M("Ziehl-Neelsen boyasında tek tük kırmızı basil", "Ziehl-Neelsen boyasında tek tük kırmızı basil görüldü.", g=F(I("n5-26.jpg"), "Ziehl-Neelsen")),
 ], ))
 Q.append({"id": "W5", "type": "POLL", "label": "Vakaya dönüş: şimdi ne diyorsun?", "q": "Öksürük, gece terlemesi ve biyopsi sonucundan sonra en olası tanı?", "scored": False,
           "img": I("n5-21.jpg"), "opts": VAKA, "a": 1, "compare": "W1", "t": 45})
-S.append(SORU("Vakaya dönüş: şimdi ne diyorsun?", "W5", "Aynı soru, aynı şıklar. Ders başındaki tahminle şimdiki dağılımı karşılaştırıyorum.", sure=35, gorsel=[F(I("n5-25.jpg"))]))
+S.append(SORU("Vakaya dönüş: şimdi ne diyorsun?", "W5", "Aynı soru, aynı şıklar. Ders başındaki tahmininizle şimdiki dağılımı karşılaştırıyorum.", sure=35, gorsel=[F(I("n5-25.jpg"))]))
 S.append(ADIM("Tanı: tüberküloz", [
     M("Yer ve görünüm: dilde kronik, ağrılı ülser + lenf nodu: kanseri taklit eder", "Kanıtları sırayla koyalım. Dilde kronik, ağrılı ülser ve lenf nodu: ilk akla gelen karsinomdu ve biyopsi bunun için alındı.", ust="Klinik", g=F(I("l17-37.jpg"), "Dilde tüberküloz ülseri")),
     M("Öykü: öksürük, gece terlemesi, kilo kaybı: akciğer tüberkülozu", "Öykü akciğeri gösteriyor: öksürük, gece terlemesi, kilo kaybı. Ağız lezyonu akciğerdeki hastalıktan ikincil.", ust="Öykü"),
@@ -359,7 +359,36 @@ S.append({"tip": "kaynaklar", "baslik": "Kaynaklar ve evde tekrar", "sure": 10,
           "not": "Kaynaklar burada. Evde tekrar için quiz: Neville'in örnek sınav soruları Türkçe, cevap açıklamalı. Şimdi kısa ara; ikinci ders hematolojik hastalıklar. İkinci derse geçince telefondaki 'Sıradaki derse geç' düğmesine dokunun."})
 
 D = {"id": "M5", "baslik": "Ağız ve Çevre Dokularını Etkileyen Enfeksiyonlar ve Çevresel Yaralanmalar", "kisa": "Enfeksiyonlar ve Yaralanmalar",
-     "tarih": "24 Kasım 2026", "surum": "1", "cerceve": "Dört grup: bakteri, mantar ve parazit, virüs, yaralanma", "serit": SER,
+     "tarih": "1 Aralık 2026", "surum": "1", "cerceve": "Dört grup: bakteri, mantar ve parazit, virüs, yaralanma", "serit": SER,
      "cta": "Sınava kadar isteyen Neville'in örnek sorularını Türkçe quiz olarak çözsün: olgunak.github.io/lam-basinda/quiz.",
      "quiz": "../quiz/#ey", "sorular": Q, "slaytlar": S}
+B = {
+ 1: ("Herpeste tedavi", MCQ("B1", "Ana madde 1: herpeste tedavi", "Ateşli, diş etleri şiş ve ağızda yaygın ülserleri olan 3 yaşında çocuk; belirtiler 2 gün önce başlamış. En uygun yaklaşım?",
+     ["Geniş spektrumlu antibiyotik", "Topikal steroid", "İlk 3 günde başlandığı için asiklovir; sıvı ve ağrı kontrolü", "Diş eti biyopsisi", "Ülserleri gümüş nitratla dağlamak"], 2,
+     "Primer herpetik gingivostomatitte asiklovir ilk 3 günde başlanırsa süreyi ve virüs saçılımını kısaltır; asıl tedavi sıvı ve ağrı kontrolüdür. Steroid virüsü yayar, antibiyotik etkisizdir.")),
+ 2: ("Kandidada sonraki adım", MCQ("B2", "Ana madde 2: kandidada sonraki adım", "Yanakta silinmeyen beyaz plak, 2 haftalık antifungal tedaviden sonra tamamen geçmedi. Sonraki adım?",
+     ["Antifungali 6 ay sürdürmek", "Klorheksidinle izlem", "Biyopsi", "Lazerle biyopsisiz buharlaştırmak", "Bir yıl sonra kontrol"], 2,
+     "Antifungalle geçmeyen silinmeyen beyaz plak lökoplaki ya da displazi olabilir; biyopsi alınır. Mikroskopta hifalar PAS ile görülür.")),
+ 3: ("Mukormikozda tedavi", MCQ("B3", "Ana madde 3: mukormikozda tedavi", "Biyopsiyle mukormikoz tanısı konan diyabetik hastada tedavi?",
+     ["Oral flukonazol", "Uzun süreli penisilin", "Kültür sonucunu bekleyip izlem", "Geniş cerrahi debridman, yüksek doz amfoterisin B ve diyabetin düzeltilmesi", "Yalnız hiperbarik oksijen"], 3,
+     "Mukormikoz acildir: ölü doku geniş debridmanla çıkarılır, amfoterisin B verilir ve ketoasidoz düzeltilir. Tedaviye rağmen hastaların %40–50'si ölür.")),
+ 4: ("Aktinomikozda mikroskop", MCQ("B4", "Ana madde 4: aktinomikozda mikroskop", "Çene açısındaki fistülden gelen akıntıda sarı granüller var. Biyopside ne beklenir?",
+     ["Kazeöz nekrozlu granülom", "Nötrofillerle çevrili, ışınsal dallanan bakteri kolonisi", "Geniş, bölmesiz hifalar", "Çok çekirdekli epitel hücreleri", "Plazma hücresinden zengin iltihap"], 1,
+     "Sülfür granülleri Actinomyces kolonileridir: ortası mor, kenarı ışınsal; çevresinde nötrofiller. Tedavi uzun süreli penisilin ve drenajdır.")),
+ 5: ("Tüberkülozda biyopsi", MCQ("B5", "Ana madde 5: tüberkülozda biyopsi", "Dil ülserinin biyopsisinde kazeöz granülom var, Ziehl-Neelsen boyasında basil görülmedi. Doğru yorum?",
+     ["Tüberküloz dışlanır", "Tanı skuamöz hücreli karsinomdur", "Hasta yalnız izlenir", "Sarkoidoz kesinleşir", "Basil görülmemesi TB'yi dışlamaz; kültür, moleküler test ve akciğer grafisi istenir"], 4,
+     "Ziehl-Neelsen basili olguların ancak %27–60'ında gösterir. Kazeöz granülomda TB araştırması sürer; kültür için taze doku gerekir.")),
+ 6: ("Sifiliste hasta yönetimi", MCQ("B6", "Ana madde 6: sifiliste hasta yönetimi", "İkincil sifilizin ağızdaki müköz plakları için doğru olan hangisidir?",
+     ["Bulaştırıcı değildir", "En bulaştırıcı evredir; eldivensiz dokunulmaz, hasta seroloji ve penisilin tedavisi için yönlendirilir", "Antifungalle geçer", "Cerrahi olarak çıkarılır", "Kalıcıdır, kendiliğinden geçmez"], 1,
+     "Müköz plaklarda spiroket boldur; hasta bu evrede en bulaştırıcıdır. Tanı serolojiyle konur, tedavi penisilindir.")),
+ 7: ("HIV düşündüren bulgu", MCQ("B7", "Ana madde 7: HIV düşündüren bulgu", "Sağlıklı görünen 24 yaşında hastada dil kenarında silinmeyen, dikey çizgili beyaz plak var. En doğru yaklaşım?",
+     ["Antifungal verip izlemek", "Lazerle çıkarmak", "Normal varyasyon sayıp bırakmak", "Bağışıklık baskılanmasını düşünüp HIV testi önermek", "Biyopsiyi 6 ay ertelemek"], 3,
+     "Dil kenarında silinmeyen, dikey çizgili plak kıllı lökoplakidir (EBV) ve bağışıklık baskılanmasına işaret eder; HIV testi önerilir.")),
+ 8: ("Osteonekrozdan korunma", MCQ("B8", "Ana madde 8: osteonekrozdan korunma", "Kemik metastazı için damardan zoledronik asit başlanacak meme kanseri hastası diş hekimine geliyor. En doğru plan?",
+     ["Kurtarılamayacak dişleri ilaç başlamadan çekmek, ağzı tedaviye hazırlamak", "İlaç başladıktan sonra gereken çekimleri yapmak", "Bütün dişleri çekmek", "Antibiyotik vererek her çekimi güvenle yapmak", "Diş muayenesine gerek görmemek"], 0,
+     "Antirezorptif ilaçtan ve ışından önce ağız temizlenir; sorunlu dişler önce çekilir. Tedavi başladıktan sonra her çekim osteonekroz riski taşır.")),
+}
+yeni_akis(D, "Ağızdaki enfeksiyon ve yaralanmaların çoğu yerinden ve öyküsünden tanınır; iki haftada iyileşmeyen lezyonu biyopsi kanserden ve granülomdan ayırır.",
+          "Her hastalıkta üç soru soracağız: ağızda nerede, kimde ve mikroskopta ne görülür?",
+          "Önce yer ve öykü: hasta kim, ne kullanıyor, nerede çıkmış? İyileşmeyen lezyonda biyopsi; enfeksiyon düşünüyorsan bir parça taze kültüre.", B)
 yaz(D)
