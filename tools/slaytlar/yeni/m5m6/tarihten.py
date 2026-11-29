@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """M5 ve M6'ya "Tarihten" adımları (ünlüler, komik/ilginç hikâyeler).
 
-Görseller Wikimedia Commons'tan, kamu malı ya da açık lisanslı; lisans ve
+Görsellerin çoğu Wikimedia Commons'tan; Togo görsellerini Olgun koydu. Yazar ve
 yazar bilgisi her görselin yazısında. Bu modül idempotenttir: önce kendi
 eklediklerini siler, sonra yeniden ekler. ders.yaz() kaydetmeden önce çağırır;
 tek başına da çalışır:  python3 tarihten.py
@@ -51,8 +51,8 @@ EKLER = {
         "Japonlar Portekiz hastalığı. Bizdeki 'frengi' de aynı mantıktan: Frenk, yani Avrupalı demek; Osmanlıca metinlerde "
         "'frengi illeti' diye geçer. Yani kimse 'bizim hastalığımız' demedi. Bu resim 1496 tarihli, sifilizin bilinen ilk "
         "tasvirlerinden biri, Dürer'e atfedilir: deride yaygın döküntülü bir adam. İkincil sifilizin döküntüsünü hatırlayın.",
-        [F("img/M5/w_durer_1496.jpg", "1496 tarihli gravür, Dürer'e atfedilir: sifilizin bilinen ilk tasvirlerinden · Kamu malı"),
-         F("img/M5/w_sifiliz_afis.jpg", "ABD halk sağlığı afişi, 1930'lar: 'Sifiliz… on kişiden altısı iyileşti' · Kamu malı")], sure=24)],
+        [F("img/M5/w_durer_1496.jpg", "1496 tarihli gravür, Dürer'e atfedilir: sifilizin bilinen ilk tasvirlerinden"),
+         F("img/M5/w_sifiliz_afis.jpg", "ABD halk sağlığı afişi, 1930'lar: 'Sifiliz… on kişiden altısı iyileşti'")], sure=24)],
 
     ("M5", "HIV: ilk bulgu"): [T(
         "1990, Florida: diş hekimi David Acer'ın 6 hastasında onunkine çok yakın HIV. Sağlık çalışanından hastaya bulaşın belgelenen ilk olgusu sayılır; yol hâlâ bilinmiyor",
@@ -62,7 +62,7 @@ EKLER = {
         "virüsü genetik olarak Acer'ınkine çok yakın çıktı. Dava, sağlık çalışanından hastaya HIV bulaşmasının belgelenen ilk "
         "olgusu sayılır. Ama dikkat: nasıl bulaştığı hiç anlaşılamadı ve sonuç sonradan tartışıldı. Bu dava, eldiven, maske ve "
         "alet sterilizasyonu kurallarının sıkılaşmasında etkili oldu. Ders: her hastaya aynı standart önlem.",
-        [F("img/M5/w_hiv_tem.jpg", "Lenfositten tomurcuklanan HIV (yeşil), elektron mikroskobu · CDC, kamu malı"),
+        [F("img/M5/w_hiv_tem.jpg", "Lenfositten tomurcuklanan HIV (yeşil), elektron mikroskobu · CDC"),
          K("Kanıt: virüs dizileri benzer · Bulaş yolu: hâlâ bilinmiyor")], sure=26)],
 
     ("M5", "Işın ve ilaç"): [T(
@@ -73,8 +73,8 @@ EKLER = {
         "Şu reklama bakın: aynı şirket kibritlerinin 'üreten işçiye zararsız' olduğunu yazıyor. İşin bize bakan yanı: 2008'de "
         "Robert Marx, fosfor buharının vücutta bisfosfonata benzeyen bileşikler oluşturduğunu öne sürdü. Yüz yıl arayla aynı "
         "hastalık: bir zamanlar kibrit işçisinde, bugün bisfosfonat alan hastada.",
-        [F("img/M5/w_fosfor_cene.jpg", "19. yüzyıl tıp kitabından fosfor nekrozu çizimi · Kamu malı"),
-         F("img/M5/w_bryant_may.jpg", "Bryant & May reklamı, 1897: 'üreten işçiye zararsız' · Kamu malı")], sure=26)],
+        [F("img/M5/w_fosfor_cene.jpg", "19. yüzyıl tıp kitabından fosfor nekrozu çizimi"),
+         F("img/M5/w_bryant_may.jpg", "Bryant & May reklamı, 1897: 'üreten işçiye zararsız'")], sure=26)],
 
     ("M5", "Deri ve boğaz"): [T(
         "1925, Alaska: Nome'da difteri salgını. Antitoksin 20 sürücü ve yaklaşık 150 köpekle 1.085 km taşındı. Heykeli Balto'ya diktiler, en uzun etabı Togo koştu",
@@ -84,8 +84,8 @@ EKLER = {
         "en tehlikeli etabı, donmuş denizin üstünden, Leonhard Seppala'nın lider köpeği Togo koştu; yaklaşık 400 kilometre. "
         "Hikâye 2019'da 'Togo' adlı filme de konu oldu. Difteri bugün aşıyla nadir; ama boğazda gri zar görürseniz aklınıza "
         "bu kızaklar gelsin.",
-        [F("img/M5/w_togo_takim.jpg", "Seppala'nın köpekleri, 1924–25; en soldaki Togo · Carrie McLain Müzesi, CC0"),
-         F("img/M5/w_balto_heykel.jpg", "Central Park'taki Balto heykeli · Kamu malı")], sure=24)],
+        [dict(F("img/M5/leonhard-seppala-with-dogs-mx1s52pt.jpg", "Seppala'nın köpekleri, 1924–25; en soldaki Togo · Carrie McLain Müzesi, CC0"), sigdir=True, konum="0% 50%"),
+         {"foto": "img/M5/togo-film-suare-dergi--mx1s6gc2.jpg", "yazi": "TOGO film afişi"}], sure=24)],
 
     ("M5", "Parazitler"): [T(
         "Toksoplazma fareyi kediye âşık eder: kedi kokusu, korku yerine cinsel uyarılma bölgelerini çalıştırır. Üstelik enfekte erkek fare dişilere daha çekici gelir",
@@ -97,7 +97,7 @@ EKLER = {
         "arasında cinsel yolla da geçiyor. İnsan tarafında da merak uyandıran bulgular var: Danimarka'da 16 binden fazla kadında "
         "enfeksiyon, kendi işini kurma olasılığının biraz yüksek olmasıyla ilişkili bulundu. İlişki, neden değil; ama kedinizi "
         "sevmeye devam edin, gebeler kum kabını temizlemesin.",
-        [F("img/M5/w_toxo_dongu.jpg", "Toxoplasma yaşam döngüsü: kedi son konak · CDC, kamu malı"),
+        [F("img/M5/w_toxo_dongu.jpg", "Toxoplasma yaşam döngüsü: kedi son konak · CDC"),
          K("Fare beyninde kedi kokusu = korku yerine çekim")], sure=28)],
 
     ("M6", "Miyeloproliferatif"): [T(
@@ -107,7 +107,7 @@ EKLER = {
         "parasını ödeyemeyince 2004'te Hindistan'dan kat kat ucuz jenerik imatinib getirmeye başladı ve binden fazla hastaya "
         "ulaştırdı. Kaçakçılıkla yargılandı, hastalar onun için dilekçe yazdı, dava düştü. Hikâyesi 2018'de 'Dying to Survive' "
         "filmi oldu, Çin'de çok büyük gişe yaptı ve tartışma ilaç fiyatı yasalarının değişmesine katkıda bulundu.",
-        [F("img/M6/w_philadelphia.jpg", "t(9;22): Philadelphia kromozomu, KML · AFIP, kamu malı"),
+        [F("img/M6/w_philadelphia.jpg", "t(9;22): Philadelphia kromozomu, KML · AFIP"),
          F("img/M6/w_imatinib.jpg", "İmatinib molekülü: BCR-ABL'yi kilitler · CC0")], sure=24)],
 
     ("M6", "Multipl miyelom"): [T(
@@ -135,12 +135,12 @@ EKLER = {
 
 # Var olan maddeye eklenen ek görseller: (ders, başlık başı, madde 'ust') -> görsel
 EK_GORSEL = {
-    ("M5", "Sifiliz", "Birincil"): F("img/M5/w_dil_sankr_cdc.jpg", "Dilde birincil şankr · CDC, kamu malı"),
+    ("M5", "Sifiliz", "Birincil"): F("img/M5/w_dil_sankr_cdc.jpg", "Dilde birincil şankr · CDC"),
 }
 
 KAYNAK_SATIRI = {
-    "M5": "Tarihten görselleri Wikimedia Commons'tan, kamu malı ya da açık lisanslı (CC0, CC BY 3.0/4.0); her görselin altında yazar ve lisans.",
-    "M6": "Tarihten görselleri Wikimedia Commons'tan, kamu malı ya da açık lisanslı (CC0, CC BY-SA 2.0/3.0); her görselin altında yazar ve lisans.",
+    "M5": "Tarihten görselleri: Wikimedia Commons.",
+    "M6": "Tarihten görselleri: Wikimedia Commons.",
 }
 
 
@@ -155,8 +155,11 @@ def ekle(D):
             for (d, bas, ust), g in EK_GORSEL.items():
                 if d == ders and s["baslik"].startswith(bas):
                     for m in s["maddeler"]:
-                        if m.get("ust") == ust and all(x.get("foto") != g["foto"] for x in m.get("gorsel", [])):
-                            m.setdefault("gorsel", []).append(dict(g))
+                        if m.get("ust") == ust:
+                            gs = m.setdefault("gorsel", [])
+                            for x in gs:
+                                if x.get("foto") == g["foto"]: x.update(g)
+                            if all(x.get("foto") != g["foto"] for x in gs): gs.append(dict(g))
         if s.get("tip") == "kaynaklar" and ders in KAYNAK_SATIRI:
             s["maddeler"] = [m for m in s["maddeler"] if not m.startswith("Tarihten görselleri")] + [KAYNAK_SATIRI[ders]]
     return D

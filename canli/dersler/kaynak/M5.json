@@ -946,7 +946,7 @@
       },
       {
        "foto": "img/M5/w_dil_sankr_cdc.jpg",
-       "yazi": "Dilde birincil şankr · CDC, kamu malı"
+       "yazi": "Dilde birincil şankr · CDC"
       }
      ]
     },
@@ -994,12 +994,12 @@
      "gorsel": [
       {
        "foto": "img/M5/w_durer_1496.jpg",
-       "yazi": "1496 tarihli gravür, Dürer'e atfedilir: sifilizin bilinen ilk tasvirlerinden · Kamu malı",
+       "yazi": "1496 tarihli gravür, Dürer'e atfedilir: sifilizin bilinen ilk tasvirlerinden",
        "sigdir": true
       },
       {
        "foto": "img/M5/w_sifiliz_afis.jpg",
-       "yazi": "ABD halk sağlığı afişi, 1930'lar: 'Sifiliz… on kişiden altısı iyileşti' · Kamu malı",
+       "yazi": "ABD halk sağlığı afişi, 1930'lar: 'Sifiliz… on kişiden altısı iyileşti'",
        "sigdir": true
       }
      ]
@@ -1085,7 +1085,7 @@
      "gorsel": [
       {
        "foto": "img/M5/w_hiv_tem.jpg",
-       "yazi": "Lenfositten tomurcuklanan HIV (yeşil), elektron mikroskobu · CDC, kamu malı"
+       "yazi": "Lenfositten tomurcuklanan HIV (yeşil), elektron mikroskobu · CDC"
       },
       {
        "kutu": "Kanıt: virüs dizileri benzer · Bulaş yolu: hâlâ bilinmiyor",
@@ -1530,8 +1530,8 @@
       {
        "foto": "img/M5/leonhard-seppala-with-dogs-mx1s52pt.jpg",
        "yazi": "Seppala'nın köpekleri, 1924–25; en soldaki Togo · Carrie McLain Müzesi, CC0",
-       "konum": "0% 50%",
-       "sigdir": true
+       "sigdir": true,
+       "konum": "0% 50%"
       },
       {
        "foto": "img/M5/togo-film-suare-dergi--mx1s6gc2.jpg",
@@ -1800,7 +1800,7 @@
      "gorsel": [
       {
        "foto": "img/M5/w_toxo_dongu.jpg",
-       "yazi": "Toxoplasma yaşam döngüsü: kedi son konak · CDC, kamu malı",
+       "yazi": "Toxoplasma yaşam döngüsü: kedi son konak · CDC",
        "sigdir": true
       },
       {
@@ -2235,7 +2235,7 @@
     "Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology.* 5. baskı. Elsevier; 2024. Bölüm 5–8: bakteri, mantar ve protozoon, virüs enfeksiyonları; fiziksel ve kimyasal yaralanmalar.",
     "Laskaris G. *Color Atlas of Oral Diseases.* 4. baskı. Thieme; 2017. (Klinik fotoğraflar)",
     "Kahyaoğlu Akkaya Z. Ağız ve çevre dokularını etkileyen enfeksiyon hastalıkları ve çevresel yaralanmalar. Fakülte ders notu (sıra ve bazı görseller).",
-    "Tarihten görselleri Wikimedia Commons'tan, kamu malı ya da açık lisanslı (CC0, CC BY 3.0/4.0); her görselin altında yazar ve lisans."
+    "Tarihten görselleri: Wikimedia Commons."
    ],
    "quizMetni": "Neville'in bölüm 5–8 örnek sınav soruları, Türkçe, cevap açıklamalı.",
    "quizAdres": "olgunak.github.io/lam-basinda/quiz",

@@ -47,10 +47,10 @@ Kod: `tools/slaytlar/yeni/m5m6/tarihten.py` (ders.yaz() her üretimde ekler). G�
 | M5 · Sifiliz | Herkes komşusunu suçladı; "frengi" = Frenk | Dürer'e atfedilen 1496 gravürü; WPA afişi; dilde şankr (CDC) | — |
 | M5 · HIV | Acer davası, 6 hasta, bulaş yolu bilinmiyor | HIV TEM (CDC) | CDC MMWR 1990–91; Wikipedia |
 | M5 · Osteonekroz | Fosfor çenesi, 1888 kibritçi kızlar grevi, Marx 2008 | 19. yy çizimi; Bryant & May 1897 reklamı | Marx, JOMS 2008 |
-| M5 · Deri ve boğaz | 1925 Nome serum koşusu, Balto heykeli, asıl yük Togo'da | Seppala'nın köpekleri (CC0, Seppala kadraj dışı); Balto heykeli | — |
+| M5 · Deri ve boğaz | 1925 Nome serum koşusu, Balto heykeli, asıl yük Togo'da | Seppala ve köpekleri; Togo film afişi (Olgun ekledi) | — |
 | M5 · Parazitler (opsiyonel) | Toksoplazma: kedi kokusu cinsel uyarılma devresini çalıştırır; enfekte erkek fare daha çekici | CDC yaşam döngüsü | House, Vyas, Sapolsky PLoS One 2011; Dass ve ark. PLoS One 2011 |
 | M6 · Miyelom | Colin Powell, aşılıyken COVID'den ölüm | Kemik iliği yayması (CC BY-SA 3.0) | — |
 | M6 · Miyeloproliferatif | Lu Yong, jenerik imatinib, "Dying to Survive" | Philadelphia kromozomu (AFIP); imatinib (CC0) | — |
 | M6 · Hodgkin | Fox 1926: Hodgkin'in saklanan 3 olgusundan biri NHL | Reed-Sternberg (Ed Uthman, CC BY-SA 2.0) | Fox, Ann Med Hist 1926; Proc (Bayl Univ Med Cent) PMC1255947 |
 
-Elenen: Togo film afişi (telifli). Kişi fotoğrafı yok (Kafka, Powell, Seppala yüzü).
+Görsel altlarında "kamu malı" yazmıyoruz (Olgun istemedi).
