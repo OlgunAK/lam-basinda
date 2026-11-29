@@ -103,6 +103,7 @@ def ana(slaytlar, sorular, no, baslik, soru_baslik, maddeler, q):
 
 
 def yaz(ders):
+    import tarihten; tarihten.ekle(ders)
     p = os.path.join(REPO, "canli", "dersler", "kaynak", ders["id"] + ".json")
     json.dump(ders, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     # varlık denetimi

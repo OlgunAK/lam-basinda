@@ -883,6 +883,22 @@
        "yazi": "Ziehl-Neelsen: kırmızı basiller"
       }
      ]
+    },
+    {
+     "metin": "Kafka'yı tüberküloz öldürdü: hastalık gırtlağa yayılınca yutamadı, açlıktan öldü. Son düzelttiği kitap: 'Açlık Sanatçısı'",
+     "sure": 24,
+     "not": "Tarihten bir not. Franz Kafka 1917'de akciğer tüberkülozuna yakalandı; 1924 baharında hastalık gırtlağına yayıldı. Gırtlak o kadar şişti ki yiyip içemedi, susuzluk çekti; konuşamadığı için kâğıda yazarak anlaştı. Viyana yakınındaki Kierling sanatoryumunda, 3 Haziran 1924'te, 40 yaşında öldü. Acı tesadüf şu: son haftalarında düzelttiği kitabın adı 'Açlık Sanatçısı'ydı, aç kalarak gösteri yapan bir adamın öyküsü. Kitap o öldükten sonra çıktı. Ağızda ve gırtlakta tüberküloz ağrılı ülser yapar; yutmayı neden bu kadar zorlaştırdığını hatırlatan bir hikâye.",
+     "ust": "Tarihten",
+     "gorsel": [
+      {
+       "foto": "img/M5/w_kafka_hungerkunstler.jpg",
+       "yazi": "Ein Hungerkünstler, ilk baskı 1924 · Foto: H.-P. Haack, CC BY 3.0"
+      },
+      {
+       "kutu": "Gırtlak tüberkülozu: yutmak dayanılmaz acı verir",
+       "ton": "pembe"
+      }
+     ]
     }
    ],
    "yazi": 40,
@@ -927,6 +943,10 @@
       {
        "foto": "img/M5/n5-7.jpg",
        "yazi": "Şankr: yanakta ülserli kitle"
+      },
+      {
+       "foto": "img/M5/w_dil_sankr_cdc.jpg",
+       "yazi": "Dilde birincil şankr · CDC, kamu malı"
       }
      ]
     },
@@ -963,6 +983,24 @@
       {
        "foto": "img/M5/n5-17.jpg",
        "yazi": "Damar çevresinde plazma hücreleri"
+      }
+     ]
+    },
+    {
+     "metin": "Herkes başkasını suçladı: İtalyan'a göre Fransız hastalığı, Fransız'a göre İtalyan, Rus'a göre Polonya, Japon'a göre Portekiz. Bizdeki adı 'frengi': Frenk'ten gelen",
+     "sure": 24,
+     "not": "Tarihten, biraz da komik bir not. Sifiliz 1490'ların sonunda Avrupa'ya yayıldığında her ülke onu komşusuna yıktı. İtalyanlar Fransız hastalığı dedi, Fransızlar İtalyan ya da Napoli hastalığı, Ruslar Polonya hastalığı, Hintliler ve Japonlar Portekiz hastalığı. Bizdeki 'frengi' de aynı mantıktan: Frenk, yani Avrupalı demek; Osmanlıca metinlerde 'frengi illeti' diye geçer. Yani kimse 'bizim hastalığımız' demedi. Bu resim 1496 tarihli, sifilizin bilinen ilk tasvirlerinden biri, Dürer'e atfedilir: deride yaygın döküntülü bir adam. İkincil sifilizin döküntüsünü hatırlayın.",
+     "ust": "Tarihten",
+     "gorsel": [
+      {
+       "foto": "img/M5/w_durer_1496.jpg",
+       "yazi": "1496 tarihli gravür, Dürer'e atfedilir: sifilizin bilinen ilk tasvirlerinden · Kamu malı",
+       "sigdir": true
+      },
+      {
+       "foto": "img/M5/w_sifiliz_afis.jpg",
+       "yazi": "ABD halk sağlığı afişi, 1930'lar: 'Sifiliz… on kişiden altısı iyileşti' · Kamu malı",
+       "sigdir": true
       }
      ]
     }
@@ -1038,6 +1076,22 @@
      "sure": 14,
      "not": "Akılda kalsın: genç ve sağlıklı görünen birinde açıklanamayan kandida, kıllı lökoplaki, Kaposi sarkomu ya da hızlı ilerleyen nekrotizan periodontit görürseniz HIV'i düşünün ve test önerin. Tanıyı ilk koyan diş hekimi olabilir.",
      "ust": "Akılda kalsın"
+    },
+    {
+     "metin": "1990, Florida: diş hekimi David Acer'ın 6 hastasında onunkine çok yakın HIV. Sağlık çalışanından hastaya bulaşın belgelenen ilk olgusu sayılır; yol hâlâ bilinmiyor",
+     "sure": 26,
+     "not": "Tarihten, doğrudan mesleğimizden bir hikâye. David Acer Florida'da diş hekimiydi; 1987 sonbaharında HIV tanısı aldı ve çalışmaya devam etti. Aralık 1987'de Kimberly Bergalis adlı genç bir kadının iki azı dişini çekti. Bergalis'te 1990'da AIDS çıktı; başka risk etkeni bulunamadı. CDC, Acer'ın hastalarından bini aşkın kişiyi taradı; sonunda altı hastanın virüsü genetik olarak Acer'ınkine çok yakın çıktı. Dava, sağlık çalışanından hastaya HIV bulaşmasının belgelenen ilk olgusu sayılır. Ama dikkat: nasıl bulaştığı hiç anlaşılamadı ve sonuç sonradan tartışıldı. Bu dava, eldiven, maske ve alet sterilizasyonu kurallarının sıkılaşmasında etkili oldu. Ders: her hastaya aynı standart önlem.",
+     "ust": "Tarihten",
+     "gorsel": [
+      {
+       "foto": "img/M5/w_hiv_tem.jpg",
+       "yazi": "Lenfositten tomurcuklanan HIV (yeşil), elektron mikroskobu · CDC, kamu malı"
+      },
+      {
+       "kutu": "Kanıt: virüs dizileri benzer · Bulaş yolu: hâlâ bilinmiyor",
+       "ton": "pembe"
+      }
+     ]
     }
    ],
    "yazi": 40,
@@ -1122,6 +1176,23 @@
      "sure": 12,
      "not": "Akılda kalsın: ışın ya da antirezorptif ilaç başlamadan önce ağız temizlenir; kurtarılamayacak dişler önce çekilir. Tedavi başladıktan sonra her çekim kemiği riske atar; hastaya ilaçlarını sormadan çekim yapmayın.",
      "ust": "Akılda kalsın"
+    },
+    {
+     "metin": "1800'ler: kibrit fabrikasında beyaz fosfor buharı çeneyi öldürdü, adı 'fosfor çenesi'. 1888'de Londra'da kibritçi kızlar greve çıktı",
+     "sure": 26,
+     "not": "Tarihten. 19. yüzyılda kibrit başı beyaz fosforla yapılıyordu. Fabrikada fosfor buharını soluyan işçilerde, özellikle dişi çürük olanlarda, çene kemiği ölüyor, açığa çıkıyor, irin akıtıyordu; halk 'phossy jaw', fosfor çenesi dedi. Temmuz 1888'de Londra'daki Bryant & May fabrikasının kadın ve genç kız işçileri, yani kibritçi kızlar, greve çıktı. Şu reklama bakın: aynı şirket kibritlerinin 'üreten işçiye zararsız' olduğunu yazıyor. İşin bize bakan yanı: 2008'de Robert Marx, fosfor buharının vücutta bisfosfonata benzeyen bileşikler oluşturduğunu öne sürdü. Yüz yıl arayla aynı hastalık: bir zamanlar kibrit işçisinde, bugün bisfosfonat alan hastada.",
+     "ust": "Tarihten",
+     "gorsel": [
+      {
+       "foto": "img/M5/w_fosfor_cene.jpg",
+       "yazi": "19. yüzyıl tıp kitabından fosfor nekrozu çizimi · Kamu malı"
+      },
+      {
+       "foto": "img/M5/w_bryant_may.jpg",
+       "yazi": "Bryant & May reklamı, 1897: 'üreten işçiye zararsız' · Kamu malı",
+       "sigdir": true
+      }
+     ]
     }
    ],
    "yazi": 40,
@@ -1446,6 +1517,23 @@
        "yazi": "Tonsilde zar"
       }
      ]
+    },
+    {
+     "metin": "1925, Alaska: Nome'da difteri salgını. Antitoksin 20 sürücü ve yaklaşık 150 köpekle 1.085 km taşındı. Heykeli Balto'ya diktiler, en uzun etabı Togo koştu",
+     "sure": 24,
+     "not": "Tarihten. Ocak 1925'te Alaska'nın Nome kasabasında difteri salgını başladı; elde antitoksin yoktu, kasaba kışın dünyadan kopuktu. Antitoksin trenle en yakın istasyona geldi, oradan 20 köpek sürücüsü ve yaklaşık 150 kızak köpeği bayrak yarışı gibi 1.085 kilometre taşıdı. Son etabı koşan Balto ünlü oldu; New York'ta Central Park'a heykeli dikildi. Ama en uzun ve en tehlikeli etabı, donmuş denizin üstünden, Leonhard Seppala'nın lider köpeği Togo koştu; yaklaşık 400 kilometre. Hikâye 2019'da 'Togo' adlı filme de konu oldu. Difteri bugün aşıyla nadir; ama boğazda gri zar görürseniz aklınıza bu kızaklar gelsin.",
+     "ust": "Tarihten",
+     "gorsel": [
+      {
+       "foto": "img/M5/w_togo_takim.jpg",
+       "yazi": "Seppala'nın köpekleri, 1924–25; en soldaki Togo · Carrie McLain Müzesi, CC0",
+       "konum": "0% 50%"
+      },
+      {
+       "foto": "img/M5/w_balto_heykel.jpg",
+       "yazi": "Central Park'taki Balto heykeli · Kamu malı"
+      }
+     ]
     }
    ],
    "serit": [
@@ -1699,6 +1787,23 @@
      "sure": 11,
      "not": "Toksoplazmozun ana konağı kedi; çiğ et yemek de bulaştırır. Sağlıklı erişkinde çoğu zaman boyunda lenf nodu büyümesi; gebelikte bebeğe geçerse körlük ve zekâ geriliği yapabilir.",
      "ust": "Toksoplazmoz"
+    },
+    {
+     "metin": "Toksoplazma fareyi kediye âşık eder: kedi kokusu, korku yerine cinsel uyarılma bölgelerini çalıştırır. Üstelik enfekte erkek fare dişilere daha çekici gelir",
+     "sure": 28,
+     "not": "Tarihten değil, bilimden komik bir not. Toksoplazma çoğalmak için kedinin bağırsağına ulaşmak zorunda. Bunun için fareyi kullanıyor: enfekte fare kedi idrarından kaçmıyor, tersine o kokuya yaklaşıyor. 2011'de Stanford'dan Sapolsky'nin ekibi baktı: enfekte farede kedi kokusu, beyinde korku devresinin yanında dişi fare kokusunun çalıştırdığı cinsel uyarılma bölgelerini de çalıştırıyor. Yani korkunun yerine bir tür çekim geliyor. Aynı yıl başka bir çalışma: enfekte erkek fareler dişilere daha çekici geliyor; dişiler enfekte erkeğin yanında belirgin daha uzun kalıyor. Parazit fareler arasında cinsel yolla da geçiyor. İnsan tarafında da merak uyandıran bulgular var: Danimarka'da 16 binden fazla kadında enfeksiyon, kendi işini kurma olasılığının biraz yüksek olmasıyla ilişkili bulundu. İlişki, neden değil; ama kedinizi sevmeye devam edin, gebeler kum kabını temizlemesin.",
+     "ust": "Tarihten",
+     "gorsel": [
+      {
+       "foto": "img/M5/w_toxo_dongu.jpg",
+       "yazi": "Toxoplasma yaşam döngüsü: kedi son konak · CDC, kamu malı",
+       "sigdir": true
+      },
+      {
+       "kutu": "Fare beyninde kedi kokusu = korku yerine çekim",
+       "ton": "pembe"
+      }
+     ]
     }
    ],
    "serit": [
@@ -2125,7 +2230,8 @@
    "maddeler": [
     "Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology.* 5. baskı. Elsevier; 2024. Bölüm 5–8: bakteri, mantar ve protozoon, virüs enfeksiyonları; fiziksel ve kimyasal yaralanmalar.",
     "Laskaris G. *Color Atlas of Oral Diseases.* 4. baskı. Thieme; 2017. (Klinik fotoğraflar)",
-    "Kahyaoğlu Akkaya Z. Ağız ve çevre dokularını etkileyen enfeksiyon hastalıkları ve çevresel yaralanmalar. Fakülte ders notu (sıra ve bazı görseller)."
+    "Kahyaoğlu Akkaya Z. Ağız ve çevre dokularını etkileyen enfeksiyon hastalıkları ve çevresel yaralanmalar. Fakülte ders notu (sıra ve bazı görseller).",
+    "Tarihten görselleri Wikimedia Commons'tan, kamu malı ya da açık lisanslı (CC0, CC BY 3.0/4.0); her görselin altında yazar ve lisans."
    ],
    "quizMetni": "Neville'in bölüm 5–8 örnek sınav soruları, Türkçe, cevap açıklamalı.",
    "quizAdres": "olgunak.github.io/lam-basinda/quiz",

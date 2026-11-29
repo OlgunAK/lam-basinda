@@ -1154,6 +1154,22 @@
      "sure": 13,
      "not": "Akılda kalsın: miyelom hastaları kemik için damardan bisfosfonat alır; ilaca bağlı çene osteonekrozu olgularının yüzde 43'ü miyelom hastası. Çekimden önce ilaçlarını sorun; mümkünse dişleri tedaviden önce elden geçirin.",
      "ust": "Akılda kalsın"
+    },
+    {
+     "metin": "Colin Powell 2021'de aşılı olduğu hâlde COVID'den öldü; miyelom tedavisi görüyordu. Miyelom antikor yapan hücreyi bozar: aşı yanıtı zayıf kalır",
+     "sure": 22,
+     "not": "Tarihten, yakın tarihten. ABD'nin eski dışişleri bakanı Colin Powell Ekim 2021'de COVID komplikasyonlarından öldü; aşının tüm dozlarını olmuştu. Haberlerde 'aşı işe yaramadı' tartışması çıktı; ama Powell multipl miyelom tedavisi görüyordu. Miyelomda kemik iliğini tek bir bozuk plazma hücresi klonu doldurur; sağlam plazma hücreleri, yani işe yarar antikor yapan hücreler azalır. Hem hastalık hem tedavisi bağışıklığı baskılar; aşıya yanıt zayıf kalır, enfeksiyon ağır geçer. Koltukta miyelom hastası gördüğünüzde iki şeyi düşünün: bisfosfonat ve enfeksiyon riski.",
+     "ust": "Tarihten",
+     "gorsel": [
+      {
+       "foto": "img/M6/w_miyelom_yayma.jpg",
+       "yazi": "Kemik iliği yayması: plazma hücreleri · CC BY-SA 3.0"
+      },
+      {
+       "kutu": "Tek klon çok, işe yarar antikor az: enfeksiyon ağır geçer",
+       "ton": "pembe"
+      }
+     ]
     }
    ],
    "yazi": 40,
@@ -1522,6 +1538,24 @@
      "sure": 10,
      "not": "Primer miyelofibrozda ilik fibrozlaşır, kan yapımı ilik dışına taşar: dalak büyür; nadiren alt ve üst çenenin yumuşak dokusunda kitle yapan kan yapım odakları görülür.",
      "ust": "Miyelofibroz"
+    },
+    {
+     "metin": "Lu Yong, KML hastası: imatinibi alamayınca Hindistan'dan ucuz jenerik getirdi, binden fazla hastaya ulaştırdı. Hikâyesi 'Dying to Survive' (2018) filmi oldu",
+     "sure": 24,
+     "not": "Tarihten. Philadelphia kromozomu BCR-ABL adlı bozuk bir enzim yapar; imatinib bu enzimi kilitleyen ilk akıllı ilaçtır ve KML'yi ölümcül hastalıktan kronik hastalığa çevirdi. Ama pahalıydı. Çinli tekstilci Lu Yong KML hastasıydı; ilacın parasını ödeyemeyince 2004'te Hindistan'dan kat kat ucuz jenerik imatinib getirmeye başladı ve binden fazla hastaya ulaştırdı. Kaçakçılıkla yargılandı, hastalar onun için dilekçe yazdı, dava düştü. Hikâyesi 2018'de 'Dying to Survive' filmi oldu, Çin'de çok büyük gişe yaptı ve tartışma ilaç fiyatı yasalarının değişmesine katkıda bulundu.",
+     "ust": "Tarihten",
+     "gorsel": [
+      {
+       "foto": "img/M6/w_philadelphia.jpg",
+       "yazi": "t(9;22): Philadelphia kromozomu, KML · AFIP, kamu malı",
+       "sigdir": true
+      },
+      {
+       "foto": "img/M6/w_imatinib.jpg",
+       "yazi": "İmatinib molekülü: BCR-ABL'yi kilitler · CC0",
+       "sigdir": true
+      }
+     ]
     }
    ],
    "serit": [
@@ -1658,6 +1692,22 @@
        "foto": "img/M6/r_hodgkin_ihk.jpg",
        "yazi": "Hodgkin: immünohistokimya paneli",
        "sigdir": true
+      }
+     ]
+    },
+    {
+     "metin": "Hodgkin 1832'de hastalığı çıplak gözle tanımladı. 1926'da Fox saklanan üç olgunun dokusunu mikroskopla inceledi: ikisi Hodgkin, biri non-Hodgkin lenfomaydı",
+     "sure": 26,
+     "not": "Tarihten, patolog gözüyle komik bir not. Thomas Hodgkin 1832'de, lenf nodları ve dalağı büyüyen yedi hastayı otopside çıplak gözle gördüklerine göre tanımladı. Hastalığa adını 1865'te Samuel Wilks verdi. 1926'da Herbert Fox, Guy's Hastanesi müzesinde saklanan üç olgunun dokusundan kesit alıp mikroskopla baktı: ikisi gerçekten Hodgkin lenfomaydı, biri ise bugünkü adıyla non-Hodgkin lenfoma. Yani Hodgkin hastalığının ilk olgularından biri Hodgkin değildi. Yanlış tanı mı? Tam değil: o gün mikroskop tanı aracı değildi, Reed-Sternberg hücresi ancak 1898 ile 1902 arasında tanımlandı. 2000'lerde bir ekip aynı kesitleri yeniden boyadı; Hodgkin olan iki olguda Reed-Sternberg hücreleri EBV pozitif çıktı. Ders: çıplak göz benzer görür, tanıyı mikroskop koyar.",
+     "ust": "Tarihten",
+     "gorsel": [
+      {
+       "foto": "img/M6/w_reed_sternberg.jpg",
+       "yazi": "Reed-Sternberg hücresi · Ed Uthman, CC BY-SA 2.0"
+      },
+      {
+       "kutu": "1832: çıplak göz · 1926: mikroskop · 2000'ler: EBV",
+       "ton": "pembe"
       }
      ]
     }
@@ -2026,7 +2076,8 @@
    "maddeler": [
     "Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology.* 5. baskı. Elsevier; 2024. Bölüm 13 (hematolojik hastalıklar), 17 ve 18.",
     "Laskaris G. *Color Atlas of Oral Diseases.* 4. baskı. Thieme; 2017. (Klinik fotoğraflar)",
-    "Kahyaoğlu Akkaya Z. Hematolojik ve lenfoid hastalıkların ağız ve çevre dokularına etkileri; sistemik ve nöromüsküler hastalıklar. Fakülte ders notu (sıra ve bazı görseller)."
+    "Kahyaoğlu Akkaya Z. Hematolojik ve lenfoid hastalıkların ağız ve çevre dokularına etkileri; sistemik ve nöromüsküler hastalıklar. Fakülte ders notu (sıra ve bazı görseller).",
+    "Tarihten görselleri Wikimedia Commons'tan, kamu malı ya da açık lisanslı (CC0, CC BY-SA 2.0/3.0); her görselin altında yazar ve lisans."
    ],
    "quizMetni": "Neville'in bölüm 13 örnek sınav soruları, Türkçe, cevap açıklamalı.",
    "quizAdres": "olgunak.github.io/lam-basinda/quiz",
