@@ -131,8 +131,8 @@ Slayt türleri: `kapak` (katılım ekranı), `ozet` (iki sütunlu numaralı sent
 | M2 | Mukozal Hastalıklar 2 ve Dil Hastalıkları | 27 Ekim 2026 |
 | M3 | Yumuşak Doku Hastalıkları | 17 Kasım 2026 |
 | M4 | Tükürük Bezi Hastalıkları ve Tümörleri | 17 Kasım 2026 |
-| M5 | Ağız ve Çevre Dokularını Etkileyen Enfeksiyonlar ve Çevresel Yaralanmalar | 24 Kasım 2026 |
-| M6 | Hematolojik ve Lenfoid Hastalıkların Ağız ve Çevre Dokularına Etkileri | 24 Kasım 2026 |
+| M5 | Ağız ve Çevre Dokularını Etkileyen Enfeksiyonlar ve Çevresel Yaralanmalar | 1 Aralık 2026 |
+| M6 | Hematolojik ve Lenfoid Hastalıkların Ağız ve Çevre Dokularına Etkileri | 1 Aralık 2026 |
 
 ## Klasör yapısı
 
