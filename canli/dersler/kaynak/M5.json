@@ -3,7 +3,7 @@
  "baslik": "Ağız ve Çevre Dokularını Etkileyen Enfeksiyonlar ve Çevresel Yaralanmalar",
  "kisa": "Enfeksiyonlar ve Yaralanmalar",
  "tarih": "1 Aralık 2026",
- "surum": "2",
+ "surum": "2611291458",
  "cerceve": "Dört grup: bakteri, mantar ve parazit, virüs, yaralanma",
  "serit": {
   "ad": "Dört grup",
@@ -1185,11 +1185,11 @@
      "gorsel": [
       {
        "foto": "img/M5/w_fosfor_cene.jpg",
-       "yazi": "19. yüzyıl tıp kitabından fosfor nekrozu çizimi · Kamu malı"
+       "yazi": "19. yüzyıl tıp kitabından fosfor nekrozu çizimi"
       },
       {
        "foto": "img/M5/w_bryant_may.jpg",
-       "yazi": "Bryant & May reklamı, 1897: 'üreten işçiye zararsız' · Kamu malı",
+       "yazi": "Bryant & May reklamı, 1897: 'üreten işçiye zararsız'",
        "sigdir": true
       }
      ]
@@ -1211,7 +1211,8 @@
    "ilerleme": [
     8,
     8
-   ]
+   ],
+   "gorsel": []
   },
   {
    "tip": "soru",
@@ -1222,7 +1223,8 @@
    "ilerleme": [
     8,
     8
-   ]
+   ],
+   "gorsel": []
   },
   {
    "tip": "adim",
@@ -1390,7 +1392,8 @@
    "alan": true,
    "yazi": 84,
    "aciklama": "Tamam çıkarsa çıkış biletine geçiyoruz; devam çıkarsa ayrıntılı bölüme geçiyoruz.",
-   "not": "Ana maddeler bitti. Sonucu gösteriyorum. TAMAM çıkarsa kumandada Slaytlar menüsünden 'Çıkış bileti'ne atla (sonra liderlik ve kaynaklar). DEVAM çıkarsa → ile ayrıntılı bölüme geç; bu bölüm sekiz maddeyi derinleştirir."
+   "not": "Ana maddeler bitti. Sonucu gösteriyorum. TAMAM çıkarsa kumandada Slaytlar menüsünden 'Çıkış bileti'ne atla (sonra liderlik ve kaynaklar). DEVAM çıkarsa → ile ayrıntılı bölüme geç; bu bölüm sekiz maddeyi derinleştirir.",
+   "gorsel": []
   },
   {
    "tip": "kutular",
@@ -1525,13 +1528,14 @@
      "ust": "Tarihten",
      "gorsel": [
       {
-       "foto": "img/M5/w_togo_takim.jpg",
+       "foto": "img/M5/leonhard-seppala-with-dogs-mx1s52pt.jpg",
        "yazi": "Seppala'nın köpekleri, 1924–25; en soldaki Togo · Carrie McLain Müzesi, CC0",
-       "konum": "0% 50%"
+       "konum": "0% 50%",
+       "sigdir": true
       },
       {
-       "foto": "img/M5/w_balto_heykel.jpg",
-       "yazi": "Central Park'taki Balto heykeli · Kamu malı"
+       "foto": "img/M5/togo-film-suare-dergi--mx1s6gc2.jpg",
+       "yazi": "TOGO film afişi"
       }
      ]
     }
