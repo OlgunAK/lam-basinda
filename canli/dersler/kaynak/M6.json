@@ -3,7 +3,7 @@
  "baslik": "Hematolojik ve Lenfoid Hastalıkların Ağız ve Çevre Dokularına Etkileri",
  "kisa": "Hematolojik ve Lenfoid Hastalıklar",
  "tarih": "1 Aralık 2026",
- "surum": "2611301910",
+ "surum": "2611301914",
  "cerceve": "Dört grup: kırmızı seri, kanama, beyaz seri ve lenfoid doku, sistemik hastalıklar",
  "serit": {
   "ad": "Dört grup",
@@ -709,8 +709,17 @@
      "ust": "Altın çocuk",
      "gorsel": [
       {
-       "foto": "img/M6/ekran-g-r-nt-s-2026-11-30-1906-mx3gpr3r.jpg",
+       "foto": "img/M6/ekran-g-r-nt-s-2026-11-30-1906-mx3gv78l.jpg",
        "sigdir": true
+      }
+     ]
+    },
+    {
+     "sure": 8,
+     "not": "",
+     "gorsel": [
+      {
+       "foto": "img/M6/ekran-g-r-nt-s-2026-11-30-1913-mx3gwjln.jpg"
       }
      ]
     }
