@@ -3,7 +3,7 @@
  "baslik": "Hematolojik ve Lenfoid Hastalıkların Ağız ve Çevre Dokularına Etkileri",
  "kisa": "Hematolojik ve Lenfoid Hastalıklar",
  "tarih": "1 Aralık 2026",
- "surum": "2",
+ "surum": "2611301910",
  "cerceve": "Dört grup: kırmızı seri, kanama, beyaz seri ve lenfoid doku, sistemik hastalıklar",
  "serit": {
   "ad": "Dört grup",
@@ -701,6 +701,18 @@
      "sure": 12,
      "not": "Akılda kalsın: genişlemiş çene ve malokluzyonu olan çocukta talasemiyi sorun. Bu hastalar sık kan alır ve demir şelatörü kullanır; ilk dersten hatırlayın, demir şelatörü mukormikoz riskini artırır.",
      "ust": "Akılda kalsın"
+    },
+    {
+     "metin": "Talasemi majör ve diyabet",
+     "sure": 8,
+     "not": "",
+     "ust": "Altın çocuk",
+     "gorsel": [
+      {
+       "foto": "img/M6/ekran-g-r-nt-s-2026-11-30-1906-mx3gpr3r.jpg",
+       "sigdir": true
+      }
+     ]
     }
    ],
    "yazi": 40,
