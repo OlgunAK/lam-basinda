@@ -715,14 +715,16 @@
      ]
     },
     {
-     "sure": 8,
-     "not": "",
+     "sure": 12,
+     "not": "Talasemi majörlü çocuğun yüzüne bakın: genişleyen kemik iliği elmacık kemiklerini ve üst çeneyi öne iter, burun kökü basık kalır, üst kesiciler öne çıkar. Sincap yüzü denen görünüm bu.",
      "gorsel": [
       {
        "foto": "img/M6/ekran-g-r-nt-s-2026-11-30-1913-mx3h33q4.jpg",
        "sigdir": true
       }
-     ]
+     ],
+     "ust": "Sincap yüzü",
+     "metin": "elmacık ve üst çene öne çıkar, burun kökü basık, üst dişler öne itilir"
     }
    ],
    "yazi": 40,
